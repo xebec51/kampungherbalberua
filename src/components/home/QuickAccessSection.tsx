@@ -1,31 +1,31 @@
 import Link from "next/link";
+import { ArrowUpRight, HeartPulse, Map, Route, Sprout } from "lucide-react";
 import { Container } from "@/components/ui/Container";
-import { HoverCard } from "@/components/motion/HoverCard";
 import { Reveal } from "@/components/motion/Reveal";
 import { StaggerGroup } from "@/components/motion/StaggerGroup";
 import { StaggerItem } from "@/components/motion/StaggerItem";
 
 const quickLinks = [
   {
-    index: "01",
+    icon: Sprout,
     title: "Tanaman TOGA",
     description: "Kenali tanaman yang dikenalkan dalam katalog Kampung Herbal Harmony.",
     href: "/tanaman",
   },
   {
-    index: "02",
+    icon: HeartPulse,
     title: "Zona Kesehatan",
     description: "Lihat tanaman dan manfaat sesuai zona HerbaCode.",
     href: "/zona-kesehatan",
   },
   {
-    index: "03",
+    icon: Map,
     title: "Peta Kampung",
     description: "Pahami pembagian zona edukasi kesehatan di wilayah kampung.",
     href: "/peta",
   },
   {
-    index: "04",
+    icon: Route,
     title: "Jalan Tematik",
     description: "Jelajahi sembilan jalan tematik beserta tanaman yang tercatat.",
     href: "/jalan",
@@ -34,55 +34,40 @@ const quickLinks = [
 
 export function QuickAccessSection() {
   return (
-    <section className="home-section bg-herbal-cream py-14 sm:py-16">
+    <section aria-labelledby="akses-cepat-title" className="home-section bg-herbal-cream py-14 sm:py-16">
       <Container>
-        <Reveal className="mb-7 max-w-3xl">
-          <p className="text-sm font-bold uppercase tracking-[0.16em] text-herbal-brown">
-            Akses Cepat
+        <Reveal className="mb-5 flex flex-col gap-2 sm:mb-6 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-herbal-brown sm:text-sm">
+              Mulai dari sini
+            </p>
+            <h2 className="mt-2 text-balance text-2xl font-bold text-herbal-ink sm:text-3xl" id="akses-cepat-title">
+              Apa yang ingin Anda jelajahi?
+            </h2>
+          </div>
+          <p className="max-w-md text-sm leading-6 text-herbal-muted">
+            Pilih jalur tercepat menuju informasi yang Anda butuhkan.
           </p>
-          <h2 className="mt-3 text-2xl font-bold text-herbal-ink sm:text-3xl">
-            Langsung ke Halaman yang Sering Dicari
-          </h2>
         </Reveal>
-        <StaggerGroup className="grid grid-cols-2 gap-2 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white/76 p-2 shadow-[var(--shadow-soft)] backdrop-blur sm:gap-3 sm:p-3 lg:grid-cols-4">
+        <StaggerGroup className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 lg:grid-cols-4">
           {quickLinks.map((item) => (
             <StaggerItem key={item.href}>
               <Link
-                className="block h-full rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="group relative flex h-full min-h-28 items-start gap-4 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white/92 p-4 shadow-sm transition hover:-translate-y-1 hover:border-herbal-green/25 hover:bg-herbal-soft/70 hover:shadow-[var(--shadow-soft)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown min-[360px]:block min-[360px]:min-h-40 sm:min-h-48 sm:p-5"
                 href={item.href}
               >
-                <HoverCard
-                  as="div"
-                  className="group grid h-full min-h-32 rounded-md border border-herbal-green/10 bg-white p-3.5 transition-colors duration-300 hover:border-herbal-green/25 hover:bg-herbal-mist hover:shadow-[0_14px_32px_rgba(17,27,21,0.11)] sm:min-h-40 sm:p-5"
-                >
-                  <span className="flex h-8 w-8 items-center justify-center rounded-md bg-herbal-gold text-xs font-bold text-herbal-ink sm:h-10 sm:w-10 sm:text-sm">
-                    {item.index}
-                  </span>
-                  <h3 className="mt-3 text-sm font-bold text-herbal-ink group-hover:text-herbal-green sm:mt-4 sm:text-lg">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-herbal-green text-white shadow-[0_10px_24px_rgba(12,62,34,0.2)] sm:h-12 sm:w-12">
+                  <item.icon aria-hidden="true" className="h-5 w-5 sm:h-6 sm:w-6" />
+                </span>
+                <span className="min-w-0 flex-1 min-[360px]:mt-4 min-[360px]:block sm:mt-5">
+                  <span className="block pr-7 text-base font-bold leading-tight text-herbal-ink group-hover:text-herbal-green sm:text-lg">
                     {item.title}
-                  </h3>
-                  <p className="mt-2 line-clamp-2 text-xs leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-none sm:text-sm sm:leading-6">
-                    {item.description}
-                  </p>
-                  <span className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-herbal-green group-hover:text-herbal-deep sm:mt-5 sm:gap-2 sm:text-sm">
-                    Buka halaman
-                    <svg
-                      aria-hidden="true"
-                      className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-                      fill="none"
-                      viewBox="0 0 20 20"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M7 4.5 12.5 10 7 15.5"
-                        stroke="currentColor"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                      />
-                    </svg>
                   </span>
-                </HoverCard>
+                  <span className="mt-1.5 line-clamp-2 block text-xs leading-5 text-herbal-muted sm:mt-2 sm:text-sm sm:leading-6">
+                    {item.description}
+                  </span>
+                </span>
+                <ArrowUpRight aria-hidden="true" className="absolute right-4 top-4 h-5 w-5 text-herbal-green transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 sm:right-5 sm:top-5" />
               </Link>
             </StaggerItem>
           ))}

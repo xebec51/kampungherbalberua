@@ -28,7 +28,7 @@ export function Logo({
     <Link
       href="/"
       className={cn(
-        "inline-flex shrink-0 items-center rounded-md focus-visible:outline-2 focus-visible:outline-offset-4",
+        "inline-flex min-h-11 min-w-0 shrink items-center rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4",
         lightText ? "focus-visible:outline-white" : "focus-visible:outline-herbal-brown",
         className,
       )}
@@ -38,12 +38,19 @@ export function Logo({
         alt="Logo Kampung Herbal Harmony Berua"
         className={cn(
           "h-auto w-auto object-contain",
-          compact ? "max-h-12 max-w-[4.75rem]" : "max-h-12 max-w-[13.5rem]",
+          compact
+            ? "max-h-12 max-w-[4.75rem]"
+            : "max-h-12 max-w-[10.75rem] min-[360px]:max-w-[12rem] sm:max-w-[13.5rem]",
         )}
+        fetchPriority={priority ? "high" : undefined}
         height={compact ? 837 : 390}
         loading={priority ? "eager" : "lazy"}
         preload={priority}
-        sizes={compact ? "5rem" : "14rem"}
+        sizes={
+          compact
+            ? "5rem"
+            : "(max-width: 359px) 10.75rem, (max-width: 639px) 12rem, 13.5rem"
+        }
         src={src}
         width={compact ? 1280 : 1800}
       />

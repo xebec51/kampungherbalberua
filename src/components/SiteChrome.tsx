@@ -8,7 +8,6 @@ type SiteChromeProps = {
   footer: ReactNode;
   header: ReactNode;
   skipLink: ReactNode;
-  splash: ReactNode;
   structuredData: ReactNode;
 };
 
@@ -23,7 +22,6 @@ export function SiteChrome({
   footer,
   header,
   skipLink,
-  splash,
   structuredData,
 }: SiteChromeProps) {
   const pathname = usePathname();
@@ -34,7 +32,6 @@ export function SiteChrome({
 
   return (
     <>
-      {splash}
       {skipLink}
       {header}
       <main className="scroll-mt-24 focus:outline-none" id="konten-utama" tabIndex={-1}>

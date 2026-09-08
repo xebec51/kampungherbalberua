@@ -28,7 +28,7 @@ export function SectionHeading({
       ) : null}
       <h2
         className={cn(
-          "mt-3 text-2xl font-bold leading-tight tracking-normal sm:text-3xl lg:text-[2.15rem]",
+          "mt-3 text-balance text-[clamp(1.75rem,4vw,2.4rem)] font-bold leading-[1.16] tracking-[-0.025em]",
           tone === "dark" ? "text-white" : "text-herbal-ink",
         )}
       >
@@ -37,7 +37,7 @@ export function SectionHeading({
       {description ? (
         <div
           className={cn(
-            "mt-4 text-base leading-7",
+            "mt-4 max-w-2xl text-pretty text-sm leading-6 sm:text-base sm:leading-7",
             tone === "dark" ? "text-white/78" : "text-herbal-muted",
           )}
         >

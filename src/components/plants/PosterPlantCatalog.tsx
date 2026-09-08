@@ -243,7 +243,7 @@ export function PosterPlantCatalog({
                 <PosterPlantCard
                   className="catalog-card"
                   plant={plant}
-                  priority={index === 0}
+                  priority={index < 5}
                 />
               </StaggerItem>
             ))}

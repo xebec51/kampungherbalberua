@@ -45,7 +45,9 @@ export function ProductImage({
         alt={`Ilustrasi produk ${product.name}`}
         className="object-cover transition duration-500 group-hover/card:scale-[1.03]"
         fill
-        priority={priority}
+        fetchPriority={priority ? "high" : "auto"}
+        loading={priority ? "eager" : "lazy"}
+        preload={priority}
         sizes={
           size === "detail"
             ? "(max-width: 1024px) 92vw, 42rem"

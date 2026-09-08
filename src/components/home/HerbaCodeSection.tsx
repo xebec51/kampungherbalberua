@@ -25,24 +25,24 @@ export async function HerbaCodeSection() {
   );
 
   return (
-    <section className="home-section brand-pattern bg-herbal-green py-16 text-white">
-      <Container className="grid gap-8 lg:grid-cols-[1fr_0.8fr] lg:items-start">
+    <section className="home-section brand-pattern relative overflow-hidden bg-herbal-deep py-16 text-white sm:py-20">
+      <Container className="relative grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
         <div>
           <Reveal>
             <SectionHeading
-              description="HerbaCode menghubungkan tanaman dengan zona kesehatan, senyawa aktif, bagian yang digunakan, manfaat, teknik budidaya, perhatian, dan cara pemanfaatan bila tersedia."
+              description="HerbaCode menghubungkan tanaman, zona kesehatan, bagian yang digunakan, perhatian, dan pemanfaatan tradisional dalam data yang mudah ditelusuri."
               eyebrow="HerbaCode"
               title="Data tanaman dan zona dari dokumen HerbaCode"
               tone="dark"
             />
           </Reveal>
           <div className="mt-6">
-            <LinkButton href="/tanaman" variant="secondary">
-              Buka Katalog HerbaCode
+            <LinkButton className="w-full sm:w-auto" href="/tanaman" variant="secondary">
+              Jelajahi Katalog Tanaman
             </LinkButton>
           </div>
         </div>
-        <StaggerGroup as="dl" className="grid grid-cols-3 gap-2 sm:gap-3 lg:grid-cols-1">
+        <StaggerGroup as="dl" className="grid grid-cols-3 gap-2.5 sm:gap-4">
           <StaggerItem>
             <Metric label="Zona" value={zones.length} />
           </StaggerItem>
@@ -60,13 +60,13 @@ export async function HerbaCodeSection() {
 
 function Metric({ label, value }: { label: string; value: number }) {
   return (
-    <div className="rounded-md border border-white/12 bg-white/10 p-3 shadow-sm backdrop-blur sm:p-5">
-      <dt className="text-xs font-bold leading-tight text-white/72 sm:text-sm">
-        {label}
-      </dt>
-      <dd className="mt-2 text-xl font-bold text-herbal-gold sm:text-3xl">
+    <div className="h-full rounded-2xl border border-white/12 bg-white/[0.09] p-3 shadow-sm backdrop-blur sm:p-5">
+      <dd className="text-2xl font-bold tracking-[-0.03em] text-herbal-gold sm:text-4xl">
         {value}
       </dd>
+      <dt className="mt-2 text-[0.68rem] font-bold leading-tight text-white/70 sm:text-sm">
+        {label}
+      </dt>
     </div>
   );
 }

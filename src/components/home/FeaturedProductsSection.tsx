@@ -1,6 +1,6 @@
 import { Reveal } from "@/components/motion/Reveal";
+import { HomeCardRail } from "@/components/home/HomeCardRail";
 import { ProductCard } from "@/components/products/ProductCard";
-import { AutoCarousel } from "@/components/ui/AutoCarousel";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/LinkButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -13,8 +13,10 @@ export async function FeaturedProductsSection() {
     return null;
   }
 
+  const products = featuredProducts.slice(0, 4);
+
   return (
-    <section className="home-section bg-gradient-to-b from-white via-herbal-cream to-white py-14 sm:py-16">
+    <section className="home-section bg-gradient-to-b from-white via-herbal-cream to-white py-16 sm:py-20">
       <Container>
         <Reveal>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
@@ -23,21 +25,19 @@ export async function FeaturedProductsSection() {
               eyebrow="Produk Warga"
               title="Produk Kampung Herbal"
             />
-            <LinkButton href="/produk" variant="secondary">
+            <LinkButton className="w-full sm:w-auto" href="/produk" variant="secondary">
               Lihat Katalog Produk
             </LinkButton>
           </div>
         </Reveal>
-        <AutoCarousel
+        <HomeCardRail
           ariaLabel="Carousel produk pilihan warga"
           className="mt-8"
-          edgeTone="cream"
-          itemClassName="basis-[82%] sm:basis-[46%] lg:basis-[24%] xl:basis-[19%]"
         >
-          {featuredProducts.map((product) => (
+          {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
-        </AutoCarousel>
+        </HomeCardRail>
       </Container>
     </section>
   );

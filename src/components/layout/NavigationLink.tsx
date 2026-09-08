@@ -44,16 +44,18 @@ export function NavigationLink({
     <Link
       aria-current={active ? "page" : undefined}
       className={cn(
-        "rounded-md font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2",
+        "touch-manipulation rounded-lg font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2",
         tone === "default"
           ? "focus-visible:outline-herbal-brown"
           : "focus-visible:outline-white",
-        mobile ? "flex min-h-11 items-center px-3 py-2 text-base" : "px-3 py-2 text-sm",
+        mobile
+          ? "flex min-h-11 items-center px-3 py-2 text-base"
+          : "inline-flex min-h-11 items-center justify-center px-3 py-2 text-sm",
         nested && "pl-7",
         isCta &&
           (mobile
             ? "mt-2 justify-center px-4 font-bold"
-            : "min-h-10 px-4 font-bold"),
+            : "px-4 font-bold"),
         isCta
           ? ctaStyle
           : mobile

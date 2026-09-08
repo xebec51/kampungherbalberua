@@ -180,6 +180,8 @@ describe("plant media rendering", () => {
       "utf8",
     );
 
-    expect(homeSectionSource).toContain("<HerbaCodePlantCard key={plant.id} plant={plant} />");
+    expect(homeSectionSource).toContain("<HerbaCodePlantCard");
+    expect(homeSectionSource).toContain("plant={plant}");
+    expect(homeSectionSource).toContain("priority={index === 0}");
   });
 });

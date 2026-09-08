@@ -115,7 +115,7 @@ export function HerbaCodePlantCatalog({ plants }: HerbaCodePlantCatalogProps) {
               className="catalog-card"
               key={plant.id}
               plant={plant}
-              priority={index === 0}
+              priority={index < 4}
             />
           ))}
         </div>

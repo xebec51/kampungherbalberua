@@ -1,6 +1,6 @@
 import { Reveal } from "@/components/motion/Reveal";
+import { HomeCardRail } from "@/components/home/HomeCardRail";
 import { ActivityCard } from "@/components/programs/ActivityCard";
-import { AutoCarousel } from "@/components/ui/AutoCarousel";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/LinkButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -12,7 +12,7 @@ export function LatestActivitiesSection() {
   }
 
   return (
-    <section className="home-section bg-herbal-cream py-14 sm:py-16">
+    <section className="home-section bg-herbal-cream py-16 sm:py-20">
       <Container>
         <Reveal>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
@@ -21,20 +21,19 @@ export function LatestActivitiesSection() {
               eyebrow="Kegiatan Terbaru"
               title="Ruang dokumentasi KKN dan Kampung Herbal"
             />
-            <LinkButton href="/kegiatan" variant="secondary">
+            <LinkButton className="w-full sm:w-auto" href="/kegiatan" variant="secondary">
               Lihat Kegiatan
             </LinkButton>
           </div>
         </Reveal>
-        <AutoCarousel
+        <HomeCardRail
           ariaLabel="Carousel kegiatan terbaru"
           className="mt-8"
-          itemClassName="basis-[82%] sm:basis-[46%] lg:basis-[24%] xl:basis-[19%]"
         >
-          {featuredActivities.map((activity) => (
+          {featuredActivities.slice(0, 4).map((activity) => (
             <ActivityCard activity={activity} key={activity.id} />
           ))}
-        </AutoCarousel>
+        </HomeCardRail>
       </Container>
     </section>
   );

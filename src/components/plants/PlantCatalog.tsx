@@ -95,8 +95,13 @@ export function PlantCatalog({ plants, categories }: PlantCatalogProps) {
 
       {filteredPlants.length > 0 ? (
         <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4">
-          {filteredPlants.map((plant) => (
-            <PlantCard className="catalog-card" key={plant.id} plant={plant} />
+          {filteredPlants.map((plant, index) => (
+            <PlantCard
+              className="catalog-card"
+              key={plant.id}
+              plant={plant}
+              priority={index < 4}
+            />
           ))}
         </div>
       ) : (

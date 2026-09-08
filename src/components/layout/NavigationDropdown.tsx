@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
-  type KeyboardEvent,
+  type KeyboardEvent as ReactKeyboardEvent,
   useEffect,
   useId,
   useRef,
@@ -28,7 +28,9 @@ export function NavigationDropdown({
   const pathname = usePathname();
   const menuId = useId();
   const rootRef = useRef<HTMLDivElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
   const firstLinkRef = useRef<HTMLAnchorElement>(null);
+  const linkRefs = useRef<Array<HTMLAnchorElement | null>>([]);
   const focusFirstOnOpenRef = useRef(false);
   const active = hasActiveChild(pathname, item.children);
   const defaultStyle = active
@@ -54,7 +56,9 @@ export function NavigationDropdown({
 
     function handleKeyDown(event: globalThis.KeyboardEvent) {
       if (event.key === "Escape") {
+        event.preventDefault();
         onOpenChange(false);
+        triggerRef.current?.focus();
       }
     }
 
@@ -74,23 +78,71 @@ export function NavigationDropdown({
     }
   }, [open]);
 
-  function handleButtonKeyDown(event: KeyboardEvent<HTMLButtonElement>) {
+  function handleButtonKeyDown(
+    event: ReactKeyboardEvent<HTMLButtonElement>,
+  ) {
     if (event.key === "ArrowDown") {
       event.preventDefault();
+
+      if (open) {
+        firstLinkRef.current?.focus();
+        return;
+      }
+
       focusFirstOnOpenRef.current = true;
       onOpenChange(true);
     }
   }
 
+  function handleLinkKeyDown(
+    event: ReactKeyboardEvent<HTMLAnchorElement>,
+    index: number,
+  ) {
+    const lastIndex = item.children.length - 1;
+    let nextIndex: number | null = null;
+
+    if (event.key === "ArrowDown") {
+      nextIndex = index === lastIndex ? 0 : index + 1;
+    } else if (event.key === "ArrowUp") {
+      nextIndex = index === 0 ? lastIndex : index - 1;
+    } else if (event.key === "Home") {
+      nextIndex = 0;
+    } else if (event.key === "End") {
+      nextIndex = lastIndex;
+    } else if (event.key === "Escape") {
+      event.preventDefault();
+      event.stopPropagation();
+      onOpenChange(false);
+      triggerRef.current?.focus();
+      return;
+    }
+
+    if (nextIndex !== null) {
+      event.preventDefault();
+      linkRefs.current[nextIndex]?.focus();
+    }
+  }
+
   return (
-    <div className="relative" ref={rootRef}>
+    <div
+      className="relative"
+      onBlur={(event) => {
+        if (
+          event.relatedTarget &&
+          !event.currentTarget.contains(event.relatedTarget)
+        ) {
+          onOpenChange(false);
+        }
+      }}
+      ref={rootRef}
+    >
       <button
         aria-controls={menuId}
         aria-current={active ? "page" : undefined}
         aria-expanded={open}
         aria-haspopup="menu"
         className={cn(
-          "inline-flex min-h-10 items-center gap-1 rounded-md px-3 py-2 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2",
+          "inline-flex min-h-11 touch-manipulation items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2",
           tone === "default"
             ? "focus-visible:outline-herbal-brown"
             : "focus-visible:outline-white",
@@ -102,6 +154,7 @@ export function NavigationDropdown({
         )}
         onClick={() => onOpenChange(!open)}
         onKeyDown={handleButtonKeyDown}
+        ref={triggerRef}
         type="button"
       >
         <span>{item.label}</span>
@@ -127,7 +180,8 @@ export function NavigationDropdown({
 
       {open ? (
         <div
-          className="navigation-dropdown-menu absolute left-1/2 top-[calc(100%+0.55rem)] z-50 w-60 max-w-[calc(100vw-2rem)] -translate-x-1/2 rounded-md border border-herbal-green/15 bg-white p-2 text-herbal-ink shadow-[0_20px_55px_rgba(17,27,21,0.18)]"
+          aria-label={`Submenu ${item.label}`}
+          className="navigation-dropdown-menu absolute left-1/2 top-[calc(100%+0.55rem)] z-50 w-64 max-w-[calc(100vw-2rem)] -translate-x-1/2 rounded-xl border border-herbal-green/15 bg-white p-2 text-herbal-ink shadow-[0_20px_55px_rgba(17,27,21,0.18)]"
           id={menuId}
           role="menu"
         >
@@ -146,7 +200,14 @@ export function NavigationDropdown({
                 href={child.href}
                 key={child.href}
                 onClick={() => onOpenChange(false)}
-                ref={index === 0 ? firstLinkRef : undefined}
+                onKeyDown={(event) => handleLinkKeyDown(event, index)}
+                ref={(element) => {
+                  linkRefs.current[index] = element;
+
+                  if (index === 0) {
+                    firstLinkRef.current = element;
+                  }
+                }}
                 role="menuitem"
               >
                 {child.label}

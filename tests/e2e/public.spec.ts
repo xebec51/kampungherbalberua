@@ -44,13 +44,19 @@ async function expectNoUndefinedOrNull(page: Page) {
   expect(bodyText).not.toMatch(/undefined|null/i);
 }
 
+async function expectPageHeightBelow(page: Page, maxHeight: number) {
+  const pageHeight = await page.evaluate(() => document.documentElement.scrollHeight);
+
+  expect(pageHeight).toBeLessThanOrEqual(maxHeight);
+}
+
 test("beranda menampilkan ringkasan HerbaCode tanpa placeholder publik", async ({
   page,
 }) => {
   await page.goto("/");
 
   await expect(
-    page.getByRole("heading", { name: "Kampung Herbal Harmony Berua" }),
+    page.getByRole("heading", { exact: true, name: "Kampung Herbal Harmony Berua" }),
   ).toBeVisible();
   await expect(page).toHaveTitle("Kampung Herbal Harmony Berua");
   await expect(
@@ -84,9 +90,9 @@ test("beranda menampilkan ringkasan HerbaCode tanpa placeholder publik", async (
     page.getByLabel("Carousel tanaman pilihan").getByRole("link", {
       name: "Buka profil tanaman",
     }),
-  ).toHaveCount(90);
-  await expect(page.getByRole("link", { exact: true, name: "Jahe" })).toBeVisible();
-  await expect(page.getByRole("link", { exact: true, name: "Meniran" })).toBeVisible();
+  ).toHaveCount(4);
+  await expect(page.getByLabel("Carousel tanaman pilihan")).toBeVisible();
+  await expect(page.getByLabel("Carousel jalan tematik").getByRole("link")).toHaveCount(4);
   await expect(page.getByRole("heading", { name: "Peta Kompleks Kampung Herbal" })).toBeVisible();
   await expect(page.getByText("Denah Kompleks").first()).toBeVisible();
   await expect(page.getByText("9", { exact: true }).first()).toBeVisible();
@@ -96,25 +102,18 @@ test("beranda menampilkan ringkasan HerbaCode tanpa placeholder publik", async (
       exact: false,
     }),
   ).toHaveCount(0);
-  await expect(
-    page.locator('[data-placeholder-variant="plant"]').first(),
-  ).toBeVisible();
   for (const streetName of [
     "Jl. Digestia",
     "Jl. Respiria",
     "Jl. Glycemia",
     "Jl. Lipidia",
-    "Jl. Imun",
-    "Jl. Hepatia",
-    "Jl. Feminia",
-    "Jl. Vaskulia",
-    "Jl. Pediatria",
   ]) {
     await expect(page.getByText(streetName, { exact: true }).first()).toBeVisible();
   }
   await expectNoPublicPlaceholderText(page);
   await expectNoHorizontalOverflow(page);
   await expectNoBrokenImages(page);
+  await expectPageHeightBelow(page, 11500);
 });
 
 test("desktop dan mobile navbar tetap accessible dengan struktur publik", async ({
@@ -358,7 +357,7 @@ test("detail zona menampilkan relasi tanaman-zona HerbaCode", async ({ page }) =
     ),
   ).toBeVisible();
   await expect(page.locator("[data-zone-plant-card]")).toHaveCount(11);
-  await expect(page.getByRole("img", { name: "Tanaman Meniran" })).toBeVisible();
+  await expect(page.getByRole("img", { name: /Meniran/ })).toBeVisible();
   await expect(page.locator('[data-zone-plant-card][href="/tanaman/meniran"]')).toBeVisible();
   await expect(page.getByText("Phyllanthin", { exact: true })).toHaveCount(0);
   await expect(page.getByText("Membantu meningkatkan sistem imun tubuh.")).toHaveCount(0);

@@ -1,6 +1,6 @@
 import { Reveal } from "@/components/motion/Reveal";
+import { HomeCardRail } from "@/components/home/HomeCardRail";
 import { HerbaCodeZoneCard } from "@/components/zones/HerbaCodeZoneCard";
-import { AutoCarousel } from "@/components/ui/AutoCarousel";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/LinkButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -8,9 +8,10 @@ import { getHerbaCodeZoneSummaries } from "@/lib/data/herbacode";
 
 export async function FeaturedHealthZonesSection() {
   const zones = await getHerbaCodeZoneSummaries();
+  const featuredZones = zones.slice(0, 4);
 
   return (
-    <section className="home-section bg-herbal-soft py-14 sm:py-16">
+    <section className="home-section bg-herbal-soft py-16 sm:py-20">
       <Container>
         <Reveal>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
@@ -19,20 +20,19 @@ export async function FeaturedHealthZonesSection() {
               eyebrow="Zona Kesehatan"
               title="Jelajahi Zona Kesehatan"
             />
-            <LinkButton href="/zona-kesehatan" variant="secondary">
+            <LinkButton className="w-full sm:w-auto" href="/zona-kesehatan" variant="secondary">
               Lihat Semua Zona
             </LinkButton>
           </div>
         </Reveal>
-        <AutoCarousel
+        <HomeCardRail
           ariaLabel="Carousel zona kesehatan"
           className="mt-8"
-          itemClassName="basis-[82%] sm:basis-[46%] lg:basis-[24%] xl:basis-[19%]"
         >
-          {zones.map((zone) => (
+          {featuredZones.map((zone) => (
             <HerbaCodeZoneCard key={zone.zoneCode} zone={zone} />
           ))}
-        </AutoCarousel>
+        </HomeCardRail>
       </Container>
     </section>
   );

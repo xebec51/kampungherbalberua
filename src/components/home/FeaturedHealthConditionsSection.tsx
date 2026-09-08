@@ -1,6 +1,6 @@
 import { Reveal } from "@/components/motion/Reveal";
+import { HomeCardRail } from "@/components/home/HomeCardRail";
 import { HealthConditionCard } from "@/components/health-conditions/HealthConditionCard";
-import { AutoCarousel } from "@/components/ui/AutoCarousel";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/LinkButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -13,33 +13,34 @@ export async function FeaturedHealthConditionsSection() {
     return null;
   }
 
+  const featuredConditions = healthConditions.slice(0, 4);
+
   return (
-    <section className="home-section bg-herbal-soft py-14 sm:py-16">
+    <section className="home-section bg-gradient-to-b from-herbal-soft to-white py-16 sm:py-20">
       <Container>
         <Reveal>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <SectionHeading
-              description="Katalog penyakit mengelompokkan tanaman berdasarkan kondisi kesehatan yang secara tradisional didukung olehnya."
-              eyebrow="Katalog Penyakit"
-              title="Jelajahi Katalog Penyakit"
+              description="Temukan materi edukasi umum dan tanaman yang secara tradisional digunakan untuk membantu sesuai topik kesehatan."
+              eyebrow="Topik Kesehatan"
+              title="Jelajahi berdasarkan kebutuhan"
             />
-            <LinkButton href="/penyakit" variant="secondary">
-              Lihat Semua Penyakit
+            <LinkButton className="w-full sm:w-auto" href="/penyakit" variant="secondary">
+              Lihat Semua Topik
             </LinkButton>
           </div>
         </Reveal>
-        <AutoCarousel
-          ariaLabel="Carousel katalog penyakit"
+        <HomeCardRail
+          ariaLabel="Carousel topik kesehatan"
           className="mt-8"
-          itemClassName="basis-[82%] sm:basis-[46%] lg:basis-[24%] xl:basis-[19%]"
         >
-          {healthConditions.map((healthCondition) => (
+          {featuredConditions.map((healthCondition) => (
             <HealthConditionCard
               healthCondition={healthCondition}
               key={healthCondition.id}
             />
           ))}
-        </AutoCarousel>
+        </HomeCardRail>
       </Container>
     </section>
   );

@@ -1,6 +1,5 @@
 import { Reveal } from "@/components/motion/Reveal";
-import { StaggerGroup } from "@/components/motion/StaggerGroup";
-import { StaggerItem } from "@/components/motion/StaggerItem";
+import { HomeCardRail } from "@/components/home/HomeCardRail";
 import { ProgramCard } from "@/components/programs/ProgramCard";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/LinkButton";
@@ -13,7 +12,7 @@ export function FeaturedProgramsSection() {
   }
 
   return (
-    <section className="home-section bg-white py-14 sm:py-16">
+    <section className="home-section bg-white py-16 sm:py-20">
       <Container>
         <Reveal>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
@@ -22,18 +21,16 @@ export function FeaturedProgramsSection() {
               eyebrow="Program Kerja"
               title="Proker Kampung Herbal"
             />
-            <LinkButton href="/kinerja-rt" variant="secondary">
+            <LinkButton className="w-full sm:w-auto" href="/kinerja-rt" variant="secondary">
               Lihat Kinerja RT
             </LinkButton>
           </div>
         </Reveal>
-        <StaggerGroup className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <HomeCardRail ariaLabel="Program kerja pilihan" className="mt-8">
           {featuredPrograms.map((program) => (
-            <StaggerItem key={program.id}>
-              <ProgramCard program={program} />
-            </StaggerItem>
+            <ProgramCard key={program.id} program={program} />
           ))}
-        </StaggerGroup>
+        </HomeCardRail>
       </Container>
     </section>
   );

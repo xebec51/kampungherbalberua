@@ -1,6 +1,6 @@
 import { Reveal } from "@/components/motion/Reveal";
 import { StreetCard } from "@/components/streets/StreetCard";
-import { AutoCarousel } from "@/components/ui/AutoCarousel";
+import { HomeCardRail } from "@/components/home/HomeCardRail";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/LinkButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -13,8 +13,10 @@ export async function FeaturedStreetsSection() {
     return null;
   }
 
+  const featuredStreets = streets.slice(0, 4);
+
   return (
-    <section className="home-section bg-white py-14 sm:py-16">
+    <section className="home-section bg-white py-16 sm:py-20">
       <Container>
         <Reveal>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
@@ -23,21 +25,19 @@ export async function FeaturedStreetsSection() {
               eyebrow="Jalan Tematik"
               title="Rute tematik Kampung Herbal"
             />
-            <LinkButton href="/jalan" variant="secondary">
+            <LinkButton className="w-full sm:w-auto" href="/jalan" variant="secondary">
               Lihat Semua Jalan
             </LinkButton>
           </div>
         </Reveal>
-        <AutoCarousel
+        <HomeCardRail
           ariaLabel="Carousel jalan tematik"
           className="mt-8"
-          edgeTone="white"
-          itemClassName="basis-[84%] sm:basis-[48%] lg:basis-[24%] xl:basis-[19%]"
         >
-          {streets.map((street, index) => (
+          {featuredStreets.map((street, index) => (
             <StreetCard key={street.slug} priority={index === 0} street={street} />
           ))}
-        </AutoCarousel>
+        </HomeCardRail>
       </Container>
     </section>
   );

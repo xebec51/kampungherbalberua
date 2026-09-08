@@ -62,18 +62,18 @@ export function Header() {
   return (
     <header
       className={cn(
-        "inset-x-0 top-0 z-50 transition-colors duration-300",
+        "inset-x-0 top-0 z-50 transition-[background-color,border-color,box-shadow] duration-300",
         isHome ? "fixed" : "sticky",
         solid
           ? "border-b border-white/10 bg-herbal-green/96 text-white shadow-[0_16px_42px_rgba(7,25,15,0.2)] backdrop-blur"
           : "border-b border-transparent bg-transparent text-white",
       )}
     >
-      <Container className="relative flex min-h-[4.75rem] items-center justify-between gap-4">
-        <Logo priority tone={solid ? "solid" : "hero"} />
+      <Container className="relative flex min-h-[4.5rem] items-center justify-between gap-3 sm:min-h-[4.75rem] lg:gap-4">
+        <Logo className="min-w-0" priority tone={solid ? "solid" : "hero"} />
         <nav
           aria-label="Navigasi utama"
-          className="hidden items-center gap-1 lg:flex"
+          className="hidden items-center gap-0.5 lg:flex xl:gap-1"
         >
           {mainNavigation.map((item) => {
             if (item.type === "group") {

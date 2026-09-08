@@ -3,7 +3,6 @@ import localFont from "next/font/local";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { SkipLink } from "@/components/layout/SkipLink";
-import { SplashScreen } from "@/components/layout/SplashScreen";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { SiteChrome } from "@/components/SiteChrome";
 import { createRootMetadata } from "@/lib/metadata";
@@ -55,7 +54,6 @@ export default function RootLayout({
           footer={<Footer />}
           header={<Header />}
           skipLink={<SkipLink />}
-          splash={<SplashScreen />}
           structuredData={<StructuredData />}
         >
           {children}

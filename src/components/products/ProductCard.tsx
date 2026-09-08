@@ -6,9 +6,10 @@ import { formatPrice } from "@/lib/formatters";
 
 type ProductCardProps = {
   product: Product;
+  priority?: boolean;
 };
 
-export function ProductCard({ product }: ProductCardProps) {
+export function ProductCard({ priority = false, product }: ProductCardProps) {
   return (
     <Link
       aria-label={product.name}
@@ -18,6 +19,7 @@ export function ProductCard({ product }: ProductCardProps) {
       <PublicCard className="transition duration-200 hover:border-herbal-green/25 hover:shadow-[0_18px_40px_rgba(17,27,21,0.12)]">
         <ProductImage
           className="!rounded-none !border-0 !shadow-none"
+          priority={priority}
           product={product}
         />
         <PublicCardBody>

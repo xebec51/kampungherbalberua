@@ -26,17 +26,17 @@ export default function Home() {
   return (
     <>
       <HeroSection />
-      <MapPreviewSection />
-      <ProfileSection />
       <QuickAccessSection />
       <HerbaCodeSection />
       <FeaturedStreetsSection />
       <FeaturedHealthZonesSection />
-      <FeaturedHealthConditionsSection />
       <FeaturedPlantsSection />
+      <FeaturedHealthConditionsSection />
+      <MapPreviewSection />
       <FeaturedProductsSection />
       <FeaturedProgramsSection />
       <LatestActivitiesSection />
+      <ProfileSection />
       <SuggestionCtaSection />
       <DataDisclaimerSection />
     </>
