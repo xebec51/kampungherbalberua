@@ -96,7 +96,7 @@ export function MapPreviewSection() {
 
         <p className="mt-5 text-center text-sm text-herbal-muted">
           Mencari data program terbaru?{" "}
-          <Link className="font-bold text-herbal-green underline-offset-4 hover:underline" href="/kinerja-rt#peta-kelompok-usia">
+          <Link className="inline-flex min-h-11 items-center font-bold text-herbal-green underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown" href="/kinerja-rt#peta-kelompok-usia">
             Lihat peta persebaran kelompok usia
           </Link>
         </p>

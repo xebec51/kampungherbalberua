@@ -27,10 +27,13 @@ export function Footer() {
         </div>
         <nav aria-label="Navigasi footer utama">
           <h2 className="text-sm font-semibold text-white">Menu Utama</h2>
-          <ul className="mt-4 grid gap-2 text-sm text-white/76">
+          <ul className="mt-4 grid gap-1 text-sm text-white/76">
             {footerMainNavigation.map((item) => (
               <li key={item.href}>
-                <Link className="hover:text-white hover:underline" href={item.href}>
+                <Link
+                  className="-mx-3 inline-flex min-h-11 items-center rounded-md px-3 transition hover:bg-white/8 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  href={item.href}
+                >
                   {item.label}
                 </Link>
               </li>
@@ -39,10 +42,13 @@ export function Footer() {
         </nav>
         <nav aria-label="Navigasi footer tambahan">
           <h2 className="text-sm font-semibold text-white">Informasi</h2>
-          <ul className="mt-4 grid gap-2 text-sm text-white/76">
+          <ul className="mt-4 grid gap-1 text-sm text-white/76">
             {footerNavigation.map((item) => (
               <li key={item.href}>
-                <Link className="hover:text-white hover:underline" href={item.href}>
+                <Link
+                  className="-mx-3 inline-flex min-h-11 items-center rounded-md px-3 transition hover:bg-white/8 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  href={item.href}
+                >
                   {item.label}
                 </Link>
               </li>
