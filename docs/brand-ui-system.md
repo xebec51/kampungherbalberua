@@ -1,97 +1,65 @@
 # Brand UI System Kampung Herbal Harmony Berua
 
-Dokumen ini merangkum fondasi visual website Kampung Herbal Harmony Berua setelah penyelarasan UI.
+Arah yang disetujui: **Botanical Editorial × Community Portal**, Lora untuk judul publik dan Poppins untuk isi, navigasi, serta admin. Karakter: membumi, hangat, informatif. Kekayaan visual berasal dari tanaman, dokumentasi papan jalan, peta, dan karya masyarakat yang tersedia.
 
-## Design Token
+Workflow diadaptasi dari [Unslop, Damir Sokolovsky](https://heydamir.design/unslop), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-- Hijau tua: `#0C3E22`, warna identitas utama untuk header, footer, hero overlay, tombol primer gelap, dan section penekanan.
-- Hijau muda: `#89BB5E`, aksen alami untuk chip, pattern halus, dan state pendukung.
-- Cream: `#F5F1DD`, latar hangat utama halaman publik.
-- Kuning: `#E5BA21`, aksen CTA/highlight yang dipakai terbatas.
-- Coklat: `#7C592D`, aksen tanah untuk label, metadata, dan jalan tematik.
-- Radius kartu utama: `var(--radius-card)` atau 8px.
-- Shadow utama: `var(--shadow-soft)`; hover terangkat memakai `var(--shadow-lift)`.
+## Token
 
-## Tipografi
+Sumber implementasi: src/app/globals.css.
 
-Website memakai Poppins lokal melalui `next/font/local`.
+| Peran | Nilai | Pemakaian |
+| --- | --- | --- |
+| Hijau resmi | #0c3e22 | Navigasi, tombol primer, tautan, fokus |
+| Hijau dalam | #082719 | Footer dan rail admin |
+| Latar publik | #faf9f5 | Kanvas halaman |
+| Permukaan netral | #f2f1eb | Area media dan pemisahan isi |
+| Permukaan hijau | #eef1e9 | Umpan balik interaksi dan konteks |
+| Teks | #1c2a20 | Judul dan isi |
+| Teks sekunder | #505b51 | Penjelasan sekunder |
+| Metadata | #656d64 | Keterangan dan atribusi |
+| Garis | #d9ded4 | Divider |
+| Batas kontrol | #7c8876 | Input/select/textarea |
+| Coklat resmi | #7c592d | Label konteks |
+| Kuning resmi | #e5ba21 | Aksen terbatas pada identitas/status |
+| Hijau muda resmi | #89bb5e | Aksen pendukung, bukan teks kecil pada putih |
+| Error | #a3352b | Validasi form |
+| Kanvas admin | #f7f8f6 | Area kerja |
 
-File yang digunakan:
+Radius kartu 8px, panel 12px. Bayangan 0 1px 2px digunakan hemat; bayangan 0 8px 24px untuk lapisan mengambang seperti menu. Hindari radial glow, gradient dekoratif, ornamen mengambang, dan panel berulang untuk setiap paragraf.
 
-- `src/assets/fonts/poppins/Poppins-Light.ttf`
-- `src/assets/fonts/poppins/Poppins-Regular.ttf`
-- `src/assets/fonts/poppins/Poppins-Medium.ttf`
-- `src/assets/fonts/poppins/Poppins-Bold.ttf`
+## Tipografi dan ritme
 
-Aturan hierarki:
+Font disajikan lokal melalui next/font/local. Lora variable beserta OFL tersedia di src/assets/fonts/lora/; Poppins Regular dan Medium memakai aset existing.
 
-- Heading utama: Poppins Bold.
-- Heading sekunder dan navigasi: Poppins Medium/Bold sesuai kepadatan.
-- Body: Poppins Regular.
-- Poppins Light hanya untuk teks besar dan kontras cukup.
+- Lora 400: judul halaman dan section publik. Hero memakai clamp(2.5rem, 5vw, 4rem), line height 1.1.
+- Poppins 400: isi; 500: navigasi, tombol, judul kartu. Admin memakai Poppins sepenuhnya.
+- Isi utama 16px, line height sekitar 1.75; metadata 14px. Input 16px untuk keterbacaan dan menghindari zoom otomatis pada mobile.
+- Nama ilmiah tetap miring. Label konteks memakai kalimat biasa, tanpa uppercase dan tracking lebar.
+- Skala ruang utama: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64px.
+- Container publik maksimum 1280px, gutter 20px mobile / 24px tablet / 32px desktop. Container kerja admin maksimum 1600px.
 
-## Logo
+## Komposisi dan komponen
 
-Aset produksi berada di `public/brand/logo/`. Varian Kampung Herbal diekspor ulang dari sumber brand 4501px dengan crop transparan agar tampil lebih tajam tanpa mengubah proporsi.
+- Header hijau solid, logo resmi, lima item utama, dropdown keyboard/Escape dengan pengembalian fokus. Mobile tetap memuat semua tautan publik.
+- Hero memisahkan judul dari foto referensi tanaman beratribusi; label botani mengikat visual dengan katalog. Foto referensi tidak dinyatakan sebagai dokumentasi lapangan Berua. Fallback memakai dokumentasi papan jalan existing.
+- Akses cepat berupa daftar tautan. HerbaCode memakai angka dan divider. Jalan/zona memakai dua kolom, tanaman memakai grid foto, sehingga section tidak mengulang pola yang sama.
+- Pencarian katalog tampil langsung; dialog menyimpan filter lanjutan. Parameter URL, pagination, serta logika seleksi dipertahankan.
+- Detail tanaman memakai area baca dan foto tanpa panel pembungkus besar. Relasi dan manfaat tetap dipisahkan per zona.
+- BrandCard menyediakan varian section tanpa kotak. PublicCard memakai batas tipis dan tautan teks. Status publik berupa metadata; status admin tetap semantik.
+- Dashboard mengutamakan angka, daftar dengan divider, form, dan area kerja lebih lebar. Jangan mengubah pemeriksaan role/action untuk presentasi.
+- Empty state menjelaskan keadaan sebenarnya dan menyediakan tautan lanjutan; jangan menambah fakta atau aktivitas rekaan.
 
-- Header dan footer memakai logo wide resmi.
-- Hero memakai logo resmi putih pada overlay hijau tua.
-- Logo putih dipakai pada latar hijau tua atau foto gelap.
-- Logo utama dipakai pada latar cream/putih.
-- Favicon lama dari `public/icons/leaf.svg` dipertahankan.
-- Logo kolaborator berada di `public/images/partners/`: Kelompok KKN, KKN Universitas Hasanuddin, Universitas Hasanuddin, dan Pemerintah Kota Makassar.
+## Media dan aksesibilitas
 
-Logo tidak boleh diregangkan, dipotong, diberi efek berlebihan, atau ditempatkan terlalu rapat dengan elemen lain.
+Logo resmi dan kolaborator, sumber, lisensi, serta disclaimer kesehatan dipertahankan. Tidak ada foto AI, unggahan, atau perubahan Media Library dalam redesign ini.
 
-## Komponen Utama
+SafeImage menjaga atribusi di server dan memakai client boundary kecil ImageWithFallback untuk kegagalan jaringan. Fallback mempertahankan rasio gambar dan mengatakan gambar tidak tersedia. Aset ilustrasi produk diberi penanda **Ilustrasi**. Foto papan memakai contain agar teks papan tidak terpotong.
 
-- `Logo`: memilih varian logo resmi berdasarkan tone.
-- `PageHero`: pembuka halaman publik dengan pattern halus dan hierarki heading konsisten.
-- `SectionHeading`: judul section dengan tone terang/gelap.
-- `BrandCard`: panel konten umum.
-- `PublicCard`: kartu publik untuk tanaman, zona, dan katalog.
-- `StreetCard`: kartu jalan tematik dengan aksen coklat/kuning dan foto papan.
-- `StatusBadge`: chip status/metadata.
-- `SearchInput`: input pencarian katalog.
-- `FilterChip`: chip filter aktif.
-- `ImageFrame`: frame gambar detail.
-- `Reveal`: wrapper animasi ringan berbasis IntersectionObserver bila diperlukan.
+Gunakan satu H1 dan satu main per halaman, heading berurutan, kontrol utama minimal 44px, fokus terlihat, label eksplisit, serta aria-describedby untuk error form. Kotak saran memfokuskan isian pertama yang gagal validasi. Error boundary publik tidak menampilkan error mentah.
 
-## Motion
+## Motion dan responsivitas
 
-Animasi dijaga ringan:
+Konten baca langsung terlihat tanpa observer/hydration. Tidak ada hover lift, zoom kartu, reveal per section, atau dekorasi berulang. Transisi warna 160ms; dropdown 200ms; satu entrance hero 320ms dengan pergeseran 8px. Easing cubic-bezier(.22, 1, .36, 1). Reduced motion menonaktifkan animasi dan smooth scroll.
 
-- hover lift beberapa pixel pada kartu;
-- transisi shadow dan border;
-- zoom gambar sangat halus pada hover;
-- animasi carousel ringan;
-- dekorasi hero bergerak perlahan.
-
-Semua animasi penting dimatikan melalui `prefers-reduced-motion: reduce`.
-
-## Responsive Behavior
-
-- Header memakai navigasi desktop dan menu mobile accessible.
-- Kartu publik memakai grid responsif dan carousel horizontal untuk ringkasan beranda.
-- Detail tanaman menempatkan gambar di sisi kanan pada desktop dan setelah identitas pada mobile.
-- Touch target tombol dan link utama minimal sekitar 44px.
-- Layout diuji pada lebar mobile 390px dan tidak boleh horizontal overflow.
-
-## Aksesibilitas
-
-- Semua gambar memiliki alt text.
-- Header, nav, breadcrumb, main, section, dan footer memakai semantic HTML.
-- Fokus keyboard memakai outline kontras.
-- Teks penting di atas foto selalu memakai overlay hijau tua.
-- Kode internal seperti `khb-zNN` tidak digunakan sebagai teks publik.
-
-## Lokasi Aset Resmi
-
-- Logo website: `public/brand/logo/`
-- Font Poppins lokal: `src/assets/fonts/poppins/`
-- Favicon yang dipertahankan: `public/icons/leaf.svg`
-- Logo Kelompok KKN: `public/images/partners/logo-kelompok-kkn.webp`
-- Logo KKN Universitas Hasanuddin: `public/images/partners/logo-kkn-unhas.webp`
-- Logo Universitas Hasanuddin: `public/images/partners/logo-unhas.webp`
-- Logo Pemerintah Kota Makassar: `public/images/partners/logo-pemkot-makassar.webp`
-- Arsip guideline mentah lokal diabaikan Git melalui `design/`.
+Target validasi: 360, 390, 768, 1024, 1440, 1920px. Rail beranda boleh bergulir di dalam container; halaman tidak boleh meluap horizontal. Hasil dan keterbatasan QA: docs/ui-redesign.md.
