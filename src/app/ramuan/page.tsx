@@ -4,6 +4,8 @@ import { RecipeCatalog } from "@/components/recipes/RecipeCatalog";
 import { Reveal } from "@/components/motion/Reveal";
 import { Container } from "@/components/ui/Container";
 import { Disclaimer } from "@/components/ui/Disclaimer";
+import { EmptyState } from "@/components/ui/EmptyState";
+import { LinkButton } from "@/components/ui/LinkButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { recipes } from "@/data/recipes";
 import { createPageMetadata } from "@/lib/metadata";
@@ -35,7 +37,17 @@ export default function RecipesPage() {
           >
             <RecipeCatalog recipes={recipes} />
           </Suspense>
-        ) : null}
+        ) : (
+          <div className="mt-8 max-w-3xl">
+            <EmptyState
+              title="Belum ada materi ramuan yang dipublikasikan"
+              description="Anda tetap dapat mengenal tanaman dan pemanfaatan tradisional melalui katalog tanaman."
+            />
+            <LinkButton className="mt-6" href="/tanaman" variant="secondary">
+              Buka katalog tanaman
+            </LinkButton>
+          </div>
+        )}
         <Reveal>
           <div className="mt-8">
             <Disclaimer>

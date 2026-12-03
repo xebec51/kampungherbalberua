@@ -41,8 +41,8 @@ export default async function AdminLoginPage({
             Masuk Dashboard
           </h1>
           <p className="mt-4 text-sm leading-6 text-herbal-muted">
-            Gunakan email dan kata sandi staf yang sudah dibuat di Supabase Auth.
-            Registrasi publik tidak tersedia pada website ini.
+            Masuk dengan email dan kata sandi akun staf Anda.
+            Hubungi pengelola bila memerlukan akses.
           </p>
           <LoginForm initialMessage={initialMessage} nextPath={nextPath} />
           <Link

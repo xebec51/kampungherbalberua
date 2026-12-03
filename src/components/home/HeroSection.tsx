@@ -36,9 +36,8 @@ export function HeroSection() {
           </StaggerItem>
           <StaggerItem>
             <p className="mt-6 max-w-2xl text-pretty text-base leading-7 text-white/85 shadow-none sm:text-lg sm:leading-8">
-              Portal digital untuk menjelajahi tanaman, zona kesehatan, jalan
-              tematik, dan karya warga dalam satu pengalaman yang mudah
-              dipahami.
+              Kenali tanaman obat keluarga, zona kesehatan, jalan tematik,
+              dan karya warga RT 009/RW 006 Kelurahan Berua.
             </p>
           </StaggerItem>
           <StaggerItem

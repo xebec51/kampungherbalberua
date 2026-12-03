@@ -17,3 +17,27 @@ test("kontrol katalog dan peta memiliki target sentuh minimal 44px", async ({ pa
   expect(zoomBox?.height).toBeGreaterThanOrEqual(44);
   await expect(page.getByRole("button", { name: "Temukan lokasi saya" })).toBeVisible();
 });
+
+test("route informasi sekunder tersedia melalui navigasi mobile", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Buka menu navigasi" }).click();
+  const nav = page.getByRole("navigation", { name: "Navigasi mobile" });
+  for (const name of ["Ramuan Sehat", "Kegiatan", "Kunjungan Edukasi"]) {
+    await expect(nav.getByRole("link", { name, exact: true })).toBeVisible();
+  }
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("button", { name: "Buka menu navigasi" })).toBeFocused();
+});
+
+test("halaman tanpa konten memiliki penjelasan dan navigasi lanjutan", async ({ page }) => {
+  for (const [route, heading, action] of [
+    ["/kegiatan", "Belum ada dokumentasi kegiatan", "Lihat program RT"],
+    ["/ramuan", "Belum ada materi ramuan yang dipublikasikan", "Buka katalog tanaman"],
+    ["/wisata", "Belum ada informasi kunjungan", "Lihat peta kampung"],
+  ]) {
+    await page.goto(route);
+    await expect(page.getByRole("heading", { name: heading, exact: true })).toBeVisible();
+    await expect(page.getByRole("link", { name: action, exact: true })).toBeVisible();
+  }
+});

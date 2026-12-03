@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Reveal } from "@/components/motion/Reveal";
 import { Container } from "@/components/ui/Container";
+import { EmptyState } from "@/components/ui/EmptyState";
+import { LinkButton } from "@/components/ui/LinkButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { createPageMetadata } from "@/lib/metadata";
 
@@ -21,6 +23,15 @@ export default function TourismPage() {
             title="Kunjungan Edukasi Kampung Herbal"
           />
         </Reveal>
+        <div className="mt-8 max-w-3xl">
+          <EmptyState
+            title="Belum ada informasi kunjungan"
+            description="Kenali wilayah Kampung Herbal melalui peta dan dokumentasi jalan tematik."
+          />
+          <LinkButton className="mt-6" href="/peta" variant="secondary">
+            Lihat peta kampung
+          </LinkButton>
+        </div>
       </Container>
     </section>
   );

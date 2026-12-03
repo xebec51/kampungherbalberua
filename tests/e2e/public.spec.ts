@@ -141,7 +141,7 @@ test("desktop dan mobile navbar tetap accessible dengan struktur publik", async 
   await expect(page.getByRole("menuitem", { name: "Tanaman TOGA" })).toBeVisible();
   await expect(page.getByRole("menuitem", { name: "Zona Kesehatan" })).toBeVisible();
   await expect(page.getByRole("menuitem", { name: "PEDULI" })).toBeVisible();
-  await expect(page.getByRole("menuitem", { name: "Ramuan Sehat" })).toHaveCount(0);
+  await expect(page.getByRole("menuitem", { name: "Ramuan Sehat" })).toBeVisible();
 
   await page.keyboard.press("Escape");
   await expect(edukasiButton).toHaveAttribute("aria-expanded", "false");
@@ -169,7 +169,7 @@ test("desktop dan mobile navbar tetap accessible dengan struktur publik", async 
   await expect(mobileNav.getByRole("link", { name: "Peta Kampung" })).toBeVisible();
   await expect(mobileNav.getByRole("link", { name: "Jalan Tematik" })).toBeVisible();
   await expect(mobileNav.getByRole("link", { name: "Produk Warga" })).toBeVisible();
-  await expect(mobileNav.getByRole("link", { name: "Ramuan Sehat" })).toHaveCount(0);
+  await expect(mobileNav.getByRole("link", { name: "Ramuan Sehat" })).toBeVisible();
   await expectNoHorizontalOverflow(page);
 });
 

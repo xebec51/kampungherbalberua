@@ -9,25 +9,25 @@ const quickLinks = [
   {
     icon: Sprout,
     title: "Tanaman TOGA",
-    description: "Kenali tanaman yang dikenalkan dalam katalog Kampung Herbal Harmony.",
+    description: "Nama tanaman, bagian yang digunakan, dan pemanfaatan tradisional.",
     href: "/tanaman",
   },
   {
     icon: HeartPulse,
     title: "Zona Kesehatan",
-    description: "Lihat tanaman dan manfaat sesuai zona HerbaCode.",
+    description: "Tanaman dan materi edukasi menurut zona HerbaCode.",
     href: "/zona-kesehatan",
   },
   {
     icon: Map,
     title: "Peta Kampung",
-    description: "Pahami pembagian zona edukasi kesehatan di wilayah kampung.",
+    description: "Denah wilayah, jalan tematik, dan lokasi kompleks.",
     href: "/peta",
   },
   {
     icon: Route,
     title: "Jalan Tematik",
-    description: "Jelajahi sembilan jalan tematik beserta tanaman yang tercatat.",
+    description: "Dokumentasi papan dan tanaman pada sembilan jalan.",
     href: "/jalan",
   },
 ];
