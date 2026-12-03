@@ -6,6 +6,10 @@ import PublicError from "@/app/error";
 import Loading from "@/app/loading";
 import { AdminPageHeader } from "@/components/admin/AdminPageHeader";
 import type { PublicMediaAsset } from "@/types";
+import { ProductImage } from "@/components/products/ProductImage";
+import { ProgramCard } from "@/components/programs/ProgramCard";
+import { products } from "@/data/products";
+import { programs } from "@/data/programs";
 
 const media: PublicMediaAsset = {
   id: "E2E-media-credit",
@@ -72,5 +76,24 @@ describe("media dan keadaan antarmuka publik", () => {
     expect(loading).toContain('aria-busy="true"');
     const header = renderToStaticMarkup(createElement(AdminPageHeader, { eyebrow: "Admin", title: "Daftar tanaman E2E" }));
     expect(header).toMatch(/<h1[^>]*>Daftar tanaman E2E<\/h1>/);
+  });
+
+  it("memberi label terlihat pada ilustrasi produk", () => {
+    const html = renderToStaticMarkup(createElement(ProductImage, {
+      product: { ...products[0], id: "E2E-product", name: "Produk E2E", benefits: [] },
+    }));
+    expect(html).toMatch(/data-illustration-label[^>]*>Ilustrasi<\/span>/);
+    expect(html).toContain('alt="Ilustrasi produk Produk E2E"');
+  });
+
+  it("hanya menampilkan bar progres bila nilai progres tersedia", () => {
+    const fixture = { ...programs[0], id: "E2E-program", title: "Program E2E" };
+    const unknown = renderToStaticMarkup(createElement(ProgramCard, { program: { ...fixture, progress: null } }));
+    expect(unknown).toContain("Pendataan");
+    expect(unknown).not.toContain('role="progressbar"');
+    const known = renderToStaticMarkup(createElement(ProgramCard, { program: { ...fixture, progress: 40 } }));
+    expect(known).toContain('role="progressbar"');
+    expect(known).toContain('aria-valuenow="40"');
+    expect(known).toContain("40%");
   });
 });

@@ -28,15 +28,11 @@ export function StreetCard({ compact = false,
         )}
         href={`/jalan/${street.slug}`}
       >
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-0 top-0 z-10 h-1 bg-herbal-green/15"
-        />
         {street.imagePath ? (
           <div className={cn(compact ? "relative aspect-[16/9]" : "relative aspect-[4/3]", layout === "row" && "sm:aspect-auto sm:min-h-48")}>
             <Image
               alt={street.imageAlt}
-              className="object-cover transition duration-500 group-hover:scale-[1.03]"
+              className="bg-herbal-mist object-contain transition duration-500 group-hover:scale-[1.03]"
               fill
               priority={priority}
               sizes={

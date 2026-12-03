@@ -117,7 +117,7 @@ export default async function StreetDetailPage({
               <div className="relative aspect-[4/3]">
                 <Image
                   alt={street.imageAlt}
-                  className="object-cover"
+                  className="bg-herbal-mist object-contain"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 48vw"
