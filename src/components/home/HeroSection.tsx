@@ -49,6 +49,7 @@ export async function HeroSection() {
           {plant?.imageMedia ? (
             <>
               <SafeImage
+                attributionDisplay="disclosure"
                 alt={`Tanaman ${plant.localName}`}
                 className="aspect-[5/4] !rounded-lg !border-0 !shadow-none"
                 fallbackLabel={`Tanaman ${plant.localName}`}

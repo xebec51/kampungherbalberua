@@ -105,3 +105,86 @@ test("pencarian katalog terlihat langsung dan tetap tersinkron dengan URL", asyn
   await expect(page).toHaveURL(/\/tanaman$/);
   await expect(page.getByRole("dialog")).not.toBeVisible();
 });
+
+test("menu dropdown tetap sejajar dan reduced motion menonaktifkan entrance", async ({ browser }) => {
+  const context = await browser.newContext({ reducedMotion: "reduce", viewport: { width: 1440, height: 1000 } });
+  const page = await context.newPage();
+  await page.goto("/");
+  const trigger = page.getByRole("button", { name: "Edukasi", exact: true });
+  await trigger.focus();
+  await page.keyboard.press("ArrowDown");
+  const menu = page.getByRole("menu", { name: "Submenu Edukasi" });
+  await expect(menu).toBeVisible();
+  const triggerBox = await trigger.boundingBox();
+  const menuBox = await menu.boundingBox();
+  expect(Math.abs((menuBox?.x ?? 0) + (menuBox?.width ?? 0) / 2 - (triggerBox?.x ?? 0) - (triggerBox?.width ?? 0) / 2)).toBeLessThanOrEqual(2);
+  await page.keyboard.press("Escape");
+  await expect(trigger).toBeFocused();
+  const animation = await page.locator(".hero-intro").evaluate((element) => getComputedStyle(element).animationName);
+  expect(animation).toBe("none");
+  await context.close();
+});
+
+test("filter katalog lain mempertahankan pencarian, urutan, dan reset", async ({ page }) => {
+  test.setTimeout(120_000);
+  for (const [route, searchLabel, emptyTitle] of [
+    ["/produk", "Cari produk", "Produk tidak ditemukan"],
+    ["/jalan", "Cari jalan", "Jalan tidak ditemukan"],
+    ["/zona-kesehatan", "Cari zona", "Zona tidak ditemukan"],
+    ["/penyakit", "Cari penyakit", "Penyakit tidak ditemukan"],
+  ]) {
+    await page.goto(route);
+    const search = page.getByLabel(searchLabel, { exact: true });
+    await expect(search).toBeVisible();
+    await search.fill("E2E-TIDAK-ADA-HASIL");
+    await expect(page.getByRole("heading", { name: emptyTitle, exact: true })).toBeVisible();
+    await expect(page).toHaveURL(/[?&]q=E2E-TIDAK-ADA-HASIL/);
+    await page.getByRole("button", { name: /Atur filter/ }).click();
+    const dialog = page.getByRole("dialog");
+    await dialog.getByRole("combobox", { name: "Urutkan", exact: true }).selectOption("az");
+    await dialog.getByRole("button", { name: "Terapkan", exact: true }).click();
+    await expect(page).toHaveURL(/[?&]q=E2E-TIDAK-ADA-HASIL/);
+    await expect(page).toHaveURL(/[?&]urut=az/);
+    await page.getByRole("button", { name: "Reset filter", exact: true }).click();
+    await expect(search).toHaveValue("");
+    await expect(page).toHaveURL(new RegExp(`${route}$`));
+  }
+});
+
+test("QR publik tetap mengarah ke halaman yang sama", async ({ request }) => {
+  for (const [route, target] of [
+    ["/z/khb-z01", "/zona-kesehatan/imunitas-kuat"],
+    ["/qr/produk", "/produk"],
+    ["/qr/kotak-saran", "/kotak-saran"],
+  ]) {
+    const response = await request.get(route, { maxRedirects: 0 });
+    expect(response.status()).toBe(307);
+    expect(new URL(response.headers().location).pathname).toBe(target);
+  }
+});
+
+test("kredit visual hero dapat dibuka dengan keyboard", async ({ page }) => {
+  await page.goto("/");
+  const summary = page.locator("main summary").filter({ hasText: "Kredit gambar" });
+  await expect(summary).toBeVisible();
+  await summary.focus();
+  await page.keyboard.press("Enter");
+  const credits = summary.locator("..");
+  await expect(credits.getByRole("link", { name: "Sumber gambar" })).toBeVisible();
+  await expect(credits.getByText(/Perubahan:/)).toBeVisible();
+  await page.keyboard.press("Enter");
+  await expect(credits.getByRole("link", { name: "Sumber gambar" })).not.toBeVisible();
+});
+
+for (const width of [360, 390, 768, 1024, 1440, 1920]) {
+  test(`halaman publik tidak meluap pada lebar ${width}px`, async ({ page }) => {
+    test.setTimeout(120_000);
+    await page.setViewportSize({ width, height: 1000 });
+    for (const route of ["/", "/tanaman", "/produk", "/zona-kesehatan", "/jalan", "/peta", "/kotak-saran", "/tim"]) {
+      await page.goto(route);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+      expect(overflow, route).toBeLessThanOrEqual(1);
+    }
+  });
+}

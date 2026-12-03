@@ -29,6 +29,17 @@ const media: PublicMediaAsset = {
 };
 
 describe("media dan keadaan antarmuka publik", () => {
+  it("menyimpan seluruh atribusi hero di disclosure native tanpa JavaScript", () => {
+    const html = renderToStaticMarkup(createElement(SafeImage, {
+      media, alt: "Tanaman", fallbackLabel: "Tanaman E2E", showAttribution: true, attributionDisplay: "disclosure",
+    }));
+    expect(html).toContain("<details>");
+    expect(html).toContain("Kredit gambar · CC BY-SA 4.0");
+    expect(html).toContain(media.attributionText);
+    expect(html).toContain('href="https://example.org/E2E-source"');
+    expect(html).toContain("Pemotongan gambar");
+  });
+
   it("mempertahankan kredit, sumber, dan lisensi tanpa memasukkannya ke alt", () => {
     const html = renderToStaticMarkup(createElement(SafeImage, {
       media, alt: "Alternatif", fallbackLabel: "Tanaman E2E", showAttribution: true,

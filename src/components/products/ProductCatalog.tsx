@@ -57,6 +57,7 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
     ? searchParams.get("urut") ?? "default"
     : "default";
   const [queryInput, setQueryInput] = useState(query);
+  const lastSyncedQuery = useRef(query);
   const deferredQueryInput = useDeferredValue(queryInput);
   const categories = useMemo(
     () =>
@@ -108,6 +109,9 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
   );
 
   useEffect(() => {
+    // Initial state already contains the URL query. Do not erase early typing.
+    if (lastSyncedQuery.current === query) return;
+    lastSyncedQuery.current = query;
     const syncId = window.setTimeout(() => setQueryInput(query), 0);
 
     return () => window.clearTimeout(syncId);
