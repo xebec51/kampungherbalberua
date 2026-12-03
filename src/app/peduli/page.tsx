@@ -42,14 +42,14 @@ export default async function PeduliPage() {
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a
-                  className="inline-flex min-h-11 items-center gap-2 rounded-md bg-[#24186f] px-4 py-2.5 text-sm font-medium text-white shadow-none transition hover:bg-[#342488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-md bg-[#24186f] px-4 py-2.5 text-sm font-medium text-white shadow-none transition-colors hover:bg-[#342488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
                   href="#zona-anak"
                 >
                   Mulai dari Zona Anak
                   <ArrowRight aria-hidden="true" className="h-4 w-4" />
                 </a>
                 <Link
-                  className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[#24186f]/20 bg-white px-4 py-2.5 text-sm font-medium text-[#24186f] transition hover:border-[#24186f]/35 hover:bg-[#faf8ed] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[#24186f]/20 bg-white px-4 py-2.5 text-sm font-medium text-[#24186f] transition-colors hover:border-[#24186f]/35 hover:bg-[#faf8ed] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
                   href="/tentang"
                 >
                   Identitas program
@@ -137,7 +137,7 @@ export default async function PeduliPage() {
             <div className="grid gap-3 sm:grid-cols-3">
               {zones.map((zone) => (
                 <a
-                  className="rounded-md border border-[#24186f]/12 bg-white p-4 text-sm font-medium text-[#24186f] shadow-none transition hover:border-[#24186f]/30 hover:bg-[#faf8ed] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
+                  className="rounded-md border border-[#24186f]/12 bg-white p-4 text-sm font-medium text-[#24186f] shadow-none transition-colors hover:border-[#24186f]/30 hover:bg-[#faf8ed] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
                   href={`#zona-${zone.id}`}
                   key={zone.id}
                 >

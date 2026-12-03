@@ -14,8 +14,7 @@ export function ImagePlaceholder({ label, variant = "plant", className }: ImageP
 
   return (
     <div
-      aria-description="Gambar tidak tersedia"
-      aria-label={accessibleLabel}
+      aria-label={`${accessibleLabel} — gambar tidak tersedia`}
       className={cn("image-placeholder flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 rounded-lg border border-herbal-green/15 bg-herbal-mist p-4 text-herbal-muted", className)}
       data-image-fallback
       data-placeholder-variant={variant}

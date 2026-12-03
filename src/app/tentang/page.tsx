@@ -71,7 +71,7 @@ export default function AboutPage() {
               <StatusBadge tone="green">KKN Prestasi Gelombang 116</StatusBadge>
               <StatusBadge tone="brown">Juli–Agustus 2026</StatusBadge>
               <a
-                className="inline-flex items-center gap-1.5 rounded-full border border-herbal-green/20 bg-white px-3 py-1 text-xs font-medium text-herbal-green transition hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex items-center gap-1.5 rounded-full border border-herbal-green/20 bg-white px-3 py-1 text-xs font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 href="https://www.instagram.com/kknprestasi116_berua/"
                 rel="noreferrer"
                 target="_blank"
@@ -101,7 +101,7 @@ export default function AboutPage() {
           <Reveal className="mt-6" delay={0.1}>
             <HoverCard
               as="article"
-              className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none transition-shadow duration-200 hover:shadow-none sm:p-6"
+              className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none transition-colors duration-[160ms] hover:shadow-none sm:p-6"
             >
               <div className="grid gap-5 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
                 <div>
@@ -161,7 +161,7 @@ export default function AboutPage() {
             <Reveal className="h-full" delay={0.05}>
               <HoverCard
                 as="article"
-                className="h-full rounded-md border border-herbal-green/10 bg-white p-6 shadow-none transition-shadow duration-200 hover:shadow-none"
+                className="h-full rounded-md border border-herbal-green/10 bg-white p-6 shadow-none transition-colors duration-[160ms] hover:shadow-none"
               >
                 <StatusBadge tone="green">Visi</StatusBadge>
                 <p className="mt-4 text-lg font-medium leading-8 text-herbal-ink">
@@ -193,7 +193,7 @@ export default function AboutPage() {
                   <StaggerItem as="li" key={item}>
                     <HoverCard
                       as="div"
-                      className="flex items-start gap-3 rounded-md border border-herbal-green/10 bg-white p-4 shadow-none transition-shadow duration-200 hover:shadow-none"
+                      className="flex items-start gap-3 rounded-md border border-herbal-green/10 bg-white p-4 shadow-none transition-colors duration-[160ms] hover:shadow-none"
                     >
                       <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-herbal-soft text-xs font-medium text-herbal-deep">
                         {index + 1}
@@ -230,7 +230,7 @@ export default function AboutPage() {
               <StaggerItem key={leader.name}>
                 <HoverCard
                   as="article"
-                  className="flex min-h-32 overflow-hidden rounded-md border border-herbal-green/10 bg-white shadow-none transition-shadow duration-200 hover:shadow-none sm:min-h-36"
+                  className="flex min-h-32 overflow-hidden rounded-md border border-herbal-green/10 bg-white shadow-none transition-colors duration-[160ms] hover:shadow-none sm:min-h-36"
                 >
                   <TeamMemberPhoto
                     className="w-32 shrink-0 sm:w-40"
@@ -257,7 +257,7 @@ export default function AboutPage() {
               <StaggerItem key={member.id}>
                 <HoverCard
                   as="article"
-                  className="flex h-full overflow-hidden rounded-md border border-herbal-green/10 bg-white shadow-none transition-shadow duration-200 hover:shadow-none"
+                  className="flex h-full overflow-hidden rounded-md border border-herbal-green/10 bg-white shadow-none transition-colors duration-[160ms] hover:shadow-none"
                 >
                   <TeamMemberPhoto
                     className="w-[40%] shrink-0 sm:w-[38%]"

@@ -142,7 +142,7 @@ export function NavigationDropdown({
         aria-expanded={open}
         aria-haspopup="menu"
         className={cn(
-          "inline-flex min-h-11 touch-manipulation items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2",
+          "inline-flex min-h-11 touch-manipulation items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2",
           tone === "default"
             ? "focus-visible:outline-herbal-brown"
             : "focus-visible:outline-white",
@@ -161,7 +161,7 @@ export function NavigationDropdown({
         <svg
           aria-hidden="true"
           className={cn(
-            "h-3.5 w-3.5 transition-transform duration-200",
+            "h-3.5 w-3.5 transition-transform duration-[160ms]",
             open && "rotate-180",
           )}
           fill="none"
@@ -192,7 +192,7 @@ export function NavigationDropdown({
               <Link
                 aria-current={childActive ? "page" : undefined}
                 className={cn(
-                  "flex min-h-11 items-center rounded-md px-3 py-2 text-sm font-medium transition hover:bg-herbal-soft hover:text-herbal-green focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
+                  "flex min-h-11 items-center rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-herbal-soft hover:text-herbal-green focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
                   childActive
                     ? "bg-herbal-soft text-herbal-deep"
                     : "text-herbal-muted",

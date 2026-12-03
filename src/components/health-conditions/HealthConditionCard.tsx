@@ -16,7 +16,7 @@ export function HealthConditionCard({ healthCondition, headingLevel = "h3" }: He
       className="block h-full rounded-[var(--radius-card)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-brown"
       href={`/penyakit/${healthCondition.slug}`}
     >
-      <PublicCard className="transition duration-200 hover:border-herbal-green/25 hover:shadow-none">
+      <PublicCard className="transition-colors duration-[160ms] hover:border-herbal-green/25 hover:shadow-none">
         <PublicCardBody>
           <HealthConditionIcon className="mb-4 h-4.5 w-4.5 text-herbal-muted" slug={healthCondition.slug} />
           <Heading className="text-base font-medium leading-7 text-herbal-ink transition-colors group-hover/card:text-herbal-green sm:text-lg">

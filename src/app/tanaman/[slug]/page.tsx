@@ -472,7 +472,7 @@ function LinkedHealthConditions({
       <div className="mt-3 flex flex-wrap gap-2">
         {conditions.map((condition) => (
           <Link
-            className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-3 py-1.5 text-sm font-medium text-herbal-green transition hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-3 py-1.5 text-sm font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             href={`/penyakit/${condition.slug}`}
             key={condition.slug}
           >

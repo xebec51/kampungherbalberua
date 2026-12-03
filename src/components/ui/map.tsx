@@ -682,7 +682,7 @@ function MarkerPopup({
     <div
       className={cn(
         "bg-white text-herbal-ink relative max-w-62 rounded-md border p-3 shadow-none",
-        "animate-in fade-in-0 zoom-in-95 duration-200 ease-out",
+        "animate-in fade-in-0 duration-[160ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
         className,
       )}
     >
@@ -754,7 +754,7 @@ function MarkerTooltip({
     <div
       className={cn(
         "bg-foreground text-background pointer-events-none rounded-md px-2 py-1 text-xs text-balance shadow-none",
-        "animate-in fade-in-0 zoom-in-95 duration-200 ease-out",
+        "animate-in fade-in-0 duration-[160ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
         className,
       )}
     >
@@ -1093,7 +1093,7 @@ function MapPopup({
     <div
       className={cn(
         "bg-white text-herbal-ink relative max-w-62 rounded-md border p-3 shadow-none",
-        "animate-in fade-in-0 zoom-in-95 duration-200 ease-out",
+        "animate-in fade-in-0 duration-[160ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
         className,
       )}
     >

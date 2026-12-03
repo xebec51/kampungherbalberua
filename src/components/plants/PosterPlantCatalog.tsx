@@ -147,7 +147,7 @@ export function PosterPlantCatalog({
           Filter zona
         </label>
         <select
-          className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+          className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
           id="plant-collection"
           onChange={(event) => updateParams({ zona: event.target.value })}
           value={collection}
@@ -163,7 +163,7 @@ export function PosterPlantCatalog({
       <label className="grid gap-2 text-sm font-medium text-herbal-ink">
         Filter bagian
         <select
-          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
           onChange={(event) => updateParams({ bagian: event.target.value })}
           value={part}
         >
@@ -178,7 +178,7 @@ export function PosterPlantCatalog({
       <label className="grid gap-2 text-sm font-medium text-herbal-ink">
         Urutkan
         <select
-          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
           onChange={(event) => updateParams({ urut: event.target.value })}
           value={sort}
         >
@@ -253,7 +253,7 @@ export function PosterPlantCatalog({
             >
               <button
                 aria-label="Halaman sebelumnya"
-                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 bg-white text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 bg-white text-herbal-green transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white"
                 disabled={currentPage <= 1}
                 onClick={() => goToPage(currentPage - 1)}
                 type="button"
@@ -264,7 +264,7 @@ export function PosterPlantCatalog({
                 <button
                   aria-current={page === currentPage ? "page" : undefined}
                   className={cn(
-                    "inline-flex h-11 min-w-11 shrink-0 items-center justify-center rounded-md border px-2 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
+                    "inline-flex h-11 min-w-11 shrink-0 items-center justify-center rounded-md border px-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
                     page === currentPage
                       ? "border-herbal-green bg-herbal-green text-white"
                       : "border-herbal-green/20 bg-white text-herbal-green hover:bg-herbal-soft",
@@ -278,7 +278,7 @@ export function PosterPlantCatalog({
               ))}
               <button
                 aria-label="Halaman berikutnya"
-                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 bg-white text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 bg-white text-herbal-green transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white"
                 disabled={currentPage >= totalPages}
                 onClick={() => goToPage(currentPage + 1)}
                 type="button"

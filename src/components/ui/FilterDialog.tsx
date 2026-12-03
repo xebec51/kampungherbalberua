@@ -15,13 +15,8 @@ type FilterDialogProps = {
   title: string;
 };
 
-// The trigger is always a compact icon button (text label only at < lg,
-// where it has its own full-width row anyway) so it never competes with a
-// page title sharing the same row at lg:+ -- see CatalogPageHeader.tsx. The
-// result-count text and quick Reset link live with the active-filter chips
-// in the calling catalog component instead of growing this button into a
-// box, which is what used to squeeze the title into wrapping once a filter
-// was applied.
+// Keep the trigger label visible at every viewport; the native dialog
+// retains modal keyboard behavior, Escape, and focus return.
 export function FilterDialog({
   activeCount,
   children,
@@ -115,7 +110,7 @@ export function FilterDialog({
               </h2>
               <button
                 aria-label="Tutup filter"
-                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 text-xl font-medium leading-none text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 text-xl font-medium leading-none text-herbal-green transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 onClick={closeDialog}
                 type="button"
               >
@@ -125,14 +120,14 @@ export function FilterDialog({
             <div className="mt-5 grid gap-4 sm:grid-cols-2">{children}</div>
             <div className="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
               <button
-                className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green/20 px-4 py-2 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green/20 px-4 py-2 text-sm font-medium text-herbal-green transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 onClick={handleReset}
                 type="button"
               >
                 Reset filter
               </button>
               <button
-                className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 onClick={closeDialog}
                 type="button"
               >

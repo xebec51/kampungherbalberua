@@ -18,14 +18,14 @@ export function ProductCard({ priority = false, product, headingLevel = "h3" }: 
       className="block h-full rounded-[var(--radius-card)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-brown"
       href={`/produk/${product.slug}`}
     >
-      <PublicCard className="transition duration-200 hover:border-herbal-green/25 hover:shadow-none">
+      <PublicCard className="transition-colors duration-[160ms] hover:border-herbal-green/25 hover:shadow-none">
         <ProductImage
           className="!rounded-none !border-0 !shadow-none"
           priority={priority}
           product={product}
         />
         <PublicCardBody>
-          <Heading className="line-clamp-2 text-base font-medium leading-snug text-herbal-ink transition group-hover/card:text-herbal-green sm:text-lg">
+          <Heading className="line-clamp-2 text-base font-medium leading-snug text-herbal-ink transition-colors group-hover/card:text-herbal-green sm:text-lg">
             {product.name}
           </Heading>
           <p className="mt-2 line-clamp-2 flex-1 text-sm leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">

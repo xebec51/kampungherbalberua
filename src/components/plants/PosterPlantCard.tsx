@@ -53,7 +53,7 @@ export function PosterPlantCard({ className,
         </div>
         <Heading className="mt-3 line-clamp-2 text-base font-medium leading-snug text-herbal-ink sm:mt-4 sm:text-lg">
           <Link
-            className="transition hover:text-herbal-green"
+            className="transition-colors hover:text-herbal-green"
             href={href}
           >
             {plant.rawName}

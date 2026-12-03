@@ -46,7 +46,7 @@ export function PeduliGuidanceCard({
       className="group block h-full rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#24186f]"
       href={`/peduli/${guidance.slug}`}
     >
-      <article className="flex h-full flex-col rounded-md border border-[#24186f]/12 bg-white p-4 shadow-none transition duration-200 group-hover:-translate-y-0.5 group-hover:border-[#24186f]/30 group-hover:shadow-none sm:p-5">
+      <article className="flex h-full flex-col rounded-md border border-[#24186f]/12 bg-white p-4 shadow-none transition-colors duration-[160ms] group-hover:border-[#24186f]/30 group-hover:shadow-none sm:p-5">
         <div
           className={cn(
             "flex h-12 w-12 items-center justify-center rounded-md",
@@ -79,7 +79,7 @@ export function PeduliGuidanceCard({
           Buka panduan
           <ArrowRight
             aria-hidden="true"
-            className="h-4.5 w-4.5 transition-transform group-hover:translate-x-0.5"
+            className="h-4.5 w-4.5 transition-transform "
           />
         </span>
       </article>

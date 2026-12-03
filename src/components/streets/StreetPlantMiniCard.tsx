@@ -10,7 +10,7 @@ type StreetPlantMiniCardProps = {
 };
 
 const CARD_CLASSNAME =
-  "group/card grid h-full grid-cols-1 overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/10 bg-white shadow-none transition duration-200 hover:-translate-y-0.5 hover:border-herbal-green/35 hover:shadow-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown";
+  "group/card grid h-full grid-cols-1 overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/10 bg-white shadow-none transition-colors duration-[160ms] hover:border-herbal-green/35 hover:shadow-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown";
 
 export function StreetPlantMiniCard({
   entry,
@@ -39,7 +39,7 @@ export function StreetPlantMiniCard({
         <span className="text-sm font-medium text-herbal-brown sm:text-sm ">
           Urutan {entry.sortOrder}
         </span>
-        <span className="mt-1 line-clamp-2 text-sm font-medium leading-snug text-herbal-ink transition group-hover/card:text-herbal-green sm:text-base">
+        <span className="mt-1 line-clamp-2 text-sm font-medium leading-snug text-herbal-ink transition-colors group-hover/card:text-herbal-green sm:text-base">
           {localName}
         </span>
         {scientificName ? (

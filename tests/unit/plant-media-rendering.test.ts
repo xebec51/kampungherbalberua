@@ -96,7 +96,7 @@ describe("plant media rendering", () => {
     expect(html).toContain("image-placeholder");
     expect(html).toContain('data-placeholder-variant="plant"');
     expect(html).toContain('role="img"');
-    expect(html).toContain('aria-label="Tanaman Jahe"');
+    expect(html).toContain('aria-label="Tanaman Jahe — gambar tidak tersedia"');
     expect(html).not.toMatch(/gambar sementara|menyusul/i);
   });
 

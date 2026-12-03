@@ -134,7 +134,7 @@ export function SuggestionForm() {
             aria-invalid={Boolean(errors.category)}
             aria-required="true"
             aria-describedby={errors.category ? "category-error" : undefined}
-            className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+            className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
             id="category"
             onChange={(event) => updateField("category", event.target.value)}
             value={form.category}
@@ -153,7 +153,7 @@ export function SuggestionForm() {
             aria-invalid={Boolean(errors.title)}
             aria-required="true"
             aria-describedby={errors.title ? "title-error" : undefined}
-            className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition placeholder:text-herbal-muted/70 focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+            className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors placeholder:text-herbal-muted focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
             id="title"
             onChange={(event) => updateField("title", event.target.value)}
             placeholder="Contoh: Perawatan tanaman di lorong"
@@ -167,7 +167,7 @@ export function SuggestionForm() {
             aria-invalid={Boolean(errors.content)}
             aria-required="true"
             aria-describedby={errors.content ? "content-error" : undefined}
-            className="mt-2 min-h-36 w-full rounded-md border border-herbal-green/20 bg-white px-3 py-3 text-sm text-herbal-ink outline-none transition placeholder:text-herbal-muted/70 focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+            className="mt-2 min-h-36 w-full rounded-md border border-herbal-green/20 bg-white px-3 py-3 text-sm text-herbal-ink outline-none transition-colors placeholder:text-herbal-muted focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
             id="content"
             onChange={(event) => updateField("content", event.target.value)}
             placeholder="Tuliskan saran dengan jelas dan sopan."
@@ -177,7 +177,7 @@ export function SuggestionForm() {
 
         <FieldWrapper id="location" label="Lokasi terkait">
           <input
-            className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition placeholder:text-herbal-muted/70 focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+            className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors placeholder:text-herbal-muted focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
             id="location"
             onChange={(event) => updateField("location", event.target.value)}
             placeholder="Opsional, contoh: sekitar kebun TOGA"
@@ -189,7 +189,7 @@ export function SuggestionForm() {
         <div className="grid gap-5 sm:grid-cols-2">
           <FieldWrapper id="name" label="Nama">
             <input
-              className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition placeholder:text-herbal-muted/70 focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20 disabled:cursor-not-allowed disabled:bg-herbal-soft"
+              className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors placeholder:text-herbal-muted focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20 disabled:cursor-not-allowed disabled:bg-herbal-soft"
               disabled={form.anonymous}
               id="name"
               onChange={(event) => updateField("name", event.target.value)}
@@ -200,7 +200,7 @@ export function SuggestionForm() {
           </FieldWrapper>
           <FieldWrapper id="contact" label="Kontak">
             <input
-              className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition placeholder:text-herbal-muted/70 focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20 disabled:cursor-not-allowed disabled:bg-herbal-soft"
+              className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors placeholder:text-herbal-muted focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20 disabled:cursor-not-allowed disabled:bg-herbal-soft"
               disabled={form.anonymous}
               id="contact"
               onChange={(event) => updateField("contact", event.target.value)}
@@ -263,7 +263,7 @@ export function SuggestionForm() {
 
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
         <button
-          className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-5 py-2.5 text-sm font-medium text-white shadow-none transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-70"
+          className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-5 py-2.5 text-sm font-medium text-white shadow-none transition-colors hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-70"
           disabled={status === "submitting"}
           type="submit"
         >

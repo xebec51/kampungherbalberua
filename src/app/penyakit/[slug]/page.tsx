@@ -111,7 +111,7 @@ export default async function HealthConditionDetailPage({
                     {healthCondition.linkedPlants.map((link) =>
                       link.plantSlug ? (
                         <Link
-                          className="inline-flex items-center rounded-full border border-herbal-green/30 bg-white px-3 py-1.5 text-sm font-medium text-herbal-green transition hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                          className="inline-flex items-center rounded-full border border-herbal-green/30 bg-white px-3 py-1.5 text-sm font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                           href={`/tanaman/${link.plantSlug}`}
                           key={link.displayName}
                         >

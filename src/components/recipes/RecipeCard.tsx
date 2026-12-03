@@ -31,7 +31,7 @@ export function RecipeCard({ recipe, headingLevel = "h3" }: RecipeCardProps) {
         </div>
         <Heading className="mt-3 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
           <Link
-            className="transition hover:text-herbal-green"
+            className="transition-colors hover:text-herbal-green"
             href={`/ramuan/${recipe.slug}`}
           >
             {recipe.name}

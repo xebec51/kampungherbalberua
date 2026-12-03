@@ -53,7 +53,7 @@ export function PlantCatalog({ plants, categories }: PlantCatalogProps) {
               Cari tanaman
             </label>
             <input
-              className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition placeholder:text-herbal-muted/70 focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+              className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors placeholder:text-herbal-muted focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
               id="plant-search"
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Contoh: jahe, rimpang, telang"
@@ -69,7 +69,7 @@ export function PlantCatalog({ plants, categories }: PlantCatalogProps) {
               Filter kategori
             </label>
             <select
-              className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+              className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
               id="plant-category"
               onChange={(event) => setCategory(event.target.value)}
               value={category}
@@ -81,7 +81,7 @@ export function PlantCatalog({ plants, categories }: PlantCatalogProps) {
             </select>
           </div>
           <button
-            className="h-11 rounded-md border border-herbal-green/20 px-4 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="h-11 rounded-md border border-herbal-green/20 px-4 text-sm font-medium text-herbal-green transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             onClick={resetFilters}
             type="button"
           >

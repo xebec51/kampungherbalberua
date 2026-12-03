@@ -24,7 +24,7 @@ export function MapLocationCard() {
       </address>
       <div className="mt-6 flex flex-col gap-3 sm:flex-row">
         <a
-          className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-gold px-5 py-2.5 text-sm font-medium text-herbal-ink shadow-none transition hover:-translate-y-0.5 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-gold"
+          className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-gold px-5 py-2.5 text-sm font-medium text-herbal-ink shadow-none transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-gold"
           href={communityMapConfig.googleMapsUrl}
           rel="noopener noreferrer"
           target="_blank"
@@ -32,7 +32,7 @@ export function MapLocationCard() {
           Buka di Google Maps
         </a>
         <a
-          className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green/70 bg-white px-5 py-2.5 text-sm font-medium text-herbal-deep transition hover:-translate-y-0.5 hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+          className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green/70 bg-white px-5 py-2.5 text-sm font-medium text-herbal-deep transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
           href={communityMapConfig.googleMapsUrl}
           rel="noopener noreferrer"
           target="_blank"

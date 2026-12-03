@@ -37,7 +37,7 @@ export function HealthZoneCard({ priority = false, zone }: HealthZoneCardProps) 
         </div>
         <h3 className="mt-3 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
           <Link
-            className="transition hover:text-herbal-green"
+            className="transition-colors hover:text-herbal-green"
             href={`/zona-kesehatan/${zone.slug}`}
           >
             {zone.zoneName}

@@ -31,7 +31,7 @@ export function Footer() {
             {footerMainNavigation.map((item) => (
               <li key={item.href}>
                 <Link
-                  className="-mx-3 inline-flex min-h-11 items-center rounded-md px-3 transition hover:bg-white/8 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  className="-mx-3 inline-flex min-h-11 items-center rounded-md px-3 transition-colors hover:bg-white/8 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                   href={item.href}
                 >
                   {item.label}
@@ -46,7 +46,7 @@ export function Footer() {
             {footerNavigation.map((item) => (
               <li key={item.href}>
                 <Link
-                  className="-mx-3 inline-flex min-h-11 items-center rounded-md px-3 transition hover:bg-white/8 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  className="-mx-3 inline-flex min-h-11 items-center rounded-md px-3 transition-colors hover:bg-white/8 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                   href={item.href}
                 >
                   {item.label}
@@ -57,7 +57,7 @@ export function Footer() {
         </nav>
       </Container>
       <div className="relative border-t border-white/12">
-        <Container className="flex flex-col gap-2 py-4 text-xs text-white/64 sm:flex-row sm:items-center sm:justify-between">
+        <Container className="flex flex-col gap-2 py-4 text-sm text-white/75 sm:flex-row sm:items-center sm:justify-between">
           <p>Sumber tanaman dan zona: HerbaCode Kampung Herbal Harmony.</p>
           <p>&copy; {year} Kampung Herbal Harmony Berua.</p>
         </Container>

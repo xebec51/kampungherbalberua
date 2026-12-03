@@ -216,7 +216,7 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
           Filter kategori
         </label>
         <select
-          className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+          className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
           id="product-category"
           onChange={(event) => updateParam("kategori", event.target.value)}
           value={category}
@@ -232,7 +232,7 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
       <label className="grid gap-2 text-sm font-medium text-herbal-ink">
         Filter ketersediaan
         <select
-          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
           onChange={(event) =>
             updateParam("ketersediaan", event.target.value)
           }
@@ -249,7 +249,7 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
       <label className="grid gap-2 text-sm font-medium text-herbal-ink">
         Urutkan
         <select
-          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
           onChange={(event) => updateParam("urut", event.target.value)}
           value={sort}
         >

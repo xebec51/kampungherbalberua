@@ -68,7 +68,7 @@ export function AgeDistributionMapSection() {
 
         <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <a
-            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-herbal-green px-4 py-2.5 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-herbal-green px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             download
             href={config.downloadImage.src}
           >
@@ -76,7 +76,7 @@ export function AgeDistributionMapSection() {
             <span>Unduh PNG Resolusi Tinggi</span>
           </a>
           <a
-            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-herbal-green bg-white px-4 py-2.5 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-herbal-green bg-white px-4 py-2.5 text-sm font-medium text-herbal-green transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             href={config.displayImage.src}
             rel="noopener noreferrer"
             target="_blank"

@@ -65,7 +65,7 @@ function UploadButton() {
 
   return (
     <button
-      className="inline-flex min-h-11 w-fit items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-60"
+      className="inline-flex min-h-11 w-fit items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-60"
       disabled={pending}
       type="submit"
     >

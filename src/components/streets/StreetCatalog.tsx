@@ -177,7 +177,7 @@ export function StreetCatalog({ eyebrow, streets, title }: StreetCatalogProps) {
           Filter zona
         </label>
         <select
-          className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+          className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
           id="street-zone"
           onChange={(event) => updateParam("zona", event.target.value)}
           value={zone}
@@ -193,7 +193,7 @@ export function StreetCatalog({ eyebrow, streets, title }: StreetCatalogProps) {
       <label className="grid gap-2 text-sm font-medium text-herbal-ink">
         Urutkan
         <select
-          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
+          className="h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition-colors focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
           onChange={(event) => updateParam("urut", event.target.value)}
           value={sort}
         >

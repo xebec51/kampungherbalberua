@@ -44,7 +44,7 @@ export function NavigationLink({
     <Link
       aria-current={active ? "page" : undefined}
       className={cn(
-        "touch-manipulation rounded-lg font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2",
+        "touch-manipulation rounded-lg font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2",
         tone === "default"
           ? "focus-visible:outline-herbal-brown"
           : "focus-visible:outline-white",

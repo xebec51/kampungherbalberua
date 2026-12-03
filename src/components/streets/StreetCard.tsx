@@ -32,7 +32,7 @@ export function StreetCard({ compact = false,
           <div className={cn(compact ? "relative aspect-[16/9]" : "relative aspect-[4/3]", layout === "row" && "sm:aspect-auto sm:min-h-48")}>
             <Image
               alt={street.imageAlt}
-              className="bg-herbal-mist object-contain transition duration-500 group-hover:scale-[1.03]"
+              className="bg-herbal-mist object-contain transition-colors duration-[160ms] "
               fill
               priority={priority}
               sizes={

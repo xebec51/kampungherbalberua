@@ -245,7 +245,7 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
                     <Link
                       aria-current={item.slug === guidance.slug ? "page" : undefined}
                       className={cn(
-                        "rounded-md border px-3 py-2 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]",
+                        "rounded-md border px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]",
                         item.slug === guidance.slug
                           ? "border-[#24186f] bg-[#24186f] text-white"
                           : "border-[#24186f]/12 bg-[#fbfaf3] text-herbal-ink hover:border-[#24186f]/30 hover:bg-[#f3f0df]",

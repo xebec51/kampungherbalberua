@@ -90,7 +90,7 @@ export function MobileNavigation({ tone = "default" }: MobileNavigationProps) {
         aria-expanded={open}
         aria-label={open ? "Tutup menu navigasi" : "Buka menu navigasi"}
         className={cn(
-          "inline-flex h-11 w-11 touch-manipulation items-center justify-center rounded-full border shadow-none transition focus-visible:outline-2 focus-visible:outline-offset-2",
+          "inline-flex h-11 w-11 touch-manipulation items-center justify-center rounded-full border shadow-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2",
           tone === "hero"
             ? "border-white/[0.35] bg-white/[0.14] text-white  hover:bg-white/[0.22] focus-visible:outline-white"
             : tone === "solid"
@@ -104,7 +104,7 @@ export function MobileNavigation({ tone = "default" }: MobileNavigationProps) {
         <span
           aria-hidden="true"
           className={cn(
-            "relative block h-0.5 w-5 rounded-full bg-current transition before:absolute before:left-0 before:h-0.5 before:w-5 before:rounded-full before:bg-current before:transition after:absolute after:left-0 after:h-0.5 after:w-5 after:rounded-full after:bg-current after:transition",
+            "relative block h-0.5 w-5 rounded-full bg-current transition-colors before:absolute before:left-0 before:h-0.5 before:w-5 before:rounded-full before:bg-current before:transition-colors after:absolute after:left-0 after:h-0.5 after:w-5 after:rounded-full after:bg-current after:transition-colors",
             open
               ? "rotate-45 before:top-0 before:rotate-90 after:top-0 after:opacity-0"
               : "before:-top-1.5 after:top-1.5",
