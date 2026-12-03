@@ -219,7 +219,7 @@ export function HealthZoneAdminForm({
         </div>
         <label className="flex items-start gap-3 text-sm font-semibold text-herbal-ink">
           <input
-            className="mt-1 h-4 w-4 accent-herbal-green"
+            className="mt-1 h-4.5 w-4.5 accent-herbal-green"
             defaultChecked={zone?.featured ?? false}
             disabled={disabled}
             name="featured"

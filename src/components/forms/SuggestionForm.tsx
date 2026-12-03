@@ -206,7 +206,7 @@ export function SuggestionForm() {
           <label className="flex gap-3 text-sm leading-6 text-herbal-muted" htmlFor="anonymous">
             <input
               checked={form.anonymous}
-              className="mt-1 h-4 w-4 rounded border-herbal-green/30 text-herbal-green focus:ring-herbal-green"
+              className="mt-1 h-4.5 w-4.5 rounded border-herbal-green/30 text-herbal-green focus:ring-herbal-green"
               id="anonymous"
               onChange={(event) => handleAnonymousChange(event.target.checked)}
               type="checkbox"
@@ -218,7 +218,7 @@ export function SuggestionForm() {
             <input
               aria-describedby={errors.consent ? "consent-error" : undefined}
               checked={form.consent}
-              className="mt-1 h-4 w-4 rounded border-herbal-green/30 text-herbal-green focus:ring-herbal-green"
+              className="mt-1 h-4.5 w-4.5 rounded border-herbal-green/30 text-herbal-green focus:ring-herbal-green"
               id="consent"
               onChange={(event) => updateField("consent", event.target.checked)}
               type="checkbox"

@@ -78,7 +78,7 @@ export function AdminSidebar({ displayName, role }: AdminSidebarProps) {
           onClick={openDrawer}
           type="button"
         >
-          <Menu aria-hidden="true" className="h-4 w-4" />
+          <Menu aria-hidden="true" className="h-4.5 w-4.5" />
           Menu
         </button>
       </div>
@@ -115,7 +115,7 @@ export function AdminSidebar({ displayName, role }: AdminSidebarProps) {
                 onClick={closeDrawer}
                 type="button"
               >
-                <X aria-hidden="true" className="h-4 w-4" />
+                <X aria-hidden="true" className="h-4.5 w-4.5" />
               </button>
             </div>
             <div className="mt-5">
@@ -185,7 +185,7 @@ function AdminNavContent({
                   <Icon
                     aria-hidden="true"
                     className={cn(
-                      "h-4 w-4 shrink-0",
+                      "h-4.5 w-4.5 shrink-0",
                       active && "text-admin-accent",
                     )}
                   />
@@ -201,7 +201,7 @@ function AdminNavContent({
           className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md border border-white/25 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent"
           type="submit"
         >
-          <LogOut aria-hidden="true" className="h-4 w-4" />
+          <LogOut aria-hidden="true" className="h-4.5 w-4.5" />
           Keluar
         </button>
       </form>

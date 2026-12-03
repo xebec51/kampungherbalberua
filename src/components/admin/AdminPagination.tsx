@@ -118,7 +118,7 @@ function PaginationChevron({ direction }: { direction: "left" | "right" }) {
   return (
     <svg
       aria-hidden="true"
-      className="h-4 w-4"
+      className="h-4.5 w-4.5"
       fill="none"
       viewBox="0 0 20 20"
       xmlns="http://www.w3.org/2000/svg"
@@ -128,7 +128,7 @@ function PaginationChevron({ direction }: { direction: "left" | "right" }) {
         stroke="currentColor"
         strokeLinecap="round"
         strokeLinejoin="round"
-        strokeWidth="2"
+        strokeWidth="1.5"
       />
     </svg>
   );

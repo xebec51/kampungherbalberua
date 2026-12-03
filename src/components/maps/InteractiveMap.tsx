@@ -40,7 +40,7 @@ export function InteractiveMap() {
           <MapControls showLocate showZoom />
           <MapMarker latitude={complexCoordinates[1]} longitude={complexCoordinates[0]}>
             <MarkerContent>
-              <div className="h-4 w-4 rounded-full border-2 border-white bg-herbal-green shadow-none" />
+              <div className="h-4.5 w-4.5 rounded-full border-2 border-white bg-herbal-green shadow-none" />
             </MarkerContent>
             <MarkerPopup>
               <p className="text-sm font-bold text-herbal-ink">

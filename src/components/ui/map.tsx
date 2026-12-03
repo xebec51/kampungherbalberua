@@ -607,7 +607,7 @@ function MarkerContent({ children, className }: MarkerContentProps) {
 
 function DefaultMarkerIcon() {
   return (
-    <div className="relative h-4 w-4 rounded-full border-2 border-white bg-blue-500 shadow-none" />
+    <div className="relative h-4.5 w-4.5 rounded-full border-2 border-white bg-blue-500 shadow-none" />
   );
 }
 
@@ -616,7 +616,7 @@ function PopupCloseButton({ onClick }: { onClick: () => void }) {
     <button
       type="button"
       onClick={onClick}
-      aria-label="Close popup"
+      aria-label="Tutup informasi lokasi"
       className="hover:bg-herbal-soft text-herbal-ink absolute top-1 right-1 z-10 inline-flex size-5 cursor-pointer items-center justify-center rounded-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
     >
       <X className="size-3.5" />
@@ -930,10 +930,10 @@ function MapControls({
     >
       {showZoom && (
         <ControlGroup>
-          <ControlButton onClick={handleZoomIn} label="Zoom in">
+          <ControlButton onClick={handleZoomIn} label="Perbesar peta">
             <Plus className="size-4" />
           </ControlButton>
-          <ControlButton onClick={handleZoomOut} label="Zoom out">
+          <ControlButton onClick={handleZoomOut} label="Perkecil peta">
             <Minus className="size-4" />
           </ControlButton>
         </ControlGroup>
@@ -947,7 +947,7 @@ function MapControls({
         <ControlGroup>
           <ControlButton
             onClick={handleLocate}
-            label="Find my location"
+            label="Temukan lokasi saya"
             disabled={waitingForLocation}
           >
             {waitingForLocation ? (
@@ -960,7 +960,7 @@ function MapControls({
       )}
       {showFullscreen && (
         <ControlGroup>
-          <ControlButton onClick={handleFullscreen} label="Toggle fullscreen">
+          <ControlButton onClick={handleFullscreen} label="Ubah layar penuh">
             <Maximize className="size-4" />
           </ControlButton>
         </ControlGroup>
@@ -995,7 +995,7 @@ function CompassButton({ onClick }: { onClick: () => void }) {
   }, [map]);
 
   return (
-    <ControlButton onClick={onClick} label="Reset bearing to north">
+    <ControlButton onClick={onClick} label="Arahkan ke utara">
       <svg
         ref={compassRef}
         viewBox="0 0 24 24"

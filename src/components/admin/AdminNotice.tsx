@@ -21,7 +21,7 @@ export function AdminNotice({ message, tone = "success" }: AdminNoticeProps) {
       className={`flex items-center gap-2 rounded-md border px-4 py-3 text-sm font-medium ${classes}`}
       role="status"
     >
-      <Icon aria-hidden="true" className="h-4 w-4 shrink-0" />
+      <Icon aria-hidden="true" className="h-4.5 w-4.5 shrink-0" />
       {message}
     </p>
   );

@@ -25,7 +25,7 @@ export function HeroSection() {
         <StaggerGroup amount={0.35} className="max-w-4xl" staggerDelay={0.1}>
           <StaggerItem>
             <p className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-white/10 px-3.5 py-2 text-xs font-bold uppercase tracking-[0.15em] text-herbal-gold  sm:text-sm">
-              <MapPin aria-hidden="true" className="h-4 w-4" />
+              <MapPin aria-hidden="true" className="h-4.5 w-4.5" />
               RT 009/RW 006 Kelurahan Berua
             </p>
           </StaggerItem>
@@ -54,7 +54,7 @@ export function HeroSection() {
                 className="flex min-h-14 items-center justify-center gap-2 rounded-xl bg-herbal-gold px-7 py-3 text-base font-bold !text-herbal-ink shadow-none transition-colors hover:bg-white"
               >
                 Jelajahi Tanaman
-                <ArrowRight aria-hidden="true" className="h-5 w-5" />
+                <ArrowRight aria-hidden="true" className="h-4.5 w-4.5" />
               </HoverCard>
             </Link>
             <Link
@@ -65,7 +65,7 @@ export function HeroSection() {
                 as="div"
                 className="flex min-h-14 items-center justify-center gap-2 rounded-xl border border-white/[0.55] bg-white/[0.12] px-7 py-3 text-base font-bold text-white shadow-none  transition-colors hover:bg-white hover:!text-[#111b15]"
               >
-                <Leaf aria-hidden="true" className="h-5 w-5" />
+                <Leaf aria-hidden="true" className="h-4.5 w-4.5" />
                 Lihat Jalan Tematik
               </HoverCard>
             </Link>

@@ -57,7 +57,7 @@ export function QuickAccessSection() {
                 href={item.href}
               >
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-herbal-green text-white shadow-none sm:h-12 sm:w-12">
-                  <item.icon aria-hidden="true" className="h-5 w-5 sm:h-6 sm:w-6" />
+                  <item.icon aria-hidden="true" className="h-4.5 w-4.5 sm:h-6 sm:w-6" />
                 </span>
                 <span className="min-w-0 flex-1 min-[360px]:mt-4 min-[360px]:block sm:mt-5">
                   <span className="block pr-7 text-base font-bold leading-tight text-herbal-ink group-hover:text-herbal-green sm:text-lg">
@@ -67,7 +67,7 @@ export function QuickAccessSection() {
                     {item.description}
                   </span>
                 </span>
-                <ArrowUpRight aria-hidden="true" className="absolute right-4 top-4 h-5 w-5 text-herbal-green transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 sm:right-5 sm:top-5" />
+                <ArrowUpRight aria-hidden="true" className="absolute right-4 top-4 h-4.5 w-4.5 text-herbal-green transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 sm:right-5 sm:top-5" />
               </Link>
             </StaggerItem>
           ))}

@@ -72,7 +72,7 @@ export function AgeDistributionMapSection() {
             download
             href={config.downloadImage.src}
           >
-            <Download aria-hidden="true" className="h-4 w-4" />
+            <Download aria-hidden="true" className="h-4.5 w-4.5" />
             <span>Unduh PNG Resolusi Tinggi</span>
           </a>
           <a
@@ -81,7 +81,7 @@ export function AgeDistributionMapSection() {
             rel="noopener noreferrer"
             target="_blank"
           >
-            <ExternalLink aria-hidden="true" className="h-4 w-4" />
+            <ExternalLink aria-hidden="true" className="h-4.5 w-4.5" />
             <span>Buka Gambar Ukuran Penuh</span>
           </a>
         </div>
@@ -89,7 +89,7 @@ export function AgeDistributionMapSection() {
         <div className="mt-5 flex gap-3 rounded-md border border-herbal-green/12 bg-herbal-soft/75 p-4">
           <ShieldCheck
             aria-hidden="true"
-            className="mt-0.5 h-5 w-5 shrink-0 text-herbal-green"
+            className="mt-0.5 h-4.5 w-4.5 shrink-0 text-herbal-green"
           />
           <p
             className="text-sm leading-6 text-herbal-muted"

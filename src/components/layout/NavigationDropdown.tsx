@@ -173,7 +173,7 @@ export function NavigationDropdown({
             stroke="currentColor"
             strokeLinecap="round"
             strokeLinejoin="round"
-            strokeWidth="1.8"
+            strokeWidth="1.5"
           />
         </svg>
       </button>

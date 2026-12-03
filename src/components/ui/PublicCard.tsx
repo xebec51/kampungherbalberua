@@ -70,7 +70,7 @@ export function PublicCardAction({
       <span>{children}</span>
       <ChevronRight
         aria-hidden="true"
-        className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover/card:translate-x-0.5"
+        className="h-4.5 w-4.5 shrink-0 transition-transform duration-300 group-hover/card:translate-x-0.5"
       />
     </Link>
   );

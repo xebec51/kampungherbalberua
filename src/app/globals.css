@@ -96,6 +96,10 @@ textarea {
   font: inherit;
 }
 
+.lucide {
+  stroke-width: 1.5;
+}
+
 ::selection {
   background: var(--brand-green);
   color: #ffffff;

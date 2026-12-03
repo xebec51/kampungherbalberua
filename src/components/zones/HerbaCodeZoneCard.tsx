@@ -17,7 +17,7 @@ export function HerbaCodeZoneCard({ zone }: HerbaCodeZoneCardProps) {
     <PublicCard>
       <div className="brand-pattern relative min-h-24 bg-herbal-green px-4 py-4 text-white sm:min-h-28 sm:px-5 sm:py-5">
         <span className="inline-flex h-11 w-11 items-center justify-center rounded-[0.7rem] bg-white/12 text-herbal-gold ring-1 ring-white/18 sm:h-11 sm:w-11 sm:rounded-xl">
-          <ZoneIcon className="h-5 w-5 sm:h-6 sm:w-6" zoneSlug={zone.slug} />
+          <ZoneIcon className="h-4.5 w-4.5 sm:h-6 sm:w-6" zoneSlug={zone.slug} />
         </span>
         <p className="mt-3 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-white/72 sm:mt-4 sm:text-xs sm:tracking-[0.14em]">
           Zona kesehatan

@@ -42,7 +42,7 @@ export function MapPreviewSection() {
               </div>
               <div className="absolute inset-x-6 bottom-6 flex items-center justify-between gap-3 rounded-2xl border border-white/70 bg-white/90 px-4 py-3 text-sm font-bold text-herbal-deep shadow-none  sm:inset-x-8 sm:bottom-8">
                 <span>{communityMapConfig.mapStatus}</span>
-                <ArrowUpRight aria-hidden="true" className="h-5 w-5 text-herbal-green transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                <ArrowUpRight aria-hidden="true" className="h-4.5 w-4.5 text-herbal-green transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </div>
             </Link>
           </Reveal>
@@ -68,7 +68,7 @@ export function MapPreviewSection() {
                   target="_blank"
                 >
                   Buka di Google Maps
-                  <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                  <ArrowUpRight aria-hidden="true" className="h-4.5 w-4.5" />
                 </a>
               </div>
             </Reveal>
@@ -76,7 +76,7 @@ export function MapPreviewSection() {
             <Reveal delay={0.12}>
               <div className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-none">
                 <div className="flex items-start gap-3">
-                  <ShieldCheck aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-herbal-green" />
+                  <ShieldCheck aria-hidden="true" className="mt-0.5 h-4.5 w-4.5 shrink-0 text-herbal-green" />
                   <div>
                     <h3 className="text-sm font-bold text-herbal-ink">Peta yang menjaga privasi</h3>
                     <p className="mt-1.5 text-sm leading-6 text-herbal-muted">

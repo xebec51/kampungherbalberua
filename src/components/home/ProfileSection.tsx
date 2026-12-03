@@ -33,7 +33,7 @@ export function ProfileSection() {
               <LinkButton href="/tentang">Baca Profil Kampung</LinkButton>
               <LinkButton className="border-white/25 bg-white/10 !text-white hover:bg-white hover:!text-herbal-deep" href="/tim" variant="secondary">
                 Kenali Tim KKN
-                <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
+                <ArrowRight aria-hidden="true" className="ml-2 h-4.5 w-4.5" />
               </LinkButton>
             </div>
           </div>
