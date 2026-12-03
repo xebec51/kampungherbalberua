@@ -1,0 +1,969 @@
+{
+  "capturedAt": "2026-12-03T14:42:52.507Z",
+  "source": "Snapshot HTML Preview 0562853, dibaca saat smoke test 3 Desember 2026; angka tidak dibuat ulang oleh prototipe",
+  "title": "Kampung Herbal Harmony Berua",
+  "metrics": [
+    {
+      "label": "Zona",
+      "value": "20"
+    },
+    {
+      "label": "Tanaman unik",
+      "value": "88"
+    },
+    {
+      "label": "Relasi tanaman-zona",
+      "value": "205"
+    }
+  ],
+  "streets": [
+    {
+      "title": "Jl. Digestia",
+      "paragraphs": [
+        "Jalan tematik",
+        "Jalan tematik untuk zona pencernaan.",
+        "15 entri tanaman"
+      ],
+      "image": {
+        "src": "/images/streets/digestia.jpg",
+        "alt": "Papan tanaman di Jl. Digestia"
+      },
+      "href": "/jalan/digestia"
+    },
+    {
+      "title": "Jl. Respiria",
+      "paragraphs": [
+        "Jalan tematik",
+        "Jalan tematik untuk zona pernapasan.",
+        "10 entri tanaman"
+      ],
+      "image": {
+        "src": "/images/streets/respiria.jpg",
+        "alt": "Papan tanaman di Jl. Respiria"
+      },
+      "href": "/jalan/respiria"
+    },
+    {
+      "title": "Jl. Glycemia",
+      "paragraphs": [
+        "Jalan tematik",
+        "Jalan tematik untuk zona gula darah.",
+        "10 entri tanaman"
+      ],
+      "image": {
+        "src": "/images/streets/glycemia.jpg",
+        "alt": "Papan tanaman di Jl. Glycemia"
+      },
+      "href": "/jalan/glycemia"
+    },
+    {
+      "title": "Jl. Lipidia",
+      "paragraphs": [
+        "Jalan tematik",
+        "Jalan tematik untuk zona lemak sehat.",
+        "10 entri tanaman"
+      ],
+      "image": {
+        "src": "/images/streets/lipidia.jpg",
+        "alt": "Papan tanaman di Jl. Lipidia"
+      },
+      "href": "/jalan/lipidia"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Pegagan",
+      "paragraphs": [
+        "RT 009/RW 006 · Kelurahan Berua",
+        "Kenali tanaman obat keluarga, zona kesehatan, jalan tematik, dan karya warga RT 009/RW 006 Kelurahan Berua.",
+        "Tanaman dalam katalog",
+        "Centella asiatica (L.) Urb."
+      ],
+      "text": "RT 009/RW 006 · Kelurahan BeruaKampung Herbal Harmony BeruaKenali tanaman obat keluarga, zona kesehatan, jalan tematik, dan karya warga RT 009/RW 006 Kelurahan Berua.Jelajahi TanamanLihat Jalan TematikKredit gambar · CC BY-SA 4.0Centella asiatica 6107 oleh Vengolis, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Centella_asiatica_6107.jpgSumber gambarCC BY-SA 4.0Perubahan: Metadata EXIF/GPS dihapus; dikonversi ke WebP; ukuran disesuaikan untuk web.Tanaman dalam katalogPegaganCentella asiatica (L.) Urb.",
+      "images": [
+        {
+          "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-pegagan/cover-8d3a78a7ee45.webp",
+          "alt": "Foto tanaman Pegagan (Centella asiatica)"
+        }
+      ],
+      "links": [
+        {
+          "text": "Jelajahi Tanaman",
+          "href": "/tanaman"
+        },
+        {
+          "text": "Lihat Jalan Tematik",
+          "href": "/jalan"
+        },
+        {
+          "text": "Sumber gambar",
+          "href": "https://commons.wikimedia.org/wiki/File:Centella_asiatica_6107.jpg"
+        },
+        {
+          "text": "CC BY-SA 4.0",
+          "href": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "heading": "Apa yang ingin Anda jelajahi?",
+      "paragraphs": [
+        "Mulai dari sini",
+        "Pilih jalur tercepat menuju informasi yang Anda butuhkan."
+      ],
+      "text": "Mulai dari siniApa yang ingin Anda jelajahi?Pilih jalur tercepat menuju informasi yang Anda butuhkan.Tanaman TOGANama tanaman, bagian yang digunakan, dan pemanfaatan tradisional.Zona KesehatanTanaman dan materi edukasi menurut zona HerbaCode.Peta KampungDenah wilayah, jalan tematik, dan lokasi kompleks.Jalan TematikDokumentasi papan dan tanaman pada sembilan jalan.",
+      "images": [],
+      "links": [
+        {
+          "text": "Tanaman TOGANama tanaman, bagian yang digunakan, dan pemanfaatan tradisional.",
+          "href": "/tanaman"
+        },
+        {
+          "text": "Zona KesehatanTanaman dan materi edukasi menurut zona HerbaCode.",
+          "href": "/zona-kesehatan"
+        },
+        {
+          "text": "Peta KampungDenah wilayah, jalan tematik, dan lokasi kompleks.",
+          "href": "/peta"
+        },
+        {
+          "text": "Jalan TematikDokumentasi papan dan tanaman pada sembilan jalan.",
+          "href": "/jalan"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "heading": "Data tanaman dan zona dari dokumen HerbaCode",
+      "paragraphs": [
+        "HerbaCode"
+      ],
+      "text": "HerbaCodeData tanaman dan zona dari dokumen HerbaCodeHerbaCode menghubungkan tanaman, zona kesehatan, bagian yang digunakan, perhatian, dan pemanfaatan tradisional dalam data yang mudah ditelusuri.Jelajahi Katalog TanamanZona20Tanaman unik88Relasi tanaman-zona205",
+      "images": [],
+      "links": [
+        {
+          "text": "Jelajahi Katalog Tanaman",
+          "href": "/tanaman"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "heading": "Rute tematik Kampung Herbal",
+      "paragraphs": [
+        "Jalan Tematik",
+        "Jalan tematik",
+        "Jalan tematik untuk zona pencernaan.",
+        "15 entri tanaman",
+        "Jalan tematik",
+        "Jalan tematik untuk zona pernapasan.",
+        "10 entri tanaman",
+        "Jalan tematik",
+        "Jalan tematik untuk zona gula darah.",
+        "10 entri tanaman",
+        "Jalan tematik",
+        "Jalan tematik untuk zona lemak sehat.",
+        "10 entri tanaman"
+      ],
+      "text": "Jalan TematikRute tematik Kampung HerbalSembilan jalan tematik ditata sebagai penanda fisik kampung. Setiap jalan memakai foto papan asli dan daftar tanaman dari katalog poster.Lihat Semua JalanGeser untuk melihat pilihan lainJalan tematikJl. DigestiaJalan tematik untuk zona pencernaan.15 entri tanamanJalan tematikJl. RespiriaJalan tematik untuk zona pernapasan.10 entri tanamanJalan tematikJl. GlycemiaJalan tematik untuk zona gula darah.10 entri tanamanJalan tematikJl. LipidiaJalan tematik untuk zona lemak sehat.10 entri tanaman",
+      "images": [
+        {
+          "src": "/images/streets/digestia.jpg",
+          "alt": "Papan tanaman di Jl. Digestia"
+        },
+        {
+          "src": "/images/streets/respiria.jpg",
+          "alt": "Papan tanaman di Jl. Respiria"
+        },
+        {
+          "src": "/images/streets/glycemia.jpg",
+          "alt": "Papan tanaman di Jl. Glycemia"
+        },
+        {
+          "src": "/images/streets/lipidia.jpg",
+          "alt": "Papan tanaman di Jl. Lipidia"
+        }
+      ],
+      "links": [
+        {
+          "text": "Lihat Semua Jalan",
+          "href": "/jalan"
+        },
+        {
+          "text": "Jalan tematikJl. DigestiaJalan tematik untuk zona pencernaan.15 entri tanaman",
+          "href": "/jalan/digestia"
+        },
+        {
+          "text": "Jalan tematikJl. RespiriaJalan tematik untuk zona pernapasan.10 entri tanaman",
+          "href": "/jalan/respiria"
+        },
+        {
+          "text": "Jalan tematikJl. GlycemiaJalan tematik untuk zona gula darah.10 entri tanaman",
+          "href": "/jalan/glycemia"
+        },
+        {
+          "text": "Jalan tematikJl. LipidiaJalan tematik untuk zona lemak sehat.10 entri tanaman",
+          "href": "/jalan/lipidia"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "heading": "Jelajahi Zona Kesehatan",
+      "paragraphs": [
+        "Zona Kesehatan",
+        "Jl. Imun",
+        "Sistem imun membantu tubuh mengenali dan merespons kuman, zat asing, serta perubahan sel yang berpotensi mengganggu kesehatan. Zona ini menekankan kebiasaan dasar seperti gizi seimbang, tidur cukup, aktivitas fisik, dan kebersihan.",
+        "Jl. Digestia",
+        "Sistem pencernaan mengolah makanan, menyerap zat gizi, dan membuang sisa yang tidak diperlukan tubuh. Zona ini membahas kebiasaan makan seimbang, cukup serat, hidrasi, dan pola hidup yang mendukung fungsi cerna.",
+        "Ginjal membantu menyaring darah, membuang sisa metabolisme, dan mengatur cairan tubuh. Zona ini membahas perhatian umum terhadap kesehatan ginjal, termasuk cukup minum, tekanan darah, gula darah, dan pemeriksaan bila berisiko.",
+        "Jl. Hepatia",
+        "Hati memproses zat gizi, membantu produksi empedu, dan mengolah obat maupun zat sisa agar dapat digunakan atau dibuang tubuh. Zona ini menekankan kebiasaan yang mendukung kerja hati secara umum."
+      ],
+      "text": "Zona KesehatanJelajahi Zona KesehatanZona HerbaCode mengelompokkan tanaman berdasarkan tema kesehatan dan menyimpan manfaat sesuai zona masing-masing.Lihat Semua ZonaGeser untuk melihat pilihan lainHerbaCode · 11 tanamanZona Imunitas KuatJl. ImunSistem imun membantu tubuh mengenali dan merespons kuman, zat asing, serta perubahan sel yang berpotensi mengganggu kesehatan. Zona ini menekankan kebiasaan dasar seperti gizi seimbang, tidur cukup, aktivitas fisik, dan kebersihan.Lihat detail zonaHerbaCode · 15 tanamanZona Pencernaan SehatJl. DigestiaSistem pencernaan mengolah makanan, menyerap zat gizi, dan membuang sisa yang tidak diperlukan tubuh. Zona ini membahas kebiasaan makan seimbang, cukup serat, hidrasi, dan pola hidup yang mendukung fungsi cerna.Lihat detail zonaHerbaCode · 10 tanamanZona Ginjal SehatGinjal membantu menyaring darah, membuang sisa metabolisme, dan mengatur cairan tubuh. Zona ini membahas perhatian umum terhadap kesehatan ginjal, termasuk cukup minum, tekanan darah, gula darah, dan pemeriksaan bila berisiko.Lihat detail zonaHerbaCode · 10 tanamanZona Hati SehatJl. HepatiaHati memproses zat gizi, membantu produksi empedu, dan mengolah obat maupun zat sisa agar dapat digunakan atau dibuang tubuh. Zona ini menekankan kebiasaan yang mendukung kerja hati secara umum.Lihat detail zona",
+      "images": [],
+      "links": [
+        {
+          "text": "Lihat Semua Zona",
+          "href": "/zona-kesehatan"
+        },
+        {
+          "text": "Zona Imunitas Kuat",
+          "href": "/zona-kesehatan/imunitas-kuat"
+        },
+        {
+          "text": "Lihat detail zona",
+          "href": "/zona-kesehatan/imunitas-kuat"
+        },
+        {
+          "text": "Zona Pencernaan Sehat",
+          "href": "/zona-kesehatan/pencernaan-sehat"
+        },
+        {
+          "text": "Lihat detail zona",
+          "href": "/zona-kesehatan/pencernaan-sehat"
+        },
+        {
+          "text": "Zona Ginjal Sehat",
+          "href": "/zona-kesehatan/ginjal-sehat"
+        },
+        {
+          "text": "Lihat detail zona",
+          "href": "/zona-kesehatan/ginjal-sehat"
+        },
+        {
+          "text": "Zona Hati Sehat",
+          "href": "/zona-kesehatan/hati-sehat"
+        },
+        {
+          "text": "Lihat detail zona",
+          "href": "/zona-kesehatan/hati-sehat"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Zona Imunitas Kuat",
+          "paragraphs": [
+            "Jl. Imun",
+            "Sistem imun membantu tubuh mengenali dan merespons kuman, zat asing, serta perubahan sel yang berpotensi mengganggu kesehatan. Zona ini menekankan kebiasaan dasar seperti gizi seimbang, tidur cukup, aktivitas fisik, dan kebersihan."
+          ],
+          "spans": [
+            "HerbaCode · 11 tanaman",
+            "Lihat detail zona"
+          ],
+          "image": null,
+          "href": "/zona-kesehatan/imunitas-kuat"
+        },
+        {
+          "title": "Zona Pencernaan Sehat",
+          "paragraphs": [
+            "Jl. Digestia",
+            "Sistem pencernaan mengolah makanan, menyerap zat gizi, dan membuang sisa yang tidak diperlukan tubuh. Zona ini membahas kebiasaan makan seimbang, cukup serat, hidrasi, dan pola hidup yang mendukung fungsi cerna."
+          ],
+          "spans": [
+            "HerbaCode · 15 tanaman",
+            "Lihat detail zona"
+          ],
+          "image": null,
+          "href": "/zona-kesehatan/pencernaan-sehat"
+        },
+        {
+          "title": "Zona Ginjal Sehat",
+          "paragraphs": [
+            "Ginjal membantu menyaring darah, membuang sisa metabolisme, dan mengatur cairan tubuh. Zona ini membahas perhatian umum terhadap kesehatan ginjal, termasuk cukup minum, tekanan darah, gula darah, dan pemeriksaan bila berisiko."
+          ],
+          "spans": [
+            "HerbaCode · 10 tanaman",
+            "Lihat detail zona"
+          ],
+          "image": null,
+          "href": "/zona-kesehatan/ginjal-sehat"
+        },
+        {
+          "title": "Zona Hati Sehat",
+          "paragraphs": [
+            "Jl. Hepatia",
+            "Hati memproses zat gizi, membantu produksi empedu, dan mengolah obat maupun zat sisa agar dapat digunakan atau dibuang tubuh. Zona ini menekankan kebiasaan yang mendukung kerja hati secara umum."
+          ],
+          "spans": [
+            "HerbaCode · 10 tanaman",
+            "Lihat detail zona"
+          ],
+          "image": null,
+          "href": "/zona-kesehatan/hati-sehat"
+        }
+      ]
+    },
+    {
+      "heading": "Kenali tanaman herbal kampung",
+      "paragraphs": [
+        "Tanaman Pilihan",
+        "Centella asiatica (L.) Urb.",
+        "Moringa oleifera Lam.",
+        "Curcuma longa L.",
+        "Hibiscus sabdariffa L."
+      ],
+      "text": "Tanaman PilihanKenali tanaman herbal kampungCuplikan tanaman dari HerbaCode Kampung Herbal Harmony, termasuk tanaman yang muncul di beberapa zona kesehatan.Lihat Semua TanamanGeser untuk melihat pilihan lainHerbaCode12 zonaPegaganCentella asiatica (L.) Urb.Buka profil tanamanHerbaCode10 zonaKelorMoringa oleifera Lam.Buka profil tanamanHerbaCode10 zonaKunyitCurcuma longa L.Buka profil tanamanHerbaCode10 zonaRosellaHibiscus sabdariffa L.Buka profil tanaman",
+      "images": [
+        {
+          "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-pegagan/cover-8d3a78a7ee45.webp",
+          "alt": "Foto tanaman Pegagan (Centella asiatica)"
+        },
+        {
+          "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-kelor/cover-84c16d4b95c0.webp",
+          "alt": "Foto tanaman Kelor (Moringa oleifera)"
+        },
+        {
+          "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/kunyit/cover-1cf979351e5c.webp",
+          "alt": "Foto Kunyit"
+        },
+        {
+          "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-rosella/cover-37bfb7da2d1b.webp",
+          "alt": "Foto tanaman Rosella (Hibiscus sabdariffa)"
+        }
+      ],
+      "links": [
+        {
+          "text": "Lihat Semua Tanaman",
+          "href": "/tanaman"
+        },
+        {
+          "text": "Pegagan",
+          "href": "/tanaman/pegagan"
+        },
+        {
+          "text": "Buka profil tanaman",
+          "href": "/tanaman/pegagan"
+        },
+        {
+          "text": "Kelor",
+          "href": "/tanaman/kelor"
+        },
+        {
+          "text": "Buka profil tanaman",
+          "href": "/tanaman/kelor"
+        },
+        {
+          "text": "Kunyit",
+          "href": "/tanaman/kunyit"
+        },
+        {
+          "text": "Buka profil tanaman",
+          "href": "/tanaman/kunyit"
+        },
+        {
+          "text": "Rosella",
+          "href": "/tanaman/rosella"
+        },
+        {
+          "text": "Buka profil tanaman",
+          "href": "/tanaman/rosella"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Pegagan",
+          "paragraphs": [
+            "Centella asiatica (L.) Urb."
+          ],
+          "spans": [
+            "HerbaCode",
+            "12 zona",
+            "Buka profil tanaman"
+          ],
+          "image": {
+            "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-pegagan/cover-8d3a78a7ee45.webp",
+            "alt": "Foto tanaman Pegagan (Centella asiatica)"
+          },
+          "href": "/tanaman/pegagan"
+        },
+        {
+          "title": "Kelor",
+          "paragraphs": [
+            "Moringa oleifera Lam."
+          ],
+          "spans": [
+            "HerbaCode",
+            "10 zona",
+            "Buka profil tanaman"
+          ],
+          "image": {
+            "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-kelor/cover-84c16d4b95c0.webp",
+            "alt": "Foto tanaman Kelor (Moringa oleifera)"
+          },
+          "href": "/tanaman/kelor"
+        },
+        {
+          "title": "Kunyit",
+          "paragraphs": [
+            "Curcuma longa L."
+          ],
+          "spans": [
+            "HerbaCode",
+            "10 zona",
+            "Buka profil tanaman"
+          ],
+          "image": {
+            "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/kunyit/cover-1cf979351e5c.webp",
+            "alt": "Foto Kunyit"
+          },
+          "href": "/tanaman/kunyit"
+        },
+        {
+          "title": "Rosella",
+          "paragraphs": [
+            "Hibiscus sabdariffa L."
+          ],
+          "spans": [
+            "HerbaCode",
+            "10 zona",
+            "Buka profil tanaman"
+          ],
+          "image": {
+            "src": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-rosella/cover-37bfb7da2d1b.webp",
+            "alt": "Foto tanaman Rosella (Hibiscus sabdariffa)"
+          },
+          "href": "/tanaman/rosella"
+        }
+      ]
+    },
+    {
+      "heading": "Jelajahi berdasarkan kebutuhan",
+      "paragraphs": [
+        "Topik Kesehatan",
+        "Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga kadar kolesterol tetap seimbang.",
+        "8 tanaman terkait",
+        "Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga kadar gula darah.",
+        "8 tanaman terkait",
+        "Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu kenyamanan lambung.",
+        "8 tanaman terkait",
+        "Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga daya tahan tubuh saat demam.",
+        "8 tanaman terkait"
+      ],
+      "text": "Topik KesehatanJelajahi berdasarkan kebutuhanTemukan materi edukasi umum dan tanaman yang secara tradisional digunakan untuk membantu sesuai topik kesehatan.Lihat Semua TopikGeser untuk melihat pilihan lainHiperkolesterolemiaKumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga kadar kolesterol tetap seimbang.8 tanaman terkaitDiabetes MelitusKumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga kadar gula darah.8 tanaman terkaitGastritis (Maag)Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu kenyamanan lambung.8 tanaman terkaitDemamKumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga daya tahan tubuh saat demam.8 tanaman terkait",
+      "images": [],
+      "links": [
+        {
+          "text": "Lihat Semua Topik",
+          "href": "/penyakit"
+        },
+        {
+          "text": "HiperkolesterolemiaKumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga kadar kolesterol tetap seimbang.8 tanaman terkait",
+          "href": "/penyakit/hiperkolesterolemia"
+        },
+        {
+          "text": "Diabetes MelitusKumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga kadar gula darah.8 tanaman terkait",
+          "href": "/penyakit/diabetes-melitus"
+        },
+        {
+          "text": "Gastritis (Maag)Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu kenyamanan lambung.8 tanaman terkait",
+          "href": "/penyakit/gastritis-maag"
+        },
+        {
+          "text": "DemamKumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga daya tahan tubuh saat demam.8 tanaman terkait",
+          "href": "/penyakit/demam"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Hiperkolesterolemia",
+          "paragraphs": [
+            "Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga kadar kolesterol tetap seimbang.",
+            "8 tanaman terkait"
+          ],
+          "spans": [],
+          "image": null
+        },
+        {
+          "title": "Diabetes Melitus",
+          "paragraphs": [
+            "Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga kadar gula darah.",
+            "8 tanaman terkait"
+          ],
+          "spans": [],
+          "image": null
+        },
+        {
+          "title": "Gastritis (Maag)",
+          "paragraphs": [
+            "Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu kenyamanan lambung.",
+            "8 tanaman terkait"
+          ],
+          "spans": [],
+          "image": null
+        },
+        {
+          "title": "Demam",
+          "paragraphs": [
+            "Kumpulan tanaman yang secara tradisional dimanfaatkan untuk membantu menjaga daya tahan tubuh saat demam.",
+            "8 tanaman terkait"
+          ],
+          "spans": [],
+          "image": null
+        }
+      ]
+    },
+    {
+      "heading": "Peta Kompleks Kampung Herbal",
+      "paragraphs": [
+        "Pemetaan Kampung",
+        "Denah Kompleks",
+        "Dokumentasi visual ini tidak memuat nama, nomor telepon, maupun data kesehatan perorangan.",
+        "9 jalan tematik terpetakan",
+        "Mencari data program terbaru? Lihat peta persebaran kelompok usia"
+      ],
+      "text": "Pemetaan KampungPeta Kompleks Kampung HerbalLihat susunan jalan tematik, zona edukasi, dan fasilitas kampung tanpa menampilkan titik rumah atau data pribadi warga.Lihat Peta KampungDenah KompleksLokasi Kampung Herbal Harmony BeruaRT 009/RW 006Kelurahan BeruaKecamatan BiringkanayaBuka di Google MapsPeta yang menjaga privasiDokumentasi visual ini tidak memuat nama, nomor telepon, maupun data kesehatan perorangan.9 jalan tematik terpetakanMencari data program terbaru? Lihat peta persebaran kelompok usia",
+      "images": [
+        {
+          "src": "/images/peta/peta-visual-kampung-harmony.webp",
+          "alt": "Peta visual Kampung Herbal Harmony Berua"
+        }
+      ],
+      "links": [
+        {
+          "text": "Lihat Peta Kampung",
+          "href": "/peta"
+        },
+        {
+          "text": "Denah Kompleks",
+          "href": "/peta"
+        },
+        {
+          "text": "Buka di Google Maps",
+          "href": "https://maps.app.goo.gl/LZi2bArDspCxwpgn6"
+        },
+        {
+          "text": "Lihat peta persebaran kelompok usia",
+          "href": "/kinerja-rt#peta-kelompok-usia"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "heading": "Produk Kampung Herbal",
+      "paragraphs": [
+        "Produk Warga",
+        "Teh bubuk dari kelopak bunga telang dan rempah pilihan, menghasilkan seduhan ungu yang kaya antioksidan dan menenangkan.",
+        "Hubungi untuk harga",
+        "Racikan bubuk empon-empon dari temulawak, jahe merah, dan kunyit, diseduh sebagai teh hangat sehari-hari untuk menjaga daya tahan tubuh dan pencernaan.",
+        "Hubungi untuk harga",
+        "Teh bubuk jahe merah dengan kayu manis dan rempah hangat lain, diseduh untuk meredakan masuk angin dan menjaga daya tahan tubuh.",
+        "Hubungi untuk harga",
+        "Bubuk daun kelor dicampur rempah hangat, diseduh sebagai teh harian untuk menjaga stamina dan kadar kolesterol.",
+        "Hubungi untuk harga"
+      ],
+      "text": "Produk WargaProduk Kampung HerbalCuplikan produk warga yang dapat dipesan langsung melalui WhatsApp.Lihat Katalog ProdukGeser untuk melihat pilihan lainIlustrasiBunga Telang RempahTeh bubuk dari kelopak bunga telang dan rempah pilihan, menghasilkan seduhan ungu yang kaya antioksidan dan menenangkan.Hubungi untuk hargaIlustrasiEmpon-EmponRacikan bubuk empon-empon dari temulawak, jahe merah, dan kunyit, diseduh sebagai teh hangat sehari-hari untuk menjaga daya tahan tubuh dan pencernaan.Hubungi untuk hargaIlustrasiJahe RempahTeh bubuk jahe merah dengan kayu manis dan rempah hangat lain, diseduh untuk meredakan masuk angin dan menjaga daya tahan tubuh.Hubungi untuk hargaIlustrasiKelor RempahBubuk daun kelor dicampur rempah hangat, diseduh sebagai teh harian untuk menjaga stamina dan kadar kolesterol.Hubungi untuk harga",
+      "images": [
+        {
+          "src": "/images/products/bunga-telang-rempah.jpg",
+          "alt": "Ilustrasi produk Bunga Telang Rempah"
+        },
+        {
+          "src": "/images/products/empon-empon.jpg",
+          "alt": "Ilustrasi produk Empon-Empon"
+        },
+        {
+          "src": "/images/products/jahe-rempah.jpg",
+          "alt": "Ilustrasi produk Jahe Rempah"
+        },
+        {
+          "src": "/images/products/kelor-rempah.jpg",
+          "alt": "Ilustrasi produk Kelor Rempah"
+        }
+      ],
+      "links": [
+        {
+          "text": "Lihat Katalog Produk",
+          "href": "/produk"
+        },
+        {
+          "text": "IlustrasiBunga Telang RempahTeh bubuk dari kelopak bunga telang dan rempah pilihan, menghasilkan seduhan ungu yang kaya antioksidan dan menenangkan.Hubungi untuk harga",
+          "href": "/produk/bunga-telang-rempah"
+        },
+        {
+          "text": "IlustrasiEmpon-EmponRacikan bubuk empon-empon dari temulawak, jahe merah, dan kunyit, diseduh sebagai teh hangat sehari-hari untuk menjaga daya tahan tubuh dan pencernaan.Hubungi untuk harga",
+          "href": "/produk/empon-empon"
+        },
+        {
+          "text": "IlustrasiJahe RempahTeh bubuk jahe merah dengan kayu manis dan rempah hangat lain, diseduh untuk meredakan masuk angin dan menjaga daya tahan tubuh.Hubungi untuk harga",
+          "href": "/produk/jahe-rempah"
+        },
+        {
+          "text": "IlustrasiKelor RempahBubuk daun kelor dicampur rempah hangat, diseduh sebagai teh harian untuk menjaga stamina dan kadar kolesterol.Hubungi untuk harga",
+          "href": "/produk/kelor-rempah"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Bunga Telang Rempah",
+          "paragraphs": [
+            "Teh bubuk dari kelopak bunga telang dan rempah pilihan, menghasilkan seduhan ungu yang kaya antioksidan dan menenangkan.",
+            "Hubungi untuk harga"
+          ],
+          "spans": [
+            "Ilustrasi"
+          ],
+          "image": {
+            "src": "/images/products/bunga-telang-rempah.jpg",
+            "alt": "Ilustrasi produk Bunga Telang Rempah"
+          }
+        },
+        {
+          "title": "Empon-Empon",
+          "paragraphs": [
+            "Racikan bubuk empon-empon dari temulawak, jahe merah, dan kunyit, diseduh sebagai teh hangat sehari-hari untuk menjaga daya tahan tubuh dan pencernaan.",
+            "Hubungi untuk harga"
+          ],
+          "spans": [
+            "Ilustrasi"
+          ],
+          "image": {
+            "src": "/images/products/empon-empon.jpg",
+            "alt": "Ilustrasi produk Empon-Empon"
+          }
+        },
+        {
+          "title": "Jahe Rempah",
+          "paragraphs": [
+            "Teh bubuk jahe merah dengan kayu manis dan rempah hangat lain, diseduh untuk meredakan masuk angin dan menjaga daya tahan tubuh.",
+            "Hubungi untuk harga"
+          ],
+          "spans": [
+            "Ilustrasi"
+          ],
+          "image": {
+            "src": "/images/products/jahe-rempah.jpg",
+            "alt": "Ilustrasi produk Jahe Rempah"
+          }
+        },
+        {
+          "title": "Kelor Rempah",
+          "paragraphs": [
+            "Bubuk daun kelor dicampur rempah hangat, diseduh sebagai teh harian untuk menjaga stamina dan kadar kolesterol.",
+            "Hubungi untuk harga"
+          ],
+          "spans": [
+            "Ilustrasi"
+          ],
+          "image": {
+            "src": "/images/products/kelor-rempah.jpg",
+            "alt": "Ilustrasi produk Kelor Rempah"
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Proker Kampung Herbal",
+      "paragraphs": [
+        "Program Kerja",
+        "Lingkungan",
+        "Program penataan area tanaman obat keluarga agar lebih mudah dirawat, dikenali, dan dikembangkan sebagai ruang edukasi warga.",
+        "Edukasi kesehatan",
+        "Kegiatan edukasi pemanfaatan tradisional tanaman herbal dengan pendekatan yang aman bagi warga.",
+        "Digitalisasi",
+        "Pendataan tanaman TOGA untuk didokumentasikan sebagai halaman digital dan QR Code HerbaCode.",
+        "Pemetaan wilayah",
+        "Penyusunan denah dan lapisan informasi wilayah bersama tim Perencanaan Wilayah dan Kota."
+      ],
+      "text": "Program KerjaProker Kampung HerbalProgram kerja (proker) yang sedang dan telah dijalankan untuk mewujudkan Kampung Herbal Harmony.Lihat Kinerja RTGeser untuk melihat pilihan lainLingkunganPenataan Kebun TOGAProgram penataan area tanaman obat keluarga agar lebih mudah dirawat, dikenali, dan dikembangkan sebagai ruang edukasi warga.BerjalanProgresPendataanEdukasi kesehatanWorkshop Ramuan SehatKegiatan edukasi pemanfaatan tradisional tanaman herbal dengan pendekatan yang aman bagi warga.DirencanakanProgresPendataanDigitalisasiPendataan Tanaman HerbaCodePendataan tanaman TOGA untuk didokumentasikan sebagai halaman digital dan QR Code HerbaCode.BerjalanProgresPendataanPemetaan wilayahPemetaan Kampung HerbalPenyusunan denah dan lapisan informasi wilayah bersama tim Perencanaan Wilayah dan Kota.BerjalanProgresPendataan",
+      "images": [],
+      "links": [
+        {
+          "text": "Lihat Kinerja RT",
+          "href": "/kinerja-rt"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Penataan Kebun TOGA",
+          "paragraphs": [
+            "Lingkungan",
+            "Program penataan area tanaman obat keluarga agar lebih mudah dirawat, dikenali, dan dikembangkan sebagai ruang edukasi warga."
+          ],
+          "spans": [
+            "Berjalan",
+            "Progres",
+            "Pendataan"
+          ],
+          "image": null
+        },
+        {
+          "title": "Workshop Ramuan Sehat",
+          "paragraphs": [
+            "Edukasi kesehatan",
+            "Kegiatan edukasi pemanfaatan tradisional tanaman herbal dengan pendekatan yang aman bagi warga."
+          ],
+          "spans": [
+            "Direncanakan",
+            "Progres",
+            "Pendataan"
+          ],
+          "image": null
+        },
+        {
+          "title": "Pendataan Tanaman HerbaCode",
+          "paragraphs": [
+            "Digitalisasi",
+            "Pendataan tanaman TOGA untuk didokumentasikan sebagai halaman digital dan QR Code HerbaCode."
+          ],
+          "spans": [
+            "Berjalan",
+            "Progres",
+            "Pendataan"
+          ],
+          "image": null
+        },
+        {
+          "title": "Pemetaan Kampung Herbal",
+          "paragraphs": [
+            "Pemetaan wilayah",
+            "Penyusunan denah dan lapisan informasi wilayah bersama tim Perencanaan Wilayah dan Kota."
+          ],
+          "spans": [
+            "Berjalan",
+            "Progres",
+            "Pendataan"
+          ],
+          "image": null
+        }
+      ]
+    },
+    {
+      "heading": "Tumbuh sehat bersama warga",
+      "paragraphs": [
+        "Tentang Kampung",
+        "KKN Universitas Hasanuddin bersama Pemerintah Kota Makassar."
+      ],
+      "text": "Tentang KampungTumbuh sehat bersama wargaInisiatif lingkungan warga yang memadukan kebun TOGA, pemetaan kampung, pengelolaan lingkungan, dan edukasi pemanfaatan tradisional.Baca Profil KampungKenali Tim KKNWilayahRT 009/RW 006, Kelurahan BeruaFokusTanaman, lingkungan, dan edukasi umumPendekatanKolaboratif dan berbasis wargaKomitmenInformasi aman dan menjaga privasiKolaborasi ProgramKKN Universitas Hasanuddin bersama Pemerintah Kota Makassar.",
+      "images": [
+        {
+          "src": "/images/partners/logo-kelompok-kkn.webp",
+          "alt": "Logo Kelompok KKN Kampung Herbal Berua"
+        },
+        {
+          "src": "/images/partners/logo-kkn-unhas.webp",
+          "alt": "Logo KKN Universitas Hasanuddin"
+        },
+        {
+          "src": "/images/partners/logo-unhas.webp",
+          "alt": "Logo Universitas Hasanuddin"
+        },
+        {
+          "src": "/images/partners/logo-pemkot-makassar.webp",
+          "alt": "Logo Pemerintah Kota Makassar"
+        }
+      ],
+      "links": [
+        {
+          "text": "Baca Profil Kampung",
+          "href": "/tentang"
+        },
+        {
+          "text": "Kenali Tim KKN",
+          "href": "/tim"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "heading": "Bantu lengkapi kebutuhan Kampung Herbal",
+      "paragraphs": [
+        "Aspirasi Warga",
+        "Sampaikan saran, keluhan, atau ide untuk Kampung Herbal Berua. Saran Anda akan ditinjau langsung oleh pengurus RT/RW."
+      ],
+      "text": "Aspirasi WargaBantu lengkapi kebutuhan Kampung HerbalSampaikan saran, keluhan, atau ide untuk Kampung Herbal Berua. Saran Anda akan ditinjau langsung oleh pengurus RT/RW.Buka Kotak Saran",
+      "images": [],
+      "links": [
+        {
+          "text": "Buka Kotak Saran",
+          "href": "/kotak-saran"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "heading": "",
+      "paragraphs": [],
+      "text": "Catatan kesehatanInformasi tanaman dan ramuan disediakan untuk edukasi mengenai pemanfaatan tradisional, bukan diagnosis, resep, atau pengganti konsultasi dengan dokter, apoteker, maupun tenaga kesehatan lainnya. Ibu hamil, anak-anak, lansia, penderita penyakit tertentu, dan pengguna obat rutin perlu berkonsultasi dengan tenaga kesehatan.",
+      "images": [],
+      "links": [],
+      "articles": []
+    }
+  ],
+  "footer": "Portal informasi digital Kampung Herbal RT 009/RW 006 Kelurahan Berua, Kecamatan Biringkanaya, Kota Makassar.\n\nKolaborasi\nMenu Utama\nTentang\nTanaman TOGA\nZona Kesehatan\nPEDULI\nRamuan Sehat\nKatalog Penyakit\nPeta Kampung\nInformasi\nJalan Tematik\nProduk Warga\nTim KKN\nKotak Saran\nKegiatan\nKunjungan Edukasi\nKinerja RT\n\nSumber tanaman dan zona: HerbaCode Kampung Herbal Harmony.\n\n© 2026 Kampung Herbal Harmony Berua.",
+  "media": [
+    {
+      "id": "5568f38f-353a-4181-b710-328062197d47",
+      "title": "Foto Kelor",
+      "publicUrl": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-kelor/cover-84c16d4b95c0.webp",
+      "altText": "Foto tanaman Kelor (Moringa oleifera)",
+      "imageType": "cover",
+      "creatorName": "Rehman Abubakr",
+      "licenseCode": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionText": "Rehman Abubakr",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Flower_of_Moringa_oleifera.jpg",
+      "changesMade": "Metadata EXIF/GPS dihapus; dikonversi ke WebP; ukuran disesuaikan untuk web.",
+      "rightsStatus": "approved",
+      "privacyStatus": "not_required"
+    },
+    {
+      "id": "bd46e27d-9b3d-4f47-a2d3-626c2d309fac",
+      "title": "Foto Rosella",
+      "publicUrl": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-rosella/cover-37bfb7da2d1b.webp",
+      "altText": "Foto tanaman Rosella (Hibiscus sabdariffa)",
+      "imageType": "cover",
+      "creatorName": "Krzysztof Ziarnek, Kenraiz",
+      "licenseCode": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionText": "Hibiscus sabdariffa kz02 oleh Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hibiscus_sabdariffa_kz02.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Hibiscus_sabdariffa_kz02.jpg",
+      "changesMade": "Metadata EXIF/GPS dihapus; dikonversi ke WebP; ukuran disesuaikan untuk web.",
+      "rightsStatus": "approved",
+      "privacyStatus": "not_required"
+    },
+    {
+      "id": "1ceed062-a095-49db-9925-1f837b731dc6",
+      "title": "Foto Pegagan",
+      "publicUrl": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/khb-plant-pegagan/cover-8d3a78a7ee45.webp",
+      "altText": "Foto tanaman Pegagan (Centella asiatica)",
+      "imageType": "cover",
+      "creatorName": "Vengolis",
+      "licenseCode": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attributionText": "Centella asiatica 6107 oleh Vengolis, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Centella_asiatica_6107.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Centella_asiatica_6107.jpg",
+      "changesMade": "Metadata EXIF/GPS dihapus; dikonversi ke WebP; ukuran disesuaikan untuk web.",
+      "rightsStatus": "approved",
+      "privacyStatus": "not_required"
+    },
+    {
+      "id": "fa901d79-66af-4190-8127-39dd426063e7",
+      "title": "Foto Kunyit",
+      "publicUrl": "https://xkvgpauprhggykaxffkh.supabase.co/storage/v1/object/public/media-public/plants/kunyit/cover-1cf979351e5c.webp",
+      "altText": "Foto Kunyit",
+      "imageType": "cover",
+      "creatorName": null,
+      "licenseCode": null,
+      "licenseUrl": null,
+      "attributionText": null,
+      "sourcePageUrl": null,
+      "changesMade": "Diekstrak dari dokumen HerbaCode (herba code.docx); dikonversi ke WebP dan disesuaikan ukurannya untuk web.",
+      "rightsStatus": "approved",
+      "privacyStatus": "not_required"
+    }
+  ],
+  "team": [
+    {
+      "name": "Muh. Rinaldi Ruslan",
+      "studyProgram": "Sistem Informasi",
+      "text": "Pengembangan fondasi portal digital dan integrasi data program.",
+      "image": {
+        "src": "/images/team/muh-rinaldi-ruslan.jpeg",
+        "alt": "Foto Muh. Rinaldi Ruslan"
+      }
+    },
+    {
+      "name": "Ananda Lukman",
+      "studyProgram": "Ilmu Ekonomi",
+      "text": "Dukungan perspektif ekonomi warga dan pengembangan katalog produk masyarakat.",
+      "image": {
+        "src": "/images/team/ananda-lukman.jpeg",
+        "alt": "Foto Ananda Lukman"
+      }
+    },
+    {
+      "name": "Siti Aulia Felinda Wijaya",
+      "studyProgram": "Teknik Perencanaan Wilayah Kota",
+      "text": "Dukungan pemetaan wilayah, denah, dan rencana integrasi data spasial.",
+      "image": {
+        "src": "/images/team/siti-aulia-felinda-wijaya.jpeg",
+        "alt": "Foto Siti Aulia Felinda Wijaya"
+      }
+    },
+    {
+      "name": "Anisa Nursalsabila Rahman",
+      "studyProgram": "Administrasi Publik",
+      "text": "Dukungan informasi layanan warga, kinerja RT, dan pengelolaan aspirasi masyarakat.",
+      "image": {
+        "src": "/images/team/anisa-nursalsabila-rahman.jpeg",
+        "alt": "Foto Anisa Nursalsabila Rahman"
+      }
+    },
+    {
+      "name": "Anastasia Eugenia",
+      "studyProgram": "Farmasi",
+      "text": "Dukungan verifikasi informasi tanaman dan edukasi ramuan sehat.",
+      "image": {
+        "src": "/images/team/anastasia-eugenia.jpeg",
+        "alt": "Foto Anastasia Eugenia"
+      }
+    },
+    {
+      "name": "Buyung Rachmat Toar",
+      "studyProgram": "Farmasi",
+      "text": "Dukungan penyusunan informasi pemanfaatan tradisional tanaman herbal.",
+      "image": {
+        "src": "/images/team/buyung-rachmat-toar.jpeg",
+        "alt": "Foto Buyung Rachmat Toar"
+      }
+    },
+    {
+      "name": "Malika Az Zahra Bahtiar",
+      "studyProgram": "Psikologi",
+      "text": "Dukungan pendekatan komunikasi warga dan penguatan partisipasi masyarakat.",
+      "image": {
+        "src": "/images/team/malika-az-zahra-bahtiar.jpeg",
+        "alt": "Foto Malika Az Zahra Bahtiar"
+      }
+    },
+    {
+      "name": "Muh. Akbar",
+      "studyProgram": "Teknik Perencanaan Wilayah Kota",
+      "text": "Dukungan penyusunan data peta dan potensi wilayah Kampung Herbal.",
+      "image": {
+        "src": "/images/team/muh-akbar.jpeg",
+        "alt": "Foto Muh. Akbar"
+      }
+    },
+    {
+      "name": "Nun Salsabila Maddeppungeng",
+      "studyProgram": "Farmasi",
+      "text": "Dukungan edukasi kesehatan umum dan validasi konten ramuan tradisional.",
+      "image": {
+        "src": "/images/team/nun-salsabila-maddeppungeng.jpeg",
+        "alt": "Foto Nun Salsabila Maddeppungeng"
+      }
+    },
+    {
+      "name": "Nur Aulia",
+      "studyProgram": "Farmasi",
+      "text": "Dukungan penyusunan informasi tanaman TOGA dengan bahasa kesehatan yang aman.",
+      "image": {
+        "src": "/images/team/nur-aulia.jpeg",
+        "alt": "Foto Nur Aulia"
+      }
+    }
+  ]
+}
