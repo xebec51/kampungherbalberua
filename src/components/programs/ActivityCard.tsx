@@ -4,10 +4,12 @@ import { PublicCard, PublicCardBody } from "@/components/ui/PublicCard";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 
 type ActivityCardProps = {
+  headingLevel?: "h2" | "h3";
   activity: Activity;
 };
 
-export function ActivityCard({ activity }: ActivityCardProps) {
+export function ActivityCard({ activity, headingLevel = "h3" }: ActivityCardProps) {
+  const Heading = headingLevel;
   return (
     <PublicCard>
       <div className="brand-pattern flex aspect-[16/10] items-end justify-between gap-4 bg-herbal-green p-5 text-white">
@@ -28,9 +30,9 @@ export function ActivityCard({ activity }: ActivityCardProps) {
           <StatusBadge tone="green">{activity.category}</StatusBadge>
           <StatusBadge tone="brown">{activity.dateLabel}</StatusBadge>
         </div>
-        <h3 className="mt-3 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
+        <Heading className="mt-3 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
           {activity.title}
-        </h3>
+        </Heading>
         <p className="mt-2 line-clamp-3 flex-1 text-xs leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-4 sm:text-sm sm:leading-6">
           {activity.description}
         </p>

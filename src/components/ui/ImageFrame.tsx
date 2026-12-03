@@ -10,7 +10,7 @@ export function ImageFrame({ children, className }: ImageFrameProps) {
   return (
     <div
       className={cn(
-        "overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-2 shadow-none",
+        "overflow-hidden rounded-[var(--radius-card)]",
         className,
       )}
     >

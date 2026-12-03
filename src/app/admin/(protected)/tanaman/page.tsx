@@ -259,9 +259,9 @@ function PlantAdminCard({
               <AdminToneBadge tone="neutral">Pilihan</AdminToneBadge>
             ) : null}
           </div>
-          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
+          <h2 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {plant.local_name}
-          </h3>
+          </h2>
           <p className="text-xs text-herbal-muted">/tanaman/{plant.slug}</p>
           <p className="mt-2 line-clamp-2 max-w-2xl text-sm leading-6 text-herbal-muted">
             {plant.short_description}

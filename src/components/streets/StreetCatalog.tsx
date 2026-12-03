@@ -252,7 +252,7 @@ export function StreetCatalog({ eyebrow, streets, title }: StreetCatalogProps) {
         <StaggerGroup className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {filteredStreets.map((street, index) => (
             <StaggerItem key={street.slug}>
-              <StreetCard priority={index === 0} street={street} />
+              <StreetCard headingLevel="h2" priority={index === 0} street={street} />
             </StaggerItem>
           ))}
         </StaggerGroup>

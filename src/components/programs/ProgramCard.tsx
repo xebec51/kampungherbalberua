@@ -11,6 +11,7 @@ import { StatusBadge } from "@/components/ui/StatusBadge";
 import { getProgramStatusLabel } from "@/lib/formatters";
 
 type ProgramCardProps = {
+  headingLevel?: "h2" | "h3";
   program: Program;
 };
 
@@ -21,7 +22,8 @@ const programVisuals: Record<string, LucideIcon> = {
   "program-pemetaan-kampung-herbal": MapPinned,
 };
 
-export function ProgramCard({ program }: ProgramCardProps) {
+export function ProgramCard({ program, headingLevel = "h3" }: ProgramCardProps) {
+  const Heading = headingLevel;
   const progress = program.progress ?? 0;
   const hasProgress = program.progress !== null && program.progress !== undefined;
   const ProgramIcon = programVisuals[program.id] ?? Sprout;
@@ -48,9 +50,9 @@ export function ProgramCard({ program }: ProgramCardProps) {
             {getProgramStatusLabel(program.status)}
           </StatusBadge>
         </div>
-        <h3 className="mt-4 line-clamp-2 text-lg font-medium leading-tight text-herbal-ink">
+        <Heading className="mt-4 line-clamp-2 text-lg font-medium leading-tight text-herbal-ink">
           {program.title}
-        </h3>
+        </Heading>
         <p className="mt-3 line-clamp-3 flex-1 text-sm leading-6 text-herbal-muted">
           {program.description}
         </p>

@@ -212,7 +212,7 @@ export function ZoneCatalog({ eyebrow, title, zones }: ZoneCatalogProps) {
         <StaggerGroup className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {filteredZones.map((zone) => (
             <StaggerItem key={zone.zoneCode}>
-              <HerbaCodeZoneCard zone={zone} />
+              <HerbaCodeZoneCard headingLevel="h2" zone={zone} />
             </StaggerItem>
           ))}
         </StaggerGroup>

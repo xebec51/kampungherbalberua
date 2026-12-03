@@ -33,7 +33,7 @@
   --brand-earth: #7c592d;
   --text-secondary: #505b51;
   --border-subtle: #d9ded4;
-  --border-control: #929c8d;
+  --border-control: #7c8876;
   --radius-card: 0.5rem;
   --radius-panel: 0.75rem;
   --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.05);
@@ -119,6 +119,32 @@ input,
 select,
 textarea {
   font-size: 1rem;
+}
+
+@layer base {
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--brand-green);
+    outline-offset: 4px;
+  }
+}
+
+input:where(:not([type="checkbox"]):not([type="radio"]):not([type="hidden"])),
+select,
+textarea {
+  border-color: var(--border-control);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--brand-green);
+  outline-offset: 2px;
+}
+
+[aria-invalid="true"] {
+  border-color: var(--color-herbal-danger);
 }
 
 ::selection {

@@ -8,9 +8,9 @@ type StatusBadgeProps = {
 };
 
 const toneClass = {
-  green: "border-herbal-green/18 bg-herbal-soft text-herbal-deep",
-  brown: "border-herbal-brown/18 bg-[#f7e9dc] text-herbal-brown",
-  neutral: "border-herbal-muted/16 bg-white/88 text-herbal-ink",
+  green: "text-herbal-green",
+  brown: "text-herbal-muted",
+  neutral: "text-herbal-muted",
 };
 
 export function StatusBadge({
@@ -21,7 +21,7 @@ export function StatusBadge({
   return (
     <span
       className={cn(
-        "inline-flex max-w-full items-center rounded-full border px-3 py-1 text-sm font-medium leading-tight shadow-none",
+        "inline-flex max-w-full items-center text-sm leading-5",
         toneClass[tone],
         className,
       )}

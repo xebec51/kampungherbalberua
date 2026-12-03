@@ -231,9 +231,9 @@ function ProductAdminCard({ canDelete, canEdit, product }: ProductAdminCardProps
               <AdminToneBadge tone="neutral">Unggulan</AdminToneBadge>
             ) : null}
           </div>
-          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
+          <h2 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {product.name}
-          </h3>
+          </h2>
           <p className="text-xs text-herbal-muted">/produk/{product.slug}</p>
           <p className="mt-2 line-clamp-2 max-w-2xl text-sm leading-6 text-herbal-muted">
             {product.description}

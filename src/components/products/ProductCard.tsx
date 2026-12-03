@@ -5,11 +5,13 @@ import { PublicCard, PublicCardBody } from "@/components/ui/PublicCard";
 import { formatPrice } from "@/lib/formatters";
 
 type ProductCardProps = {
+  headingLevel?: "h2" | "h3";
   product: Product;
   priority?: boolean;
 };
 
-export function ProductCard({ priority = false, product }: ProductCardProps) {
+export function ProductCard({ priority = false, product, headingLevel = "h3" }: ProductCardProps) {
+  const Heading = headingLevel;
   return (
     <Link
       aria-label={product.name}
@@ -23,9 +25,9 @@ export function ProductCard({ priority = false, product }: ProductCardProps) {
           product={product}
         />
         <PublicCardBody>
-          <h3 className="line-clamp-2 text-base font-medium leading-snug text-herbal-ink transition group-hover/card:text-herbal-green sm:text-lg">
+          <Heading className="line-clamp-2 text-base font-medium leading-snug text-herbal-ink transition group-hover/card:text-herbal-green sm:text-lg">
             {product.name}
-          </h3>
+          </Heading>
           <p className="mt-2 line-clamp-2 flex-1 text-sm leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">
             {product.description}
           </p>

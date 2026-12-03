@@ -5,18 +5,18 @@ import type { PublicStreet } from "@/lib/data/streets";
 import { cn } from "@/lib/utils";
 
 type StreetCardProps = {
+  headingLevel?: "h2" | "h3";
   compact?: boolean;
   priority?: boolean;
   street: PublicStreet;
   layout?: "row" | "stacked";
 };
 
-export function StreetCard({
-  compact = false,
+export function StreetCard({ compact = false,
   priority = false,
   street,
-  layout = "stacked",
-}: StreetCardProps) {
+  layout = "stacked", headingLevel = "h3" }: StreetCardProps) {
+  const Heading = headingLevel;
   return (
     <HoverCard as="div" className="h-full">
       <Link
@@ -52,7 +52,7 @@ export function StreetCard({
           <p className="text-sm font-medium text-herbal-brown sm:text-sm">
             Jalan tematik
           </p>
-          <h3
+          <Heading
             className={
               compact
                 ? "mt-2 line-clamp-2 text-base font-medium leading-snug text-herbal-ink sm:text-base"
@@ -60,7 +60,7 @@ export function StreetCard({
             }
           >
             {street.streetName}
-          </h3>
+          </Heading>
           {street.description && !compact ? (
             <p className="mt-2 line-clamp-2 text-sm leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-none sm:text-sm sm:leading-6">
               {street.description}

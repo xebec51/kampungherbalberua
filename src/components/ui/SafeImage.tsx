@@ -1,5 +1,4 @@
-import Image from "next/image";
-import { cn } from "@/lib/utils";
+import { ImageWithFallback } from "@/components/ui/ImageWithFallback";
 import { ImagePlaceholder } from "@/components/ui/ImagePlaceholder";
 import type { PublicMediaAsset } from "@/types";
 
@@ -19,12 +18,14 @@ type SafeImageProps = {
   showAttribution?: boolean;
 };
 
-function shouldBypassOptimizer(src: string) {
-  return (
-    src.startsWith("data:") ||
-    src.endsWith(".svg") ||
-    /supabase\.co\/storage\/v1\/object\/public\//.test(src)
-  );
+function externalHttpUrl(value: string | null | undefined) {
+  if (!value) return null;
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
+  } catch {
+    return null;
+  }
 }
 
 function isLocalPlaceholder(src: string) {
@@ -32,70 +33,47 @@ function isLocalPlaceholder(src: string) {
 }
 
 export function SafeImage({
-  src,
-  media,
-  alt,
-  fallbackLabel,
-  fallbackVariant = "plant",
-  className,
-  imageClassName,
-  illustrationLabel = "Visual referensi",
-  labelIllustration = false,
-  priority = false,
-  quality = 72,
-  sizes = "100vw",
-  showAttribution = false,
+  src, media, alt, fallbackLabel, fallbackVariant = "plant", className,
+  imageClassName, illustrationLabel = "Visual referensi", labelIllustration = false,
+  priority = false, quality = 72, sizes = "100vw", showAttribution = false,
 }: SafeImageProps) {
   const resolvedSrc = media?.publicUrl ?? src;
-  const resolvedAlt = media?.altText ?? alt;
   const attribution = media?.attributionText ?? media?.creatorName ?? null;
-
-  if (!resolvedSrc || isLocalPlaceholder(resolvedSrc)) {
-    return (
-      <ImagePlaceholder
-        className={className}
-        label={fallbackLabel}
-        variant={fallbackVariant}
-      />
-    );
-  }
+  const sourceUrl = externalHttpUrl(media?.sourcePageUrl);
+  const licenseUrl = externalHttpUrl(media?.licenseUrl);
+  const missingImage = !resolvedSrc || isLocalPlaceholder(resolvedSrc);
 
   return (
-    <figure>
-      <div
-        className={cn(
-          "public-card-media relative isolate aspect-[4/3] w-full overflow-hidden rounded-md border border-herbal-green/12 bg-herbal-soft shadow-none",
-          className,
-        )}
-      >
-        <Image
-          alt={resolvedAlt}
-          className={cn(
-            "object-cover transition-transform duration-700 ease-out group-hover/card:scale-[1.035]",
-            imageClassName,
-          )}
-          decoding="async"
-          fill
-          fetchPriority={priority ? "high" : "auto"}
-          loading={priority ? "eager" : "lazy"}
-          preload={priority}
+    <figure className="min-w-0">
+      {missingImage ? <ImagePlaceholder className={className} label={fallbackLabel} variant={fallbackVariant} /> : (
+        <ImageWithFallback
+          alt={media?.altText ?? alt}
+          className={className}
+          fallbackLabel={fallbackLabel}
+          fallbackVariant={fallbackVariant}
+          imageClassName={imageClassName}
+          priority={priority}
           quality={quality}
-          unoptimized={shouldBypassOptimizer(resolvedSrc)}
           sizes={sizes}
           src={resolvedSrc}
-        />
-        {labelIllustration ? (
-          <span className="absolute left-3 top-3 z-10 rounded-full border border-white/70 bg-white/90 px-3 py-1 text-xs font-medium text-herbal-deep shadow-none ">
-            {illustrationLabel}
-          </span>
-        ) : null}
-      </div>
-      {showAttribution && attribution ? (
-        <figcaption
-          className="mt-2 line-clamp-2 text-xs leading-5 text-herbal-muted"
-          title={attribution}
         >
-          {attribution}
+          {labelIllustration ? (
+            <span className="absolute left-3 top-3 z-10 rounded bg-white px-3 py-1 text-sm font-medium text-herbal-ink" data-illustration-label>
+              {illustrationLabel}
+            </span>
+          ) : null}
+        </ImageWithFallback>
+      )}
+      {showAttribution && (attribution || sourceUrl || licenseUrl) ? (
+        <figcaption className="mt-3 text-sm leading-6 break-words text-herbal-muted [overflow-wrap:anywhere]">
+          {attribution ? <span className="block">{attribution}</span> : null}
+          {sourceUrl || licenseUrl ? (
+            <span className="flex flex-wrap gap-x-4 gap-y-0">
+              {sourceUrl ? <a className="inline-flex min-h-11 items-center text-herbal-green underline underline-offset-4" href={sourceUrl} rel="noopener noreferrer" target="_blank">Sumber gambar</a> : null}
+              {licenseUrl ? <a className="inline-flex min-h-11 items-center text-herbal-green underline underline-offset-4" href={licenseUrl} rel="noopener noreferrer" target="_blank">{media?.licenseCode ?? "Lisensi gambar"}</a> : null}
+            </span>
+          ) : null}
+          {media?.changesMade ? <span className="block">Perubahan: {media.changesMade}</span> : null}
         </figcaption>
       ) : null}
     </figure>

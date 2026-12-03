@@ -10,10 +10,12 @@ import { StatusBadge } from "@/components/ui/StatusBadge";
 import { getValidationStatusLabel } from "@/lib/formatters";
 
 type RecipeCardProps = {
+  headingLevel?: "h2" | "h3";
   recipe: Recipe;
 };
 
-export function RecipeCard({ recipe }: RecipeCardProps) {
+export function RecipeCard({ recipe, headingLevel = "h3" }: RecipeCardProps) {
+  const Heading = headingLevel;
   return (
     <PublicCard>
       <ImagePlaceholder
@@ -27,14 +29,14 @@ export function RecipeCard({ recipe }: RecipeCardProps) {
             {getValidationStatusLabel(recipe.validationStatus)}
           </StatusBadge>
         </div>
-        <h3 className="mt-3 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
+        <Heading className="mt-3 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
           <Link
             className="transition hover:text-herbal-green"
             href={`/ramuan/${recipe.slug}`}
           >
             {recipe.name}
           </Link>
-        </h3>
+        </Heading>
         <p className="mt-2 line-clamp-2 flex-1 text-xs leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">
           {recipe.shortDescription}
         </p>

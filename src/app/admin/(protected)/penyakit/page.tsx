@@ -159,9 +159,9 @@ function HealthConditionAdminCard({
           <p className="text-xs font-medium text-herbal-muted">
             Urutan {healthCondition.sort_order}
           </p>
-          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
+          <h2 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {healthCondition.name}
-          </h3>
+          </h2>
           <p className="text-xs text-herbal-muted">/penyakit/{healthCondition.slug}</p>
           <p className="mt-2 line-clamp-2 max-w-2xl text-sm leading-6 text-herbal-muted">
             {healthCondition.short_description}

@@ -29,6 +29,7 @@ export function ImagePlaceholder({
     <div
       aria-label={accessibleLabel}
       data-placeholder-variant={variant}
+      data-image-fallback
       role="img"
       className={cn(
         "public-card-media image-placeholder relative isolate flex aspect-[4/3] w-full items-end overflow-hidden rounded-md border border-herbal-green/12 p-4 text-left shadow-none",

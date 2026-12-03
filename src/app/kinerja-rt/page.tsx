@@ -34,7 +34,7 @@ export default function RtPerformancePage() {
         <StaggerGroup className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {programs.map((program) => (
             <StaggerItem key={program.id}>
-              <ProgramCard program={program} />
+              <ProgramCard headingLevel="h2" program={program} />
             </StaggerItem>
           ))}
         </StaggerGroup>

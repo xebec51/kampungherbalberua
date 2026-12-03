@@ -51,7 +51,7 @@ export default async function AdminDashboardPage() {
 
       {result.error || !stats ? (
         <section className="rounded-md border border-herbal-brown/20 bg-[#F5E9DF] p-5 text-sm leading-6 text-herbal-brown shadow-none">
-          <h3 className="text-base font-medium">Dashboard belum dapat dimuat</h3>
+          <h2 className="text-base font-medium">Dashboard belum dapat dimuat</h2>
           <p className="mt-2">{result.error ?? "Data dashboard belum tersedia."}</p>
         </section>
       ) : (
@@ -83,9 +83,9 @@ export default async function AdminDashboardPage() {
       <section className="grid gap-4 border-t border-herbal-green/20 pt-6">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
           <div>
-            <h3 className="text-xl font-medium text-herbal-ink">
+            <h2 className="text-xl font-medium text-herbal-ink">
               QR Permanen Publik
-            </h3>
+            </h2>
             <p className="mt-2 max-w-3xl text-sm leading-6 text-herbal-muted">
               QR baru memakai kunci publik permanen. Route lama zona tetap
               tersedia hanya untuk kompatibilitas.
@@ -140,7 +140,7 @@ type QrListProps = {
 function QrList({ emptyText, items, title }: QrListProps) {
   return (
     <section className="min-w-0 border-t border-herbal-green/20 pt-4">
-      <h4 className="text-base font-medium text-herbal-ink">{title}</h4>
+      <h3 className="text-base font-medium text-herbal-ink">{title}</h3>
       {items.length === 0 ? (
         <p className="mt-3 text-sm leading-6 text-herbal-muted">{emptyText}</p>
       ) : (

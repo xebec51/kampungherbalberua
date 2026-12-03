@@ -4,10 +4,12 @@ import { HealthConditionIcon } from "@/components/health-conditions/HealthCondit
 import { PublicCard, PublicCardBody } from "@/components/ui/PublicCard";
 
 type HealthConditionCardProps = {
+  headingLevel?: "h2" | "h3";
   healthCondition: HealthCondition;
 };
 
-export function HealthConditionCard({ healthCondition }: HealthConditionCardProps) {
+export function HealthConditionCard({ healthCondition, headingLevel = "h3" }: HealthConditionCardProps) {
+  const Heading = headingLevel;
   return (
     <Link
       aria-label={healthCondition.name}
@@ -17,9 +19,9 @@ export function HealthConditionCard({ healthCondition }: HealthConditionCardProp
       <PublicCard className="transition duration-200 hover:border-herbal-green/25 hover:shadow-none">
         <PublicCardBody>
           <HealthConditionIcon className="mb-4 h-4.5 w-4.5 text-herbal-muted" slug={healthCondition.slug} />
-          <h3 className="text-base font-medium leading-7 text-herbal-ink transition-colors group-hover/card:text-herbal-green sm:text-lg">
+          <Heading className="text-base font-medium leading-7 text-herbal-ink transition-colors group-hover/card:text-herbal-green sm:text-lg">
             {healthCondition.name}
-          </h3>
+          </Heading>
           <p className="mt-3 flex-1 text-sm leading-6 text-herbal-muted">
             {healthCondition.shortDescription}
           </p>

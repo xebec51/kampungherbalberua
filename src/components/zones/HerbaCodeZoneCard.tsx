@@ -3,9 +3,11 @@ import type { HerbaCodeZoneSummary } from "@/types";
 import { PublicCard, PublicCardAction, PublicCardBody } from "@/components/ui/PublicCard";
 import { ZoneIcon } from "@/components/zones/ZoneIcon";
 
-type HerbaCodeZoneCardProps = { zone: HerbaCodeZoneSummary };
+type HerbaCodeZoneCardProps = {
+  headingLevel?: "h2" | "h3"; zone: HerbaCodeZoneSummary };
 
-export function HerbaCodeZoneCard({ zone }: HerbaCodeZoneCardProps) {
+export function HerbaCodeZoneCard({ zone, headingLevel = "h3" }: HerbaCodeZoneCardProps) {
+  const Heading = headingLevel;
   return (
     <PublicCard>
       <PublicCardBody className="sm:p-6">
@@ -13,9 +15,9 @@ export function HerbaCodeZoneCard({ zone }: HerbaCodeZoneCardProps) {
           <span>HerbaCode · {zone.plantCount} tanaman</span>
           <ZoneIcon className="h-4.5 w-4.5 shrink-0" zoneSlug={zone.slug} />
         </div>
-        <h3 className="mt-4 text-lg font-medium leading-7 text-herbal-ink">
+        <Heading className="mt-4 text-lg font-medium leading-7 text-herbal-ink">
           <Link className="hover:text-herbal-green focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green" href={`/zona-kesehatan/${zone.slug}`}>{zone.title}</Link>
-        </h3>
+        </Heading>
         {zone.streetNames.length > 0 ? <p className="mt-2 text-sm text-herbal-green">{zone.streetNames.join(", ")}</p> : null}
         <p className="mt-3 flex-1 text-sm leading-6 text-herbal-muted" data-zone-description>{zone.shortDescription}</p>
         <PublicCardAction href={`/zona-kesehatan/${zone.slug}`}>Lihat detail zona</PublicCardAction>

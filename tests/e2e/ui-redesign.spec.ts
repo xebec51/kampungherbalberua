@@ -18,6 +18,40 @@ test("kontrol katalog dan peta memiliki target sentuh minimal 44px", async ({ pa
   await expect(page.getByRole("button", { name: "Temukan lokasi saya" })).toBeVisible();
 });
 
+test("gambar gagal memakai fallback dengan ukuran tetap dan atribusi tetap tersedia", async ({ page }) => {
+  await page.goto("/tanaman/jahe");
+  const photo = page.locator("main img").first();
+  await expect(photo).toBeVisible();
+  await expect.poll(() => photo.evaluate((image: HTMLImageElement) => image.complete && image.naturalWidth > 0)).toBe(true);
+  const before = await photo.boundingBox();
+  const credits = await page.locator("main figcaption").allTextContents();
+  await page.route("**/*", (route) => {
+    const request = route.request();
+    return request.resourceType() === "image" && !/brand|partners|icons/.test(request.url())
+      ? route.abort()
+      : route.continue();
+  });
+  await page.reload();
+  const fallback = page.locator("main [data-image-fallback]").first();
+  await expect(fallback).toBeVisible();
+  const after = await fallback.boundingBox();
+  expect(Math.abs((after?.width ?? 0) - (before?.width ?? 0))).toBeLessThanOrEqual(1);
+  expect(Math.abs((after?.height ?? 0) - (before?.height ?? 0))).toBeLessThanOrEqual(1);
+  for (const credit of credits) {
+    await expect(page.locator("main figcaption").filter({ hasText: credit })).toBeVisible();
+  }
+});
+
+test("validasi kotak saran mengarahkan fokus dan menjelaskan isian bermasalah", async ({ page }) => {
+  await page.goto("/kotak-saran");
+  await page.getByRole("button", { name: "Kirim Saran" }).click();
+  const category = page.getByLabel("Kategori", { exact: false });
+  await expect(category).toBeFocused();
+  await expect(category).toHaveAttribute("aria-invalid", "true");
+  await expect(category).toHaveAttribute("aria-describedby", "category-error");
+  await expect(page.locator("#category-error")).toHaveText("Kategori wajib dipilih.");
+});
+
 test("route informasi sekunder tersedia melalui navigasi mobile", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
@@ -48,6 +82,10 @@ test("halaman publik memiliki satu H1 dan satu landmark utama", async ({ page })
     await page.goto(route);
     await expect(page.getByRole("heading", { level: 1 }), route).toHaveCount(1);
     await expect(page.getByRole("main"), route).toHaveCount(1);
+    const levels = await page.locator("main h1, main h2, main h3").evaluateAll((headings) => headings.map((heading) => Number(heading.tagName.slice(1))));
+    for (let index = 1; index < levels.length; index += 1) {
+      expect(levels[index], `Urutan heading pada ${route}`).toBeLessThanOrEqual(levels[index - 1] + 1);
+    }
   }
 });
 

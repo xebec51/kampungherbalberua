@@ -617,7 +617,7 @@ function PopupCloseButton({ onClick }: { onClick: () => void }) {
       type="button"
       onClick={onClick}
       aria-label="Tutup informasi lokasi"
-      className="hover:bg-herbal-soft text-herbal-ink absolute top-1 right-1 z-10 inline-flex size-5 cursor-pointer items-center justify-center rounded-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+      className="hover:bg-herbal-soft text-herbal-ink absolute top-1 right-1 z-10 inline-flex size-11 cursor-pointer items-center justify-center rounded-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
     >
       <X className="size-3.5" />
     </button>

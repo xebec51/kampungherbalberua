@@ -309,7 +309,7 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
           <StaggerGroup className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
             {filteredProducts.map((product, index) => (
               <StaggerItem key={product.id}>
-                <ProductCard priority={index < 5} product={product} />
+                <ProductCard headingLevel="h2" priority={index < 5} product={product} />
               </StaggerItem>
             ))}
           </StaggerGroup>

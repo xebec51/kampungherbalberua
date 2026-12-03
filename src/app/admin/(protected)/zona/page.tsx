@@ -251,9 +251,9 @@ function ZoneAdminCard({ canDelete, canEdit, canWorkflow, zone }: ZoneAdminCardP
             />
             {zone.featured ? <AdminToneBadge tone="neutral">Pilihan</AdminToneBadge> : null}
           </div>
-          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
+          <h2 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {zone.zone_name}
-          </h3>
+          </h2>
           {zone.street_name ? (
             <p className="text-sm font-medium text-herbal-green">{zone.street_name}</p>
           ) : null}

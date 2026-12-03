@@ -9,6 +9,7 @@ import { SafeImage } from "@/components/ui/SafeImage";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 
 type PosterPlantCardProps = {
+  headingLevel?: "h2" | "h3";
   plant: PosterPlantCatalogItem;
   priority?: boolean;
   className?: string;
@@ -18,11 +19,10 @@ function visiblePartCategory(partCategory: PosterPlantCatalogItem["partCategory"
   return partCategory === "Tidak diklasifikasikan" ? null : partCategory;
 }
 
-export function PosterPlantCard({
-  className,
+export function PosterPlantCard({ className,
   plant,
-  priority = false,
-}: PosterPlantCardProps) {
+  priority = false, headingLevel = "h3" }: PosterPlantCardProps) {
+  const Heading = headingLevel;
   const partCategory = visiblePartCategory(plant.partCategory);
   const href = `/tanaman/${plant.linkedPlantSlug ?? plant.slug}`;
 
@@ -51,14 +51,14 @@ export function PosterPlantCard({
             {plant.collections.length} zona
           </StatusBadge>
         </div>
-        <h3 className="mt-3 line-clamp-2 text-base font-medium leading-snug text-herbal-ink sm:mt-4 sm:text-lg">
+        <Heading className="mt-3 line-clamp-2 text-base font-medium leading-snug text-herbal-ink sm:mt-4 sm:text-lg">
           <Link
             className="transition hover:text-herbal-green"
             href={href}
           >
             {plant.rawName}
           </Link>
-        </h3>
+        </Heading>
         {plant.scientificName ? (
           <p className="mt-1 text-sm italic text-herbal-muted sm:text-sm">
             {plant.scientificName}

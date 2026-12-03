@@ -210,7 +210,7 @@ export function HealthConditionCatalog({
         <StaggerGroup className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {filteredHealthConditions.map((healthCondition) => (
             <StaggerItem key={healthCondition.id}>
-              <HealthConditionCard healthCondition={healthCondition} />
+              <HealthConditionCard headingLevel="h2" healthCondition={healthCondition} />
             </StaggerItem>
           ))}
         </StaggerGroup>

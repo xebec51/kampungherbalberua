@@ -57,7 +57,7 @@ export function AdminToneBadge({
   return (
     <span
       className={cn(
-        "inline-flex items-center rounded-full border px-3 py-1 text-[0.72rem] font-medium leading-none shadow-none",
+        "inline-flex items-center rounded border px-2 py-1 text-sm font-medium leading-5",
         toneClass[tone],
         className,
       )}

@@ -9,16 +9,16 @@ import { SafeImage } from "@/components/ui/SafeImage";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 
 type HerbaCodePlantCardProps = {
+  headingLevel?: "h2" | "h3";
   plant: HerbaCodePlantProfile;
   priority?: boolean;
   className?: string;
 };
 
-export function HerbaCodePlantCard({
-  className,
+export function HerbaCodePlantCard({ className,
   plant,
-  priority = false,
-}: HerbaCodePlantCardProps) {
+  priority = false, headingLevel = "h3" }: HerbaCodePlantCardProps) {
+  const Heading = headingLevel;
   return (
     <PublicCard className={className}>
       <SafeImage
@@ -39,14 +39,14 @@ export function HerbaCodePlantCard({
             {plant.zoneEntries.length} zona
           </StatusBadge>
         </div>
-        <h3 className="mt-3 line-clamp-2 text-base font-medium leading-snug text-herbal-ink sm:mt-4 sm:text-lg">
+        <Heading className="mt-3 line-clamp-2 text-base font-medium leading-snug text-herbal-ink sm:mt-4 sm:text-lg">
           <Link
             className="transition hover:text-herbal-green"
             href={`/tanaman/${plant.slug}`}
           >
             {plant.localName}
           </Link>
-        </h3>
+        </Heading>
         {plant.scientificName ? (
           <p className="mt-1 text-sm italic text-herbal-muted sm:text-sm">
             {plant.scientificName}

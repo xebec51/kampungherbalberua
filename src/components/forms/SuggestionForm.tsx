@@ -83,6 +83,8 @@ export function SuggestionForm() {
     setErrors(nextErrors);
 
     if (Object.keys(nextErrors).length > 0) {
+      const firstField = Object.keys(nextErrors)[0];
+      event.currentTarget.querySelector<HTMLElement>(`#${firstField}`)?.focus();
       return;
     }
 
@@ -121,6 +123,7 @@ export function SuggestionForm() {
 
   return (
     <form
+      aria-busy={status === "submitting"}
       className="mt-8 rounded-md border border-herbal-green/10 bg-white p-5 shadow-none sm:p-6"
       noValidate
       onSubmit={handleSubmit}
@@ -128,6 +131,8 @@ export function SuggestionForm() {
       <div className="grid gap-5">
         <FieldWrapper error={errors.category} id="category" label="Kategori" required>
           <select
+            aria-invalid={Boolean(errors.category)}
+            aria-required="true"
             aria-describedby={errors.category ? "category-error" : undefined}
             className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
             id="category"
@@ -145,6 +150,8 @@ export function SuggestionForm() {
 
         <FieldWrapper error={errors.title} id="title" label="Judul saran" required>
           <input
+            aria-invalid={Boolean(errors.title)}
+            aria-required="true"
             aria-describedby={errors.title ? "title-error" : undefined}
             className="mt-2 h-11 w-full rounded-md border border-herbal-green/20 bg-white px-3 text-sm text-herbal-ink outline-none transition placeholder:text-herbal-muted/70 focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
             id="title"
@@ -157,6 +164,8 @@ export function SuggestionForm() {
 
         <FieldWrapper error={errors.content} id="content" label="Isi saran" required>
           <textarea
+            aria-invalid={Boolean(errors.content)}
+            aria-required="true"
             aria-describedby={errors.content ? "content-error" : undefined}
             className="mt-2 min-h-36 w-full rounded-md border border-herbal-green/20 bg-white px-3 py-3 text-sm text-herbal-ink outline-none transition placeholder:text-herbal-muted/70 focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"
             id="content"
@@ -203,7 +212,7 @@ export function SuggestionForm() {
         </div>
 
         <div className="grid gap-3">
-          <label className="flex gap-3 text-sm leading-6 text-herbal-muted" htmlFor="anonymous">
+          <label className="flex min-h-11 items-start gap-3 text-base leading-7 text-herbal-muted" htmlFor="anonymous">
             <input
               checked={form.anonymous}
               className="mt-1 h-4.5 w-4.5 rounded border-herbal-green/30 text-herbal-green focus:ring-herbal-green"
@@ -214,8 +223,10 @@ export function SuggestionForm() {
             <span>Kirim secara anonim. Nama dan kontak tidak akan digunakan.</span>
           </label>
 
-          <label className="flex gap-3 text-sm leading-6 text-herbal-muted" htmlFor="consent">
+          <label className="flex min-h-11 items-start gap-3 text-base leading-7 text-herbal-muted" htmlFor="consent">
             <input
+              aria-invalid={Boolean(errors.consent)}
+              aria-required="true"
               aria-describedby={errors.consent ? "consent-error" : undefined}
               checked={form.consent}
               className="mt-1 h-4.5 w-4.5 rounded border-herbal-green/30 text-herbal-green focus:ring-herbal-green"
