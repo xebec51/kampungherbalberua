@@ -156,17 +156,17 @@ function HealthConditionAdminCard({
     <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5">
       <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
         <div className="min-w-0">
-          <p className="text-xs font-semibold uppercase tracking-[0.1em] text-herbal-muted">
+          <p className="text-xs font-medium text-herbal-muted">
             Urutan {healthCondition.sort_order}
           </p>
-          <h3 className="mt-2 truncate text-lg font-bold text-herbal-ink">
+          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {healthCondition.name}
           </h3>
           <p className="text-xs text-herbal-muted">/penyakit/{healthCondition.slug}</p>
           <p className="mt-2 line-clamp-2 max-w-2xl text-sm leading-6 text-herbal-muted">
             {healthCondition.short_description}
           </p>
-          <p className="mt-2 text-xs font-semibold uppercase tracking-[0.1em] text-herbal-muted">
+          <p className="mt-2 text-xs font-medium text-herbal-muted">
             Diperbarui {new Date(healthCondition.updated_at).toLocaleString("id-ID")}
           </p>
         </div>

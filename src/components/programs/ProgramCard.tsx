@@ -30,10 +30,10 @@ export function ProgramCard({ program }: ProgramCardProps) {
     <PublicCard>
       <div className="brand-pattern flex aspect-[16/10] items-end justify-between gap-4 bg-herbal-deep p-5 text-white">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-gold">
+          <p className="text-xs font-medium text-herbal-gold">
             Program Kampung
           </p>
-          <p className="mt-2 max-w-40 text-lg font-extrabold leading-tight">
+          <p className="mt-2 max-w-40 text-lg font-medium leading-tight">
             {program.category}
           </p>
         </div>
@@ -48,14 +48,14 @@ export function ProgramCard({ program }: ProgramCardProps) {
             {getProgramStatusLabel(program.status)}
           </StatusBadge>
         </div>
-        <h3 className="mt-4 line-clamp-2 text-lg font-extrabold leading-tight text-herbal-ink">
+        <h3 className="mt-4 line-clamp-2 text-lg font-medium leading-tight text-herbal-ink">
           {program.title}
         </h3>
         <p className="mt-3 line-clamp-3 flex-1 text-sm leading-6 text-herbal-muted">
           {program.description}
         </p>
         <div className="mt-4">
-          <div className="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.12em] text-herbal-muted">
+          <div className="flex items-center justify-between gap-3 text-xs font-medium text-herbal-muted">
             <span>Progres</span>
             <span>{hasProgress ? `${program.progress}%` : "Pendataan"}</span>
           </div>

@@ -21,11 +21,11 @@ export function InteractiveMap() {
       aria-labelledby="interactive-map-title"
       className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-none sm:p-6"
     >
-      <p className="text-xs font-bold uppercase tracking-[0.16em] text-herbal-brown">
+      <p className="text-xs font-medium text-herbal-brown">
         Peta interaktif
       </p>
       <h2
-        className="mt-3 text-xl font-bold leading-tight text-herbal-ink"
+        className="mt-3 text-xl font-medium leading-tight text-herbal-ink"
         id="interactive-map-title"
       >
         Temukan Lokasi Kampung
@@ -43,7 +43,7 @@ export function InteractiveMap() {
               <div className="h-4.5 w-4.5 rounded-full border-2 border-white bg-herbal-green shadow-none" />
             </MarkerContent>
             <MarkerPopup>
-              <p className="text-sm font-bold text-herbal-ink">
+              <p className="text-sm font-medium text-herbal-ink">
                 {communityMapConfig.locationName}
               </p>
               {communityMapConfig.regionLines.map((line) => (
@@ -52,7 +52,7 @@ export function InteractiveMap() {
                 </span>
               ))}
               <a
-                className="mt-2 inline-block text-xs font-bold text-herbal-green hover:underline"
+                className="mt-2 inline-block text-xs font-medium text-herbal-green hover:underline"
                 href={communityMapConfig.googleMapsUrl}
                 rel="noopener noreferrer"
                 target="_blank"

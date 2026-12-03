@@ -7,11 +7,11 @@ export function MapLegend() {
       aria-labelledby="map-legend-title"
       className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-none sm:p-6"
     >
-      <p className="text-xs font-bold uppercase tracking-[0.16em] text-herbal-brown">
+      <p className="text-xs font-medium text-herbal-brown">
         Legenda peta
       </p>
       <h2
-        className="mt-3 text-xl font-bold leading-tight text-herbal-ink"
+        className="mt-3 text-xl font-medium leading-tight text-herbal-ink"
         id="map-legend-title"
       >
         Kategori pada Peta
@@ -29,7 +29,7 @@ export function MapLegend() {
                 item.swatchClassName,
               )}
             />
-            <h3 className="mt-3 text-sm font-bold text-herbal-ink">
+            <h3 className="mt-3 text-sm font-medium text-herbal-ink">
               {item.label}
             </h3>
             <p className="mt-2 text-xs leading-5 text-herbal-muted">

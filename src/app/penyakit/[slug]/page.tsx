@@ -78,7 +78,7 @@ export default async function HealthConditionDetailPage({
             </div>
 
             <div>
-              <h1 className="text-4xl font-bold text-herbal-ink sm:text-5xl">
+              <h1 className="font-display text-4xl font-normal text-herbal-ink sm:text-5xl">
                 {healthCondition.name}
               </h1>
               <p className="mt-5 text-base leading-8 text-herbal-muted">
@@ -87,7 +87,7 @@ export default async function HealthConditionDetailPage({
 
               {healthCondition.benefits.length > 0 ? (
                 <section className="mt-8">
-                  <h2 className="text-lg font-bold text-herbal-ink">Manfaat</h2>
+                  <h2 className="text-lg font-medium text-herbal-ink">Manfaat</h2>
                   <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
                     {healthCondition.benefits.map((benefit) => (
                       <li className="flex gap-2" key={benefit}>
@@ -104,14 +104,14 @@ export default async function HealthConditionDetailPage({
 
               {healthCondition.linkedPlants.length > 0 ? (
                 <section className="mt-8">
-                  <h2 className="text-lg font-bold text-herbal-ink">
+                  <h2 className="text-lg font-medium text-herbal-ink">
                     Tanaman terkait
                   </h2>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {healthCondition.linkedPlants.map((link) =>
                       link.plantSlug ? (
                         <Link
-                          className="inline-flex items-center rounded-full border border-herbal-green/30 bg-white px-3 py-1.5 text-sm font-semibold text-herbal-green transition hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                          className="inline-flex items-center rounded-full border border-herbal-green/30 bg-white px-3 py-1.5 text-sm font-medium text-herbal-green transition hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                           href={`/tanaman/${link.plantSlug}`}
                           key={link.displayName}
                         >
@@ -119,7 +119,7 @@ export default async function HealthConditionDetailPage({
                         </Link>
                       ) : (
                         <span
-                          className="inline-flex items-center rounded-full border border-herbal-green/15 bg-herbal-mist px-3 py-1.5 text-sm font-semibold text-herbal-muted"
+                          className="inline-flex items-center rounded-full border border-herbal-green/15 bg-herbal-mist px-3 py-1.5 text-sm font-medium text-herbal-muted"
                           key={link.displayName}
                         >
                           {link.displayName}

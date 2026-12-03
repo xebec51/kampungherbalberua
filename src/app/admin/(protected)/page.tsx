@@ -51,7 +51,7 @@ export default async function AdminDashboardPage() {
 
       {result.error || !stats ? (
         <section className="rounded-md border border-herbal-brown/20 bg-[#F5E9DF] p-5 text-sm leading-6 text-herbal-brown shadow-none">
-          <h3 className="text-base font-bold">Dashboard belum dapat dimuat</h3>
+          <h3 className="text-base font-medium">Dashboard belum dapat dimuat</h3>
           <p className="mt-2">{result.error ?? "Data dashboard belum tersedia."}</p>
         </section>
       ) : (
@@ -83,7 +83,7 @@ export default async function AdminDashboardPage() {
       <section className="grid gap-4 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
           <div>
-            <h3 className="text-xl font-bold text-herbal-ink">
+            <h3 className="text-xl font-medium text-herbal-ink">
               QR Permanen Publik
             </h3>
             <p className="mt-2 max-w-3xl text-sm leading-6 text-herbal-muted">
@@ -140,7 +140,7 @@ type QrListProps = {
 function QrList({ emptyText, items, title }: QrListProps) {
   return (
     <section className="rounded-md border border-herbal-green/10 bg-herbal-soft p-4">
-      <h4 className="text-base font-bold text-herbal-ink">{title}</h4>
+      <h4 className="text-base font-medium text-herbal-ink">{title}</h4>
       {items.length === 0 ? (
         <p className="mt-3 text-sm leading-6 text-herbal-muted">{emptyText}</p>
       ) : (
@@ -150,8 +150,8 @@ function QrList({ emptyText, items, title }: QrListProps) {
               className="rounded-md border border-herbal-green/10 bg-white p-4"
               key={item.qrUrl}
             >
-              <p className="font-bold text-herbal-ink">{item.label}</p>
-              <p className="mt-1 break-words text-xs font-semibold uppercase tracking-[0.12em] text-herbal-muted">
+              <p className="font-medium text-herbal-ink">{item.label}</p>
+              <p className="mt-1 break-words text-xs font-medium text-herbal-muted">
                 {item.subtitle}
               </p>
               <p className="mt-2 break-words text-xs leading-5 text-herbal-muted">
@@ -190,9 +190,9 @@ function StatCard({ icon: Icon, label, value }: StatCardProps) {
         <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-admin-canvas text-admin-rail-active">
           <Icon aria-hidden="true" className="h-4 w-4" />
         </span>
-        <p className="text-sm font-semibold text-herbal-muted">{label}</p>
+        <p className="text-sm font-medium text-herbal-muted">{label}</p>
       </div>
-      <p className="mt-3 text-3xl font-bold text-herbal-ink">
+      <p className="mt-3 text-3xl font-medium text-herbal-ink">
         {value === null ? "Belum tersedia" : value}
       </p>
     </article>

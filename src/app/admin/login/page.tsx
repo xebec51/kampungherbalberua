@@ -34,10 +34,10 @@ export default async function AdminLoginPage({
       <Container className="max-w-xl">
         <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-6 shadow-none sm:p-8">
           <Logo className="mb-7" />
-          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-herbal-brown">
+          <p className="text-sm font-medium text-herbal-brown">
             Admin
           </p>
-          <h1 className="mt-3 text-3xl font-bold tracking-normal text-herbal-ink">
+          <h1 className="mt-3 text-3xl font-medium tracking-normal text-herbal-ink">
             Masuk Dashboard
           </h1>
           <p className="mt-4 text-sm leading-6 text-herbal-muted">
@@ -46,7 +46,7 @@ export default async function AdminLoginPage({
           </p>
           <LoginForm initialMessage={initialMessage} nextPath={nextPath} />
           <Link
-            className="mt-5 inline-flex text-sm font-semibold text-herbal-green hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="mt-5 inline-flex text-sm font-medium text-herbal-green hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             href="/"
           >
             Kembali ke website publik

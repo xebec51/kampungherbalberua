@@ -167,24 +167,24 @@ export default async function AdminSuggestionsPage({
                 <StatusBadge tone={suggestion.status === "selesai" ? "green" : "neutral"}>
                   {suggestion.status === "selesai" ? "Selesai" : "Baru"}
                 </StatusBadge>
-                <span className="text-xs font-semibold text-herbal-muted">
+                <span className="text-xs font-medium text-herbal-muted">
                   {new Date(suggestion.created_at).toLocaleString("id-ID", {
                     dateStyle: "medium",
                     timeStyle: "short",
                   })}
                 </span>
               </div>
-              <h3 className="text-lg font-bold text-herbal-ink">{suggestion.title}</h3>
+              <h3 className="text-lg font-medium text-herbal-ink">{suggestion.title}</h3>
               <p className="whitespace-pre-line text-sm leading-6 text-herbal-muted">
                 {suggestion.content}
               </p>
               <dl className="grid gap-1 text-xs leading-5 text-herbal-muted sm:grid-cols-3">
                 <div>
-                  <dt className="font-semibold text-herbal-brown">Lokasi</dt>
+                  <dt className="font-medium text-herbal-brown">Lokasi</dt>
                   <dd>{suggestion.location ?? "-"}</dd>
                 </div>
                 <div>
-                  <dt className="font-semibold text-herbal-brown">Pengirim</dt>
+                  <dt className="font-medium text-herbal-brown">Pengirim</dt>
                   <dd>
                     {suggestion.is_anonymous
                       ? "Anonim"
@@ -192,7 +192,7 @@ export default async function AdminSuggestionsPage({
                   </dd>
                 </div>
                 <div>
-                  <dt className="font-semibold text-herbal-brown">Kontak</dt>
+                  <dt className="font-medium text-herbal-brown">Kontak</dt>
                   <dd>
                     {suggestion.is_anonymous
                       ? "-"
@@ -204,7 +204,7 @@ export default async function AdminSuggestionsPage({
                 <form action={markSuggestionDoneAction}>
                   <input name="id" type="hidden" value={suggestion.id} />
                   <button
-                    className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green bg-white px-4 py-2 text-sm font-semibold text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                    className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green bg-white px-4 py-2 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                     type="submit"
                   >
                     Tandai selesai

@@ -24,13 +24,13 @@ export function HeroSection() {
       <Container className="flex min-h-[46rem] items-end pb-28 pt-32 sm:min-h-[48rem] sm:pb-32 lg:min-h-[50rem] lg:items-center lg:pb-24 lg:pt-32">
         <StaggerGroup amount={0.35} className="max-w-4xl" staggerDelay={0.1}>
           <StaggerItem>
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-white/10 px-3.5 py-2 text-xs font-bold uppercase tracking-[0.15em] text-herbal-gold  sm:text-sm">
+            <p className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-white/10 px-3.5 py-2 text-sm font-medium text-herbal-gold  sm:text-sm">
               <MapPin aria-hidden="true" className="h-4.5 w-4.5" />
               RT 009/RW 006 Kelurahan Berua
             </p>
           </StaggerItem>
           <StaggerItem>
-            <h1 className="mt-6 max-w-4xl text-balance text-[clamp(2.25rem,7vw,5rem)] font-bold leading-[1.04] tracking-[-0.035em] text-white shadow-none">
+            <h1 className="font-display mt-6 max-w-4xl text-balance text-[clamp(2.25rem,7vw,5rem)] font-normal leading-[1.04] text-white shadow-none">
               Kampung Herbal Harmony Berua
             </h1>
           </StaggerItem>
@@ -50,7 +50,7 @@ export function HeroSection() {
             >
               <HoverCard
                 as="div"
-                className="flex min-h-14 items-center justify-center gap-2 rounded-xl bg-herbal-gold px-7 py-3 text-base font-bold !text-herbal-ink shadow-none transition-colors hover:bg-white"
+                className="flex min-h-14 items-center justify-center gap-2 rounded-xl bg-herbal-gold px-7 py-3 text-base font-medium !text-herbal-ink shadow-none transition-colors hover:bg-white"
               >
                 Jelajahi Tanaman
                 <ArrowRight aria-hidden="true" className="h-4.5 w-4.5" />
@@ -62,7 +62,7 @@ export function HeroSection() {
             >
               <HoverCard
                 as="div"
-                className="flex min-h-14 items-center justify-center gap-2 rounded-xl border border-white/[0.55] bg-white/[0.12] px-7 py-3 text-base font-bold text-white shadow-none  transition-colors hover:bg-white hover:!text-[#111b15]"
+                className="flex min-h-14 items-center justify-center gap-2 rounded-xl border border-white/[0.55] bg-white/[0.12] px-7 py-3 text-base font-medium text-white shadow-none  transition-colors hover:bg-white hover:!text-[#111b15]"
               >
                 <Leaf aria-hidden="true" className="h-4.5 w-4.5" />
                 Lihat Jalan Tematik

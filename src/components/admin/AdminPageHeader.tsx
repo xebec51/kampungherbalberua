@@ -30,7 +30,7 @@ export function AdminPageHeader({
     >
       {backHref ? (
         <Link
-          className="mb-3 inline-flex items-center gap-1 text-sm font-semibold text-herbal-green hover:underline"
+          className="mb-3 inline-flex items-center gap-1 text-sm font-medium text-herbal-green hover:underline"
           href={backHref}
         >
           &larr; {backLabel}
@@ -38,12 +38,12 @@ export function AdminPageHeader({
       ) : null}
       <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div className="min-w-0">
-          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-herbal-brown">
+          <p className="text-sm font-medium text-herbal-brown">
             {eyebrow}
           </p>
-          <h2 className="mt-2 text-2xl font-bold tracking-normal text-herbal-ink sm:text-3xl">
+          <h1 className="mt-2 text-2xl font-medium tracking-normal text-herbal-ink sm:text-3xl">
             {title}
-          </h2>
+          </h1>
           {description ? (
             <p className="mt-3 max-w-2xl text-sm leading-6 text-herbal-muted">
               {description}

@@ -40,7 +40,7 @@ export function MapPreviewSection() {
                   src={communityMapConfig.mapImageSrc}
                 />
               </div>
-              <div className="absolute inset-x-6 bottom-6 flex items-center justify-between gap-3 rounded-2xl border border-white/70 bg-white/90 px-4 py-3 text-sm font-bold text-herbal-deep shadow-none  sm:inset-x-8 sm:bottom-8">
+              <div className="absolute inset-x-6 bottom-6 flex items-center justify-between gap-3 rounded-2xl border border-white/70 bg-white/90 px-4 py-3 text-sm font-medium text-herbal-deep shadow-none  sm:inset-x-8 sm:bottom-8">
                 <span>{communityMapConfig.mapStatus}</span>
                 <ArrowUpRight aria-hidden="true" className="h-4.5 w-4.5 text-herbal-green transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </div>
@@ -53,7 +53,7 @@ export function MapPreviewSection() {
                 <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-herbal-gold text-herbal-ink">
                   <MapPin aria-hidden="true" className="h-6 w-6" />
                 </span>
-                <h3 className="mt-5 text-xl font-bold leading-tight sm:text-2xl">
+                <h3 className="mt-5 text-xl font-medium leading-tight sm:text-2xl">
                   Lokasi {communityMapConfig.locationName}
                 </h3>
                 <address className="mt-4 not-italic text-sm leading-7 text-white/74">
@@ -62,7 +62,7 @@ export function MapPreviewSection() {
                   ))}
                 </address>
                 <a
-                  className="mt-6 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-herbal-gold px-4 py-2.5 text-sm font-bold text-herbal-ink transition hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-gold"
+                  className="mt-6 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-herbal-gold px-4 py-2.5 text-sm font-medium text-herbal-ink transition hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-gold"
                   href={communityMapConfig.googleMapsUrl}
                   rel="noopener noreferrer"
                   target="_blank"
@@ -78,7 +78,7 @@ export function MapPreviewSection() {
                 <div className="flex items-start gap-3">
                   <ShieldCheck aria-hidden="true" className="mt-0.5 h-4.5 w-4.5 shrink-0 text-herbal-green" />
                   <div>
-                    <h3 className="text-sm font-bold text-herbal-ink">Peta yang menjaga privasi</h3>
+                    <h3 className="text-sm font-medium text-herbal-ink">Peta yang menjaga privasi</h3>
                     <p className="mt-1.5 text-sm leading-6 text-herbal-muted">
                       Dokumentasi visual ini tidak memuat nama, nomor telepon,
                       maupun data kesehatan perorangan.
@@ -96,7 +96,7 @@ export function MapPreviewSection() {
 
         <p className="mt-5 text-center text-sm text-herbal-muted">
           Mencari data program terbaru?{" "}
-          <Link className="inline-flex min-h-11 items-center font-bold text-herbal-green underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown" href="/kinerja-rt#peta-kelompok-usia">
+          <Link className="inline-flex min-h-11 items-center font-medium text-herbal-green underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown" href="/kinerja-rt#peta-kelompok-usia">
             Lihat peta persebaran kelompok usia
           </Link>
         </p>

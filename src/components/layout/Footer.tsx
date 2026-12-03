@@ -17,7 +17,7 @@ export function Footer() {
             Berua, Kecamatan Biringkanaya, Kota Makassar.
           </p>
           <div className="mt-6">
-            <h2 className="text-sm font-semibold text-white">Kolaborasi</h2>
+            <h2 className="text-sm font-medium text-white">Kolaborasi</h2>
             <PartnerLogos
               className="mt-3"
               compact
@@ -26,7 +26,7 @@ export function Footer() {
           </div>
         </div>
         <nav aria-label="Navigasi footer utama">
-          <h2 className="text-sm font-semibold text-white">Menu Utama</h2>
+          <h2 className="text-sm font-medium text-white">Menu Utama</h2>
           <ul className="mt-4 grid gap-1 text-sm text-white/76">
             {footerMainNavigation.map((item) => (
               <li key={item.href}>
@@ -41,7 +41,7 @@ export function Footer() {
           </ul>
         </nav>
         <nav aria-label="Navigasi footer tambahan">
-          <h2 className="text-sm font-semibold text-white">Informasi</h2>
+          <h2 className="text-sm font-medium text-white">Informasi</h2>
           <ul className="mt-4 grid gap-1 text-sm text-white/76">
             {footerNavigation.map((item) => (
               <li key={item.href}>

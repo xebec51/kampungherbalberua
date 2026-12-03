@@ -26,7 +26,7 @@ export function LoginForm({ initialMessage, nextPath = "/admin" }: LoginFormProp
     <form action={formAction} className="mt-8 grid gap-5">
       <input name="next" type="hidden" value={nextPath} />
       <div className="grid gap-2">
-        <label className="text-sm font-semibold text-herbal-ink" htmlFor="email">
+        <label className="text-sm font-medium text-herbal-ink" htmlFor="email">
           Email
         </label>
         <input
@@ -40,7 +40,7 @@ export function LoginForm({ initialMessage, nextPath = "/admin" }: LoginFormProp
         />
       </div>
       <div className="grid gap-2">
-        <label className="text-sm font-semibold text-herbal-ink" htmlFor="password">
+        <label className="text-sm font-medium text-herbal-ink" htmlFor="password">
           Kata sandi
         </label>
         <input
@@ -72,7 +72,7 @@ function SubmitButton() {
 
   return (
     <button
-      className="inline-flex min-h-12 items-center justify-center rounded-md bg-herbal-green px-5 py-3 text-sm font-semibold text-white shadow-none transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-70"
+      className="inline-flex min-h-12 items-center justify-center rounded-md bg-herbal-green px-5 py-3 text-sm font-medium text-white shadow-none transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-70"
       disabled={pending}
       type="submit"
     >

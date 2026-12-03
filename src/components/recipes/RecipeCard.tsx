@@ -27,7 +27,7 @@ export function RecipeCard({ recipe }: RecipeCardProps) {
             {getValidationStatusLabel(recipe.validationStatus)}
           </StatusBadge>
         </div>
-        <h3 className="mt-3 line-clamp-2 text-sm font-extrabold leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
+        <h3 className="mt-3 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
           <Link
             className="transition hover:text-herbal-green"
             href={`/ramuan/${recipe.slug}`}

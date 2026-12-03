@@ -30,10 +30,10 @@ export function StaticPageQrPanel({
           role="img"
         />
         <div>
-          <h2 className="text-lg font-bold text-herbal-ink">{heading}</h2>
+          <h2 className="text-lg font-medium text-herbal-ink">{heading}</h2>
           <dl className="mt-4 grid gap-3 text-sm leading-6">
             <div>
-              <dt className="font-semibold text-herbal-ink">URL QR permanen</dt>
+              <dt className="font-medium text-herbal-ink">URL QR permanen</dt>
               <dd className="break-words text-herbal-muted">{targetUrl}</dd>
             </div>
           </dl>
@@ -43,19 +43,19 @@ export function StaticPageQrPanel({
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link
-              className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-semibold text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+              className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
               href={`${downloadBaseHref}?format=svg`}
             >
               Unduh QR SVG
             </Link>
             <Link
-              className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green bg-white px-4 py-2 text-sm font-semibold text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+              className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green bg-white px-4 py-2 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
               href={`${downloadBaseHref}?format=png`}
             >
               Unduh QR PNG
             </Link>
             <Link
-              className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green bg-white px-4 py-2 text-sm font-semibold text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+              className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green bg-white px-4 py-2 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
               href={destinationHref}
             >
               {destinationLabel}

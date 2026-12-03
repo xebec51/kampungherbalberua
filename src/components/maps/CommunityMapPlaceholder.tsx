@@ -35,12 +35,12 @@ export function CommunityMapPlaceholder({
         "rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-4 shadow-none sm:p-5",
       )}
     >
-      <span className="inline-flex rounded-full border border-herbal-brown/30 bg-[#F5E9DF] px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
+      <span className="inline-flex rounded-full border border-herbal-brown/30 bg-[#F5E9DF] px-3 py-1 text-xs font-medium text-herbal-brown">
         {communityMapConfig.mapStatus}
       </span>
       <h2
         className={cn(
-          "mt-3 font-bold leading-tight text-herbal-ink",
+          "mt-3 font-medium leading-tight text-herbal-ink",
           compact ? "text-2xl" : "text-3xl sm:text-4xl",
         )}
         id={compact ? "home-map-preview-title" : "community-map-title"}
@@ -70,14 +70,14 @@ export function CommunityMapPlaceholder({
       {!compact ? (
         <div className="mt-4 flex flex-wrap gap-3">
           <a
-            className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-semibold text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             href={communityMapConfig.mapImageDownloadSrc}
             download
           >
             Unduh Peta Resolusi Tinggi (PNG)
           </a>
           <a
-            className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green bg-white px-4 py-2 text-sm font-semibold text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green bg-white px-4 py-2 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             href={communityMapConfig.mapImageSrc}
             rel="noopener noreferrer"
             target="_blank"

@@ -41,3 +41,11 @@ test("halaman tanpa konten memiliki penjelasan dan navigasi lanjutan", async ({ 
     await expect(page.getByRole("link", { name: action, exact: true })).toBeVisible();
   }
 });
+
+test("halaman publik memiliki satu H1 dan satu landmark utama", async ({ page }) => {
+  for (const route of ["/", "/tanaman", "/zona-kesehatan", "/jalan", "/peta", "/produk", "/penyakit", "/peduli", "/peduli/infancy", "/ramuan", "/kegiatan", "/tentang", "/tim", "/kinerja-rt", "/kotak-saran", "/wisata"]) {
+    await page.goto(route);
+    await expect(page.getByRole("heading", { level: 1 }), route).toHaveCount(1);
+    await expect(page.getByRole("main"), route).toHaveCount(1);
+  }
+});

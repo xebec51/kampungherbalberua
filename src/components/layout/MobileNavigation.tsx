@@ -118,7 +118,7 @@ export function MobileNavigation({ tone = "default" }: MobileNavigationProps) {
           id={menuId}
         >
           <div className="mb-3 border-b border-herbal-green/10 px-1 pb-3">
-            <p className="text-sm font-bold text-herbal-deep">Menu utama</p>
+            <p className="text-sm font-medium text-herbal-deep">Menu utama</p>
             <p className="mt-0.5 text-xs leading-relaxed text-herbal-muted">
               Jelajahi informasi dan layanan Kampung Herbal Berua.
             </p>
@@ -138,7 +138,7 @@ export function MobileNavigation({ tone = "default" }: MobileNavigationProps) {
                   >
                     <p
                       className={cn(
-                        "px-2 pb-1 pt-1 text-xs font-bold uppercase tracking-[0.14em]",
+                        "px-2 pb-1 pt-1 text-xs font-medium ",
                         active ? "text-herbal-green" : "text-herbal-muted",
                       )}
                       id={groupHeadingId}

@@ -18,7 +18,7 @@ export function HomeCardRail({
 
   return (
     <div className={cn("relative", className)}>
-      <div className="mb-3 flex items-center gap-2 text-xs font-semibold text-herbal-muted lg:hidden">
+      <div className="mb-3 flex items-center gap-2 text-sm font-medium text-herbal-muted lg:hidden">
         <span className="h-px flex-1 bg-herbal-green/15" />
         <span>Geser untuk melihat pilihan lain</span>
       </div>

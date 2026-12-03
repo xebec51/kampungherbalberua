@@ -20,7 +20,7 @@ export default function ActivitiesPage() {
     <section className="bg-herbal-cream py-8 sm:py-10">
       <Container>
         <Reveal>
-          <SectionHeading
+          <SectionHeading as="h1"
             eyebrow="Dokumentasi"
             title="Kegiatan KKN dan Kampung Herbal"
           />

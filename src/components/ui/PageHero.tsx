@@ -34,14 +34,14 @@ export function PageHero({
           {eyebrow ? (
             <p
               className={cn(
-                "text-sm font-bold uppercase tracking-[0.16em]",
+                "text-sm font-medium ",
                 tone === "green" ? "text-herbal-gold" : "text-herbal-brown",
               )}
             >
               {eyebrow}
             </p>
           ) : null}
-          <h1 className="mt-3 text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">
+          <h1 className="font-display mt-3 text-3xl font-normal leading-tight sm:text-4xl lg:text-5xl">
             {title}
           </h1>
           {description ? (

@@ -83,7 +83,7 @@ function DetailSection({
         <span className="flex h-10 w-10 items-center justify-center rounded-md bg-[#f3f0df] text-[#24186f]">
           {icon}
         </span>
-        <h2 className="text-xl font-extrabold text-herbal-ink">{title}</h2>
+        <h2 className="text-xl font-medium text-herbal-ink">{title}</h2>
       </div>
       {items.length > 0 ? (
         <ul className="mt-4 grid gap-3 text-sm leading-6 text-herbal-muted">
@@ -119,7 +119,7 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
   const currentZone = zones.find((item) => item.id === guidance.zoneId);
 
   return (
-    <main className="bg-[#f8f5e8] text-herbal-ink">
+    <div className="bg-[#f8f5e8] text-herbal-ink">
       <article className="py-8 sm:py-10 lg:py-12">
         <Container>
           <Breadcrumb
@@ -132,13 +132,13 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
           <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start">
             <div>
               <header className="rounded-md border border-[#24186f]/12 bg-white p-5 shadow-none sm:p-7">
-                <p className="text-sm font-bold uppercase tracking-[0.16em] text-[#7c592d]">
+                <p className="text-sm font-medium text-[#7c592d]">
                   {zone?.title ?? "PEDULI"}
                 </p>
-                <h1 className="mt-2 text-3xl font-extrabold leading-tight text-[#24186f] sm:text-5xl">
+                <h1 className="font-display mt-2 text-3xl font-normal leading-tight text-[#24186f] sm:text-5xl">
                   {guidance.title}
                 </h1>
-                <div className="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+                <div className="mt-4 flex flex-wrap gap-2 text-sm font-medium">
                   <span className="rounded-md bg-[#f3f0df] px-3 py-1.5 text-[#24186f]">
                     {guidance.englishTitle}
                   </span>
@@ -164,7 +164,7 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
                   <span className="flex h-10 w-10 items-center justify-center rounded-md bg-[#f3f0df] text-[#24186f]">
                     <BookOpen aria-hidden="true" className="h-5 w-5" />
                   </span>
-                  <h2 className="text-xl font-extrabold text-herbal-ink">
+                  <h2 className="text-xl font-medium text-herbal-ink">
                     Karakteristik Utama
                   </h2>
                 </div>
@@ -174,7 +174,7 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
                       className="rounded-md border border-[#24186f]/10 bg-[#fbfaf3] p-4"
                       key={characteristic.title}
                     >
-                      <h3 className="text-base font-extrabold text-[#24186f]">
+                      <h3 className="text-base font-medium text-[#24186f]">
                         {characteristic.title}
                       </h3>
                       {characteristic.paragraphs ? (
@@ -231,13 +231,13 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
             <aside className="lg:sticky lg:top-24">
               <div className="rounded-md border border-[#24186f]/12 bg-white p-4 shadow-none">
                 <Link
-                  className="inline-flex items-center gap-2 text-sm font-bold text-[#24186f] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
+                  className="inline-flex items-center gap-2 text-sm font-medium text-[#24186f] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
                   href="/peduli"
                 >
                   <ArrowLeft aria-hidden="true" className="h-4 w-4" />
                   Kembali ke PEDULI
                 </Link>
-                <h2 className="mt-5 text-base font-extrabold text-herbal-ink">
+                <h2 className="mt-5 text-base font-medium text-herbal-ink">
                   {currentZone?.title ?? "Kelompok PEDULI"}
                 </h2>
                 <nav aria-label="Panduan dalam zona ini" className="mt-3 grid gap-2">
@@ -245,7 +245,7 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
                     <Link
                       aria-current={item.slug === guidance.slug ? "page" : undefined}
                       className={cn(
-                        "rounded-md border px-3 py-2 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]",
+                        "rounded-md border px-3 py-2 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]",
                         item.slug === guidance.slug
                           ? "border-[#24186f] bg-[#24186f] text-white"
                           : "border-[#24186f]/12 bg-[#fbfaf3] text-herbal-ink hover:border-[#24186f]/30 hover:bg-[#f3f0df]",
@@ -262,6 +262,6 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
           </div>
         </Container>
       </article>
-    </main>
+    </div>
   );
 }

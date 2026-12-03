@@ -38,10 +38,10 @@ export function QuickAccessSection() {
       <Container>
         <Reveal className="mb-5 flex flex-col gap-2 sm:mb-6 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-herbal-brown sm:text-sm">
+            <p className="text-sm font-medium text-herbal-brown sm:text-sm">
               Mulai dari sini
             </p>
-            <h2 className="mt-2 text-balance text-2xl font-bold text-herbal-ink sm:text-3xl" id="akses-cepat-title">
+            <h2 className="mt-2 text-balance text-2xl font-medium text-herbal-ink sm:text-3xl" id="akses-cepat-title">
               Apa yang ingin Anda jelajahi?
             </h2>
           </div>
@@ -60,10 +60,10 @@ export function QuickAccessSection() {
                   <item.icon aria-hidden="true" className="h-4.5 w-4.5 sm:h-6 sm:w-6" />
                 </span>
                 <span className="min-w-0 flex-1 min-[360px]:mt-4 min-[360px]:block sm:mt-5">
-                  <span className="block pr-7 text-base font-bold leading-tight text-herbal-ink group-hover:text-herbal-green sm:text-lg">
+                  <span className="block pr-7 text-base font-medium leading-tight text-herbal-ink group-hover:text-herbal-green sm:text-lg">
                     {item.title}
                   </span>
-                  <span className="mt-1.5 line-clamp-2 block text-xs leading-5 text-herbal-muted sm:mt-2 sm:text-sm sm:leading-6">
+                  <span className="mt-1.5 line-clamp-2 block text-sm leading-5 text-herbal-muted sm:mt-2 sm:text-sm sm:leading-6">
                     {item.description}
                   </span>
                 </span>

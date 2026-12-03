@@ -17,7 +17,7 @@ export default function TourismPage() {
     <section className="bg-herbal-cream py-12 sm:py-16">
       <Container>
         <Reveal>
-          <SectionHeading
+          <SectionHeading as="h1"
             description="Data kunjungan edukasi yang telah memiliki informasi publik akan ditampilkan di halaman ini."
             eyebrow="Kunjungan Edukasi"
             title="Kunjungan Edukasi Kampung Herbal"

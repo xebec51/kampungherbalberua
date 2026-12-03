@@ -15,16 +15,16 @@ export function AgeDistributionMapSection() {
       <div className="overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-4 shadow-none  sm:p-6 lg:p-7">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between">
           <div className="max-w-3xl">
-            <span className="inline-flex rounded-full border border-[#0A2D78]/20 bg-[#EAF0FF] px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#0A2D78]">
+            <span className="inline-flex rounded-full border border-[#0A2D78]/20 bg-[#EAF0FF] px-3 py-1 text-xs font-medium text-[#0A2D78]">
               Proker terakhir
             </span>
             <h2
-              className="mt-3 text-2xl font-bold leading-tight tracking-normal text-herbal-ink sm:text-3xl lg:text-[2.15rem]"
+              className="mt-3 text-2xl font-medium leading-tight tracking-normal text-herbal-ink sm:text-3xl lg:text-[2.15rem]"
               id="age-distribution-map-title"
             >
               {config.title}
             </h2>
-            <p className="mt-3 text-sm font-semibold uppercase tracking-[0.08em] text-herbal-brown sm:text-base">
+            <p className="mt-3 text-sm font-medium text-herbal-brown sm:text-base">
               {config.location}
             </p>
             <p
@@ -35,7 +35,7 @@ export function AgeDistributionMapSection() {
             </p>
           </div>
 
-          <div className="w-fit rounded-md bg-[#0A2D78] px-4 py-3 text-sm font-bold leading-6 text-white shadow-none">
+          <div className="w-fit rounded-md bg-[#0A2D78] px-4 py-3 text-sm font-medium leading-6 text-white shadow-none">
             {config.sourceLabel}
           </div>
         </div>
@@ -68,7 +68,7 @@ export function AgeDistributionMapSection() {
 
         <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <a
-            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-herbal-green px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-herbal-green px-4 py-2.5 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             download
             href={config.downloadImage.src}
           >
@@ -76,7 +76,7 @@ export function AgeDistributionMapSection() {
             <span>Unduh PNG Resolusi Tinggi</span>
           </a>
           <a
-            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-herbal-green bg-white px-4 py-2.5 text-sm font-semibold text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-herbal-green bg-white px-4 py-2.5 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             href={config.displayImage.src}
             rel="noopener noreferrer"
             target="_blank"

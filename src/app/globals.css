@@ -25,6 +25,7 @@
   --background: #faf9f5;
   --foreground: #1c2a20;
   --font-sans: var(--font-poppins), Arial, Helvetica, sans-serif;
+  --font-display: var(--font-lora), Georgia, serif;
   --brand-green: #0c3e22;
   --brand-leaf: #89bb5e;
   --brand-cream: #f5f1dd;
@@ -98,6 +99,26 @@ textarea {
 
 .lucide {
   stroke-width: 1.5;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+strong,
+b {
+  font-weight: 500;
+}
+
+body {
+  line-height: 1.75;
+}
+
+input,
+select,
+textarea {
+  font-size: 1rem;
 }
 
 ::selection {

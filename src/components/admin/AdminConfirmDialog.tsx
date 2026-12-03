@@ -62,7 +62,7 @@ export function AdminConfirmDialog({
     >
       <div className="grid gap-4 p-5">
         <div>
-          <h2 className="text-lg font-bold text-herbal-ink" id={titleId}>
+          <h2 className="text-lg font-medium text-herbal-ink" id={titleId}>
             {title}
           </h2>
           {description ? (

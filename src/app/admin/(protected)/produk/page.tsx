@@ -231,14 +231,14 @@ function ProductAdminCard({ canDelete, canEdit, product }: ProductAdminCardProps
               <AdminToneBadge tone="neutral">Unggulan</AdminToneBadge>
             ) : null}
           </div>
-          <h3 className="mt-2 truncate text-lg font-bold text-herbal-ink">
+          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {product.name}
           </h3>
           <p className="text-xs text-herbal-muted">/produk/{product.slug}</p>
           <p className="mt-2 line-clamp-2 max-w-2xl text-sm leading-6 text-herbal-muted">
             {product.description}
           </p>
-          <p className="mt-2 text-xs font-semibold uppercase tracking-[0.1em] text-herbal-muted">
+          <p className="mt-2 text-xs font-medium text-herbal-muted">
             Diperbarui {new Date(product.updated_at).toLocaleString("id-ID")}
           </p>
         </div>

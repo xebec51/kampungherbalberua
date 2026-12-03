@@ -23,7 +23,7 @@ export default function RtPerformancePage() {
       <Container>
         <Reveal>
           <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
-            <SectionHeading
+            <SectionHeading as="h1"
               description="Halaman ini menampilkan program, kategori, status, dan progres RT secara transparan."
               eyebrow="Kinerja RT"
               title="Program dan capaian RT"

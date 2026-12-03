@@ -32,7 +32,7 @@ export function TextField({
 
   return (
     <div className={cn("grid gap-2", className)}>
-      <label className="text-sm font-semibold text-herbal-ink" htmlFor={name}>
+      <label className="text-sm font-medium text-herbal-ink" htmlFor={name}>
         {label}
       </label>
       <input
@@ -69,7 +69,7 @@ export function TextAreaField({
 
   return (
     <div className={cn("grid gap-2", className)}>
-      <label className="text-sm font-semibold text-herbal-ink" htmlFor={name}>
+      <label className="text-sm font-medium text-herbal-ink" htmlFor={name}>
         {label}
       </label>
       <textarea
@@ -110,7 +110,7 @@ export function SelectField<T extends string>({
 }: SelectFieldProps<T>) {
   return (
     <div className={cn("grid gap-2", className)}>
-      <label className="text-sm font-semibold text-herbal-ink" htmlFor={name}>
+      <label className="text-sm font-medium text-herbal-ink" htmlFor={name}>
         {label}
       </label>
       <select

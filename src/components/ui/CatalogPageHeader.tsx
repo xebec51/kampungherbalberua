@@ -15,10 +15,10 @@ export function CatalogPageHeader({ eyebrow, filter, title }: CatalogPageHeaderP
   return (
     <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
       <div className="min-w-0">
-        <p className="text-sm font-bold uppercase tracking-[0.16em] text-herbal-brown">
+        <p className="text-sm font-medium text-herbal-brown">
           {eyebrow}
         </p>
-        <h1 className="mt-1 text-2xl font-bold leading-tight text-herbal-ink sm:text-3xl">
+        <h1 className="font-display mt-2 max-w-3xl text-[clamp(2rem,4vw,3rem)] font-normal leading-tight text-herbal-ink">
           {title}
         </h1>
       </div>

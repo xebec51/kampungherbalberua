@@ -76,7 +76,7 @@ export default async function ProductDetailPage({
                   {getAvailabilityLabel(product.availability)}
                 </StatusBadge>
               </div>
-              <h1 className="mt-5 text-4xl font-bold text-herbal-ink sm:text-5xl">
+              <h1 className="font-display mt-5 text-4xl font-normal text-herbal-ink sm:text-5xl">
                 {product.name}
               </h1>
               <p className="mt-5 text-base leading-8 text-herbal-muted">
@@ -95,7 +95,7 @@ export default async function ProductDetailPage({
 
               {product.benefits.length > 0 ? (
                 <section className="mt-8">
-                  <h2 className="text-lg font-bold text-herbal-ink">Manfaat</h2>
+                  <h2 className="text-lg font-medium text-herbal-ink">Manfaat</h2>
                   <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
                     {product.benefits.map((benefit) => (
                       <li className="flex gap-2" key={benefit}>
@@ -113,7 +113,7 @@ export default async function ProductDetailPage({
               <div className="mt-8">
                 {whatsappAction.disabled ? (
                   <button
-                    className="inline-flex min-h-11 cursor-not-allowed items-center justify-center rounded-md border border-herbal-green/20 bg-white px-5 py-2.5 text-sm font-semibold text-herbal-muted"
+                    className="inline-flex min-h-11 cursor-not-allowed items-center justify-center rounded-md border border-herbal-green/20 bg-white px-5 py-2.5 text-sm font-medium text-herbal-muted"
                     disabled
                     type="button"
                   >
@@ -121,7 +121,7 @@ export default async function ProductDetailPage({
                   </button>
                 ) : (
                   <a
-                    className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-5 py-2.5 text-sm font-semibold text-white shadow-none transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                    className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-5 py-2.5 text-sm font-medium text-white shadow-none transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                     href={whatsappAction.href}
                     rel="noreferrer"
                     target="_blank"
@@ -150,8 +150,8 @@ type ProductInfoProps = {
 function ProductInfo({ label, value }: ProductInfoProps) {
   return (
     <div className="rounded-md border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5">
-      <dt className="text-xs font-semibold text-herbal-muted sm:text-sm">{label}</dt>
-      <dd className="mt-1 line-clamp-2 text-sm font-bold text-herbal-ink sm:mt-2 sm:text-base">
+      <dt className="text-xs font-medium text-herbal-muted sm:text-sm">{label}</dt>
+      <dd className="mt-1 line-clamp-2 text-sm font-medium text-herbal-ink sm:mt-2 sm:text-base">
         {value}
       </dd>
     </div>

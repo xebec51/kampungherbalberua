@@ -48,7 +48,7 @@ export default async function AdminMediaDetailPage({
 
       <section className="grid gap-6 xl:grid-cols-[1fr_0.9fr]">
         <div className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
-          <h3 className="text-base font-bold text-herbal-ink">Preview public</h3>
+          <h3 className="text-base font-medium text-herbal-ink">Preview public</h3>
           {media.publicUrl ? (
             <figure className="relative mt-4 aspect-[4/3] overflow-hidden rounded-md border border-herbal-green/10 bg-herbal-soft">
               <Image
@@ -66,7 +66,7 @@ export default async function AdminMediaDetailPage({
           )}
           {media.originalSignedUrl ? (
             <a
-              className="mt-4 inline-flex min-h-11 items-center rounded-md border border-herbal-green/30 px-4 py-2 text-sm font-bold text-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+              className="mt-4 inline-flex min-h-11 items-center rounded-md border border-herbal-green/30 px-4 py-2 text-sm font-medium text-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
               href={media.originalSignedUrl}
               rel="noreferrer"
               target="_blank"
@@ -77,7 +77,7 @@ export default async function AdminMediaDetailPage({
         </div>
 
         <div className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
-          <h3 className="text-base font-bold text-herbal-ink">Metadata</h3>
+          <h3 className="text-base font-medium text-herbal-ink">Metadata</h3>
           <dl className="mt-4 grid gap-4 text-sm">
             <MetadataRow label="Alt text" value={media.altText} />
             <MetadataRow label="Sumber" value={media.sourceType} />
@@ -91,7 +91,7 @@ export default async function AdminMediaDetailPage({
           <div className="mt-5 grid gap-2 text-sm">
             {media.sourcePageUrl ? (
               <a
-                className="font-semibold text-herbal-green hover:underline"
+                className="font-medium text-herbal-green hover:underline"
                 href={media.sourcePageUrl}
                 rel="noreferrer"
                 target="_blank"
@@ -101,7 +101,7 @@ export default async function AdminMediaDetailPage({
             ) : null}
             {media.licenseUrl ? (
               <a
-                className="font-semibold text-herbal-green hover:underline"
+                className="font-medium text-herbal-green hover:underline"
                 href={media.licenseUrl}
                 rel="noreferrer"
                 target="_blank"
@@ -125,7 +125,7 @@ function MetadataRow({
 }) {
   return (
     <div>
-      <dt className="font-bold text-herbal-ink">{label}</dt>
+      <dt className="font-medium text-herbal-ink">{label}</dt>
       <dd className="mt-1 break-words text-herbal-muted">
         {value?.trim() ? value : "Belum tersedia"}
       </dd>

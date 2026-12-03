@@ -40,13 +40,13 @@ export function PhotoUploadForm({
         <form action={action} className="grid gap-3">
           <input name="id" type="hidden" value={entityId} />
           <label
-            className="grid gap-2 text-sm font-semibold text-herbal-ink"
+            className="grid gap-2 text-sm font-medium text-herbal-ink"
             htmlFor={`photo-${entityId}`}
           >
             Unggah foto baru
             <input
               accept="image/jpeg,image/png,image/webp"
-              className="text-sm text-herbal-ink file:mr-3 file:rounded-md file:border-0 file:bg-herbal-green file:px-3 file:py-2 file:text-sm file:font-semibold file:text-white hover:file:bg-herbal-deep"
+              className="text-sm text-herbal-ink file:mr-3 file:rounded-md file:border-0 file:bg-herbal-green file:px-3 file:py-2 file:text-sm file:font-medium file:text-white hover:file:bg-herbal-deep"
               id={`photo-${entityId}`}
               name="photo"
               required
@@ -65,7 +65,7 @@ function UploadButton() {
 
   return (
     <button
-      className="inline-flex min-h-11 w-fit items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-semibold text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-60"
+      className="inline-flex min-h-11 w-fit items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-60"
       disabled={pending}
       type="submit"
     >

@@ -73,16 +73,16 @@ export default async function MapPage() {
                       as="div"
                       className="public-card h-full rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5"
                     >
-                      <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-herbal-brown sm:text-xs">
+                      <p className="text-[0.65rem] font-medium text-herbal-brown sm:text-xs">
                         Zona kesehatan
                       </p>
-                      <h3 className="mt-2 line-clamp-2 text-sm font-bold leading-tight text-herbal-ink sm:mt-3 sm:text-lg">
+                      <h3 className="mt-2 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-3 sm:text-lg">
                         {zone.title}
                       </h3>
                       <p className="mt-2 line-clamp-2 text-xs leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">
                         {zone.shortDescription}
                       </p>
-                      <p className="mt-3 text-xs font-bold text-herbal-green sm:mt-4 sm:text-sm">
+                      <p className="mt-3 text-xs font-medium text-herbal-green sm:mt-4 sm:text-sm">
                         {zone.plantCount} tanaman
                       </p>
                     </HoverCard>
@@ -112,7 +112,7 @@ export default async function MapPage() {
           ) : null}
 
           <BrandCard className="mt-10 text-sm leading-7 text-herbal-muted">
-            <h2 className="text-lg font-bold text-herbal-ink">
+            <h2 className="text-lg font-medium text-herbal-ink">
               Catatan privasi dan atribusi
             </h2>
             <p className="mt-3">{communityMapConfig.privacyNote}</p>

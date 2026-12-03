@@ -22,7 +22,7 @@ export default function RecipesPage() {
     <section className="bg-herbal-cream py-8 sm:py-10">
       <Container>
         <Reveal>
-          <SectionHeading
+          <SectionHeading as="h1"
             eyebrow="Ramuan Sehat"
             title="Edukasi ramuan berbasis tanaman sekitar"
           />

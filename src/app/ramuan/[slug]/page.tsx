@@ -71,7 +71,7 @@ export default async function RecipeDetailPage({
               variant="recipe"
             />
             <div className="mt-5 rounded-md border border-herbal-green/10 bg-white p-5 text-sm leading-6 text-herbal-muted shadow-none">
-              <h2 className="text-base font-bold text-herbal-ink">
+              <h2 className="text-base font-medium text-herbal-ink">
                 Status validasi
               </h2>
               <p className="mt-3">{recipe.author}</p>
@@ -86,7 +86,7 @@ export default async function RecipeDetailPage({
               </StatusBadge>
               <StatusBadge tone="neutral">Pemanfaatan tradisional</StatusBadge>
             </div>
-            <h1 className="mt-5 text-4xl font-bold text-herbal-ink sm:text-5xl">
+            <h1 className="font-display mt-5 text-4xl font-normal text-herbal-ink sm:text-5xl">
               {recipe.name}
             </h1>
             <p className="mt-5 text-base leading-8 text-herbal-muted">
@@ -94,7 +94,7 @@ export default async function RecipeDetailPage({
             </p>
 
             <section className="mt-8 rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
-              <h2 className="text-xl font-bold text-herbal-ink">
+              <h2 className="text-xl font-medium text-herbal-ink">
                 Bahan dan takaran
               </h2>
               <ul className="mt-4 grid gap-3 text-sm text-herbal-muted">
@@ -104,7 +104,7 @@ export default async function RecipeDetailPage({
                     key={ingredient.name}
                   >
                     <span>{ingredient.name}</span>
-                    <span className="text-right font-semibold text-herbal-ink">
+                    <span className="text-right font-medium text-herbal-ink">
                       {ingredient.amount}
                     </span>
                   </li>
@@ -142,11 +142,11 @@ type DetailListProps = {
 function DetailList({ title, items }: DetailListProps) {
   return (
     <section className="mt-6 rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
-      <h2 className="text-xl font-bold text-herbal-ink">{title}</h2>
+      <h2 className="text-xl font-medium text-herbal-ink">{title}</h2>
       <ol className="mt-4 grid gap-3 text-sm leading-6 text-herbal-muted">
         {items.map((item, index) => (
           <li className="flex gap-3" key={item}>
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-herbal-soft text-xs font-bold text-herbal-green">
+            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-herbal-soft text-xs font-medium text-herbal-green">
               {index + 1}
             </span>
             <span>{item}</span>

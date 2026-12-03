@@ -39,7 +39,7 @@ export function HerbaCodePlantCard({
             {plant.zoneEntries.length} zona
           </StatusBadge>
         </div>
-        <h3 className="mt-3 line-clamp-2 text-sm font-bold leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
+        <h3 className="mt-3 line-clamp-2 text-base font-medium leading-snug text-herbal-ink sm:mt-4 sm:text-lg">
           <Link
             className="transition hover:text-herbal-green"
             href={`/tanaman/${plant.slug}`}
@@ -48,7 +48,7 @@ export function HerbaCodePlantCard({
           </Link>
         </h3>
         {plant.scientificName ? (
-          <p className="mt-1 line-clamp-1 text-xs italic text-herbal-muted sm:text-sm">
+          <p className="mt-1 text-sm italic text-herbal-muted sm:text-sm">
             {plant.scientificName}
           </p>
         ) : null}

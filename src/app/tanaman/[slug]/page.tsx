@@ -190,7 +190,7 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
                 {plant.zoneEntries.length} zona
               </StatusBadge>
             </div>
-            <h1 className="mt-5 text-4xl font-bold text-herbal-ink sm:text-5xl">
+            <h1 className="font-display mt-5 text-4xl font-normal text-herbal-ink sm:text-5xl">
               {plant.localName}
             </h1>
             {plant.scientificName ? (
@@ -206,7 +206,7 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
             <div className="mt-4 flex flex-wrap gap-1.5">
               {plant.zoneEntries.map((entry) => (
                 <Link
-                  className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-2.5 py-1 text-xs font-bold text-herbal-green transition hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                  className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-2.5 py-1 text-xs font-medium text-herbal-green transition hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                   href={`/zona-kesehatan/${entry.zoneSlug}`}
                   key={entry.zoneCode}
                 >
@@ -260,7 +260,7 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
 
         <Reveal>
           <BrandCard as="section" className="mt-8 text-sm leading-6 text-herbal-muted">
-            <h2 className="text-base font-bold text-herbal-ink">Sumber</h2>
+            <h2 className="text-base font-medium text-herbal-ink">Sumber</h2>
             <p className="mt-3">{plant.sourceDocumentName}</p>
           </BrandCard>
         </Reveal>
@@ -319,7 +319,7 @@ function CatalogPlantDetail({
             <div className="flex flex-wrap gap-2">
               <StatusBadge tone="green">Katalog tanaman</StatusBadge>
             </div>
-            <h1 className="mt-5 text-4xl font-bold text-herbal-ink sm:text-5xl">
+            <h1 className="font-display mt-5 text-4xl font-normal text-herbal-ink sm:text-5xl">
               {plant.localName}
             </h1>
             {plant.scientificName ? (
@@ -337,14 +337,14 @@ function CatalogPlantDetail({
 
         {hasSeparateDescription ? (
           <BrandCard as="section" className="mt-8 text-sm leading-6 text-herbal-muted">
-            <h2 className="text-base font-bold text-herbal-ink">Deskripsi</h2>
+            <h2 className="text-base font-medium text-herbal-ink">Deskripsi</h2>
             <p className="mt-3">{plant.description}</p>
           </BrandCard>
         ) : null}
 
         {sourceNotes ? (
           <BrandCard as="section" className="mt-8 text-sm leading-6 text-herbal-muted">
-            <h2 className="text-base font-bold text-herbal-ink">Sumber</h2>
+            <h2 className="text-base font-medium text-herbal-ink">Sumber</h2>
             <p className="mt-3">{sourceNotes}</p>
           </BrandCard>
         ) : null}
@@ -415,7 +415,7 @@ function PosterPlantDetail({
                 </StatusBadge>
               ) : null}
             </div>
-            <h1 className="mt-5 text-4xl font-bold text-herbal-ink sm:text-5xl">
+            <h1 className="font-display mt-5 text-4xl font-normal text-herbal-ink sm:text-5xl">
               {plant.rawName}
             </h1>
             {plant.scientificName ? (
@@ -465,13 +465,13 @@ function LinkedHealthConditions({
 
   return (
     <section className="mt-8">
-      <h2 className="text-lg font-bold text-herbal-ink">
+      <h2 className="text-lg font-medium text-herbal-ink">
         Membantu meringankan
       </h2>
       <div className="mt-3 flex flex-wrap gap-2">
         {conditions.map((condition) => (
           <Link
-            className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-3 py-1.5 text-sm font-semibold text-herbal-green transition hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-3 py-1.5 text-sm font-medium text-herbal-green transition hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             href={`/penyakit/${condition.slug}`}
             key={condition.slug}
           >
@@ -566,14 +566,14 @@ function BenefitsByZone({ entries }: { entries: HerbaCodePlantZoneEntry[] }) {
 
   return (
     <section className="mt-8">
-      <h2 className="text-lg font-bold text-herbal-ink">Manfaat per zona</h2>
+      <h2 className="text-lg font-medium text-herbal-ink">Manfaat per zona</h2>
       <div className="mt-4 grid gap-5">
         {entriesWithBenefits.map((entry) => (
           <section
             className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none"
             key={entry.id}
           >
-            <h3 className="text-base font-bold text-herbal-ink">
+            <h3 className="text-base font-medium text-herbal-ink">
               {entry.zoneTitle}
             </h3>
             <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
@@ -607,7 +607,7 @@ function DetailSection({
 
   return (
     <BrandCard as="section">
-      <h2 className="text-base font-bold text-herbal-ink">{title}</h2>
+      <h2 className="text-base font-medium text-herbal-ink">{title}</h2>
       <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
         {values.map((value) => (
           <li className="flex gap-2" key={value}>

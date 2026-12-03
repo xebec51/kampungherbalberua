@@ -28,7 +28,7 @@ export function BrandButton({
   return (
     <button
       className={cn(
-        "inline-flex min-h-11 items-center justify-center rounded-md border px-4 py-2 text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
+        "inline-flex min-h-11 items-center justify-center rounded-md border px-4 py-2 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
         variants[variant],
         className,
       )}

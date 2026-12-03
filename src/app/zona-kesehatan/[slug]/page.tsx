@@ -101,14 +101,14 @@ export default async function HealthZoneDetailPage({
               <StatusBadge tone="green">Zona HerbaCode</StatusBadge>
               <StatusBadge tone="brown">{zone.entries.length} tanaman</StatusBadge>
             </div>
-            <p className="mt-5 text-sm font-semibold uppercase tracking-[0.16em] text-herbal-brown">
+            <p className="mt-5 text-sm font-medium text-herbal-brown">
               Kampung Herbal Harmony
             </p>
-            <h1 className="mt-3 text-4xl font-bold tracking-normal text-herbal-ink sm:text-5xl">
+            <h1 className="font-display mt-3 text-4xl font-normal tracking-normal text-herbal-ink sm:text-5xl">
               {zone.title}
             </h1>
             {zone.streetNames.length > 0 ? (
-              <p className="mt-3 text-lg font-semibold text-herbal-green">
+              <p className="mt-3 text-lg font-medium text-herbal-green">
                 {zone.streetNames.join(", ")}
               </p>
             ) : null}
@@ -120,7 +120,7 @@ export default async function HealthZoneDetailPage({
 
         <section className="mt-8">
           <Reveal>
-            <h2 className="text-xl font-bold text-herbal-ink">
+            <h2 className="text-xl font-medium text-herbal-ink">
               Tanaman pada zona ini
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-6 text-herbal-muted">
@@ -143,7 +143,7 @@ export default async function HealthZoneDetailPage({
 
         <Reveal>
           <BrandCard as="section" className="mt-8 text-sm leading-6 text-herbal-muted">
-            <h2 className="text-base font-bold text-herbal-ink">Sumber</h2>
+            <h2 className="text-base font-medium text-herbal-ink">Sumber</h2>
             <p className="mt-3">HerbaCode Kampung Herbal Harmony</p>
           </BrandCard>
         </Reveal>
@@ -221,14 +221,14 @@ function CatalogZoneDetail({ zone }: { zone: HealthZone }) {
             <div className="flex flex-wrap gap-2">
               <StatusBadge tone="brown">Katalog zona</StatusBadge>
             </div>
-            <p className="mt-5 text-sm font-semibold uppercase tracking-[0.16em] text-herbal-brown">
+            <p className="mt-5 text-sm font-medium text-herbal-brown">
               {zone.programName}
             </p>
-            <h1 className="mt-3 text-4xl font-bold tracking-normal text-herbal-ink sm:text-5xl">
+            <h1 className="font-display mt-3 text-4xl font-normal tracking-normal text-herbal-ink sm:text-5xl">
               {title}
             </h1>
             {zone.streetName ? (
-              <p className="mt-3 text-lg font-semibold text-herbal-green">
+              <p className="mt-3 text-lg font-medium text-herbal-green">
                 {zone.zoneName}
               </p>
             ) : null}
@@ -297,7 +297,7 @@ function TextSection({ title, value }: { title: string; value: string | null }) 
 
   return (
     <BrandCard as="section">
-      <h2 className="text-base font-bold text-herbal-ink">{title}</h2>
+      <h2 className="text-base font-medium text-herbal-ink">{title}</h2>
       <p className="mt-3 text-sm leading-6 text-herbal-muted">{value}</p>
     </BrandCard>
   );
@@ -310,7 +310,7 @@ function ListSection({ title, values }: { title: string; values: string[] }) {
 
   return (
     <BrandCard as="section">
-      <h2 className="text-base font-bold text-herbal-ink">{title}</h2>
+      <h2 className="text-base font-medium text-herbal-ink">{title}</h2>
       <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
         {values.map((value) => (
           <li className="flex gap-2" key={value}>

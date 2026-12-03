@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 type SectionHeadingProps = {
+  as?: "h1" | "h2";
   eyebrow?: string;
   title: string;
   description?: ReactNode;
@@ -9,6 +10,7 @@ type SectionHeadingProps = {
 };
 
 export function SectionHeading({
+  as: Heading = "h2",
   eyebrow,
   title,
   description,
@@ -19,25 +21,28 @@ export function SectionHeading({
       {eyebrow ? (
         <p
           className={cn(
-            "text-xs font-bold uppercase tracking-[0.16em] sm:text-sm",
+            "text-sm font-medium",
             tone === "dark" ? "text-herbal-gold" : "text-herbal-brown",
           )}
         >
           {eyebrow}
         </p>
       ) : null}
-      <h2
+      <Heading
         className={cn(
-          "mt-3 text-balance text-[clamp(1.75rem,4vw,2.4rem)] font-bold leading-[1.16] tracking-[-0.025em]",
+          "font-display mt-3 text-balance font-normal leading-[1.25]",
+          Heading === "h1"
+            ? "text-[clamp(2rem,4vw,3rem)]"
+            : "text-[clamp(1.75rem,3vw,2.25rem)]",
           tone === "dark" ? "text-white" : "text-herbal-ink",
         )}
       >
         {title}
-      </h2>
+      </Heading>
       {description ? (
         <div
           className={cn(
-            "mt-4 max-w-2xl text-pretty text-sm leading-6 sm:text-base sm:leading-7",
+            "mt-4 max-w-2xl text-pretty text-base leading-7",
             tone === "dark" ? "text-white/78" : "text-herbal-muted",
           )}
         >

@@ -75,7 +75,7 @@ export function FilterDialog({
         aria-expanded={isOpen}
         aria-haspopup="dialog"
         aria-label={hasActiveFilters ? `Atur filter, ${activeCount} aktif` : "Atur filter"}
-        className="relative inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-herbal-green px-4 text-sm font-bold text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown lg:h-11 lg:w-11 lg:px-0"
+        className="relative inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-herbal-green px-4 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown lg:h-11 lg:w-11 lg:px-0"
         onClick={openDialog}
         ref={triggerRef}
         type="button"
@@ -87,7 +87,7 @@ export function FilterDialog({
         {hasActiveFilters ? (
           <span
             aria-hidden="true"
-            className="absolute -right-1.5 -top-1.5 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-herbal-gold px-1 text-[0.65rem] font-bold text-herbal-ink"
+            className="absolute -right-1.5 -top-1.5 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-herbal-gold px-1 text-[0.65rem] font-medium text-herbal-ink"
           >
             {activeCount}
           </span>
@@ -108,14 +108,14 @@ export function FilterDialog({
           <div className="w-full max-w-2xl rounded-md bg-white p-5 shadow-none sm:p-6">
             <div className="flex items-start justify-between gap-4">
               <h2
-                className="text-lg font-bold leading-tight text-herbal-ink"
+                className="text-lg font-medium leading-tight text-herbal-ink"
                 id={titleId}
               >
                 {title}
               </h2>
               <button
                 aria-label="Tutup filter"
-                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 text-xl font-bold leading-none text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 text-xl font-medium leading-none text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 onClick={closeDialog}
                 type="button"
               >
@@ -125,14 +125,14 @@ export function FilterDialog({
             <div className="mt-5 grid gap-4 sm:grid-cols-2">{children}</div>
             <div className="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
               <button
-                className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green/20 px-4 py-2 text-sm font-bold text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex min-h-11 items-center justify-center rounded-md border border-herbal-green/20 px-4 py-2 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 onClick={handleReset}
                 type="button"
               >
                 Reset filter
               </button>
               <button
-                className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-bold text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-4 py-2 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 onClick={closeDialog}
                 type="button"
               >

@@ -259,14 +259,14 @@ function PlantAdminCard({
               <AdminToneBadge tone="neutral">Pilihan</AdminToneBadge>
             ) : null}
           </div>
-          <h3 className="mt-2 truncate text-lg font-bold text-herbal-ink">
+          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {plant.local_name}
           </h3>
           <p className="text-xs text-herbal-muted">/tanaman/{plant.slug}</p>
           <p className="mt-2 line-clamp-2 max-w-2xl text-sm leading-6 text-herbal-muted">
             {plant.short_description}
           </p>
-          <p className="mt-2 text-xs font-semibold uppercase tracking-[0.1em] text-herbal-muted">
+          <p className="mt-2 text-xs font-medium text-herbal-muted">
             Diperbarui {new Date(plant.updated_at).toLocaleString("id-ID")}
           </p>
         </div>

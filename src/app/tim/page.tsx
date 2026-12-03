@@ -24,7 +24,7 @@ export default function TeamPage() {
     <section className="bg-herbal-cream py-12 sm:py-16">
       <Container>
         <Reveal>
-          <SectionHeading
+          <SectionHeading as="h1"
             description="Kontribusi setiap bidang terintegrasi berdasarkan hasil program kerja di lapangan. Halaman ini tidak menampilkan NIM, nomor telepon, alamat, atau data pribadi lainnya."
             eyebrow="Tim KKN"
             title="Kolaborasi lintas bidang"
@@ -43,7 +43,7 @@ export default function TeamPage() {
                 />
                 <div className="flex min-w-0 flex-1 flex-col p-3 sm:p-5">
                   <StatusBadge tone="green">{member.studyProgram}</StatusBadge>
-                  <h2 className="mt-2 line-clamp-2 text-sm font-bold text-herbal-ink sm:mt-3 sm:text-base">
+                  <h2 className="mt-2 line-clamp-2 text-sm font-medium text-herbal-ink sm:mt-3 sm:text-base">
                     {member.name}
                   </h2>
                   <p className="mt-1.5 line-clamp-2 text-xs leading-5 text-herbal-muted sm:mt-2 sm:text-sm sm:leading-6">

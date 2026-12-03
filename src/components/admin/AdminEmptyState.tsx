@@ -23,7 +23,7 @@ export function AdminEmptyState({
       )}
     >
       <Inbox aria-hidden="true" className="h-8 w-8 text-admin-rail/35" />
-      <p className="text-base font-bold text-herbal-ink">{title}</p>
+      <p className="text-base font-medium text-herbal-ink">{title}</p>
       {description ? (
         <p className="max-w-md text-sm leading-6 text-herbal-muted">{description}</p>
       ) : null}

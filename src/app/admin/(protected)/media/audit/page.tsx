@@ -68,7 +68,7 @@ export default async function AdminMediaAuditPage() {
 
           <section className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-              <h3 className="text-lg font-bold text-herbal-ink">
+              <h3 className="text-lg font-medium text-herbal-ink">
                 Penggunaan ulang berlebihan
               </h3>
               <StatusBadge tone={audit.excessiveReuse.length ? "brown" : "green"}>
@@ -88,13 +88,13 @@ export default async function AdminMediaAuditPage() {
                   >
                     <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
                       <div>
-                        <h4 className="font-bold text-herbal-ink">{item.title}</h4>
+                        <h4 className="font-medium text-herbal-ink">{item.title}</h4>
                         <p className="mt-1 text-sm text-herbal-muted">
                           Dipakai pada {item.count} nama tanaman.
                         </p>
                       </div>
                       <Link
-                        className="text-sm font-semibold text-herbal-green hover:underline"
+                        className="text-sm font-medium text-herbal-green hover:underline"
                         href={`/admin/media/${item.mediaId}`}
                       >
                         Lihat media
@@ -129,9 +129,9 @@ function MetricCard({
         <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-admin-canvas text-admin-rail-active">
           <Icon aria-hidden="true" className="h-4 w-4" />
         </span>
-        <p className="text-sm font-semibold text-herbal-muted">{label}</p>
+        <p className="text-sm font-medium text-herbal-muted">{label}</p>
       </div>
-      <p className="mt-2 text-3xl font-bold text-herbal-ink">{value}</p>
+      <p className="mt-2 text-3xl font-medium text-herbal-ink">{value}</p>
     </article>
   );
 }

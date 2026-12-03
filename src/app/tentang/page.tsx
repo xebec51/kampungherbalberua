@@ -60,7 +60,7 @@ export default function AboutPage() {
       <section className="bg-herbal-cream py-12 sm:py-16">
         <Container>
           <Reveal>
-            <SectionHeading
+            <SectionHeading as="h1"
               description="Portal edukasi tanaman obat keluarga (TOGA) di RT 009/RW 006, Kelurahan Berua, Kecamatan Biringkanaya, Kota Makassar."
               eyebrow="Tentang"
               title="Kampung Herbal Berua"
@@ -71,7 +71,7 @@ export default function AboutPage() {
               <StatusBadge tone="green">KKN Prestasi Gelombang 116</StatusBadge>
               <StatusBadge tone="brown">Juli–Agustus 2026</StatusBadge>
               <a
-                className="inline-flex items-center gap-1.5 rounded-full border border-herbal-green/20 bg-white px-3 py-1 text-xs font-bold text-herbal-green transition hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex items-center gap-1.5 rounded-full border border-herbal-green/20 bg-white px-3 py-1 text-xs font-medium text-herbal-green transition hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 href="https://www.instagram.com/kknprestasi116_berua/"
                 rel="noreferrer"
                 target="_blank"
@@ -133,7 +133,7 @@ export default function AboutPage() {
                       className="border-l-2 border-herbal-green/20 pl-3"
                       key={item.label}
                     >
-                      <dt className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
+                      <dt className="text-xs font-medium text-herbal-brown">
                         {item.label}
                       </dt>
                       <dd className="mt-1 text-xs leading-5 text-herbal-muted">
@@ -164,12 +164,12 @@ export default function AboutPage() {
                 className="h-full rounded-md border border-herbal-green/10 bg-white p-6 shadow-none transition-shadow duration-200 hover:shadow-none"
               >
                 <StatusBadge tone="green">Visi</StatusBadge>
-                <p className="mt-4 text-lg font-bold leading-8 text-herbal-ink">
+                <p className="mt-4 text-lg font-medium leading-8 text-herbal-ink">
                   Menjadikan RT 009/RW 006 Kelurahan Berua sebagai kampung
                   herbal yang sehat dan mandiri secara pengetahuan.
                 </p>
                 <div className="mt-5 border-t border-herbal-green/10 pt-4">
-                  <p className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
+                  <p className="text-xs font-medium text-herbal-brown">
                     Prinsip Kerja
                   </p>
                   <ul className="mt-3 space-y-2 text-sm leading-6 text-herbal-muted">
@@ -195,7 +195,7 @@ export default function AboutPage() {
                       as="div"
                       className="flex items-start gap-3 rounded-md border border-herbal-green/10 bg-white p-4 shadow-none transition-shadow duration-200 hover:shadow-none"
                     >
-                      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-herbal-soft text-xs font-bold text-herbal-deep">
+                      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-herbal-soft text-xs font-medium text-herbal-deep">
                         {index + 1}
                       </span>
                       <p className="text-sm leading-6 text-herbal-muted">
@@ -221,7 +221,7 @@ export default function AboutPage() {
           </Reveal>
 
           <Reveal className="mt-6" delay={0.05}>
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
+            <p className="text-xs font-medium text-herbal-brown">
               Pembina Program
             </p>
           </Reveal>
@@ -238,7 +238,7 @@ export default function AboutPage() {
                   />
                   <div className="flex min-w-0 flex-1 flex-col justify-center p-4 sm:p-6">
                     <StatusBadge tone="brown">{leader.role}</StatusBadge>
-                    <h3 className="mt-2 line-clamp-2 text-sm font-bold leading-tight text-herbal-ink sm:text-base">
+                    <h3 className="mt-2 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:text-base">
                       {leader.name}
                     </h3>
                   </div>
@@ -248,7 +248,7 @@ export default function AboutPage() {
           </StaggerGroup>
 
           <Reveal className="mt-8" delay={0.05}>
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
+            <p className="text-xs font-medium text-herbal-brown">
               Mahasiswa KKN
             </p>
           </Reveal>
@@ -264,7 +264,7 @@ export default function AboutPage() {
                     member={member}
                   />
                   <div className="flex min-w-0 flex-1 flex-col p-3 sm:p-5">
-                    <h3 className="line-clamp-2 text-sm font-bold leading-tight text-herbal-ink sm:text-base">
+                    <h3 className="line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:text-base">
                       {member.name}
                     </h3>
                     <StatusBadge className="mt-2" tone="green">

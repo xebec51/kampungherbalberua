@@ -85,7 +85,7 @@ export default async function StreetDetailPage({
                 {street.plantCount} entri tanaman
               </StatusBadge>
             </div>
-            <h1 className="mt-5 text-4xl font-bold text-herbal-ink sm:text-5xl">
+            <h1 className="font-display mt-5 text-4xl font-normal text-herbal-ink sm:text-5xl">
               {street.streetName}
             </h1>
             {street.description ? (
@@ -95,13 +95,13 @@ export default async function StreetDetailPage({
             ) : null}
             {street.blockRanges.length > 0 ? (
               <dl className="mt-6 rounded-md border border-herbal-green/10 bg-herbal-cream/55 p-5">
-                <dt className="text-sm font-bold text-herbal-ink">
+                <dt className="text-sm font-medium text-herbal-ink">
                   Blok pada papan
                 </dt>
                 <dd className="mt-3 flex flex-wrap gap-2">
                   {street.blockRanges.map((blockRange) => (
                     <span
-                      className="rounded-md border border-herbal-green/20 bg-herbal-soft px-3 py-1 text-sm font-bold text-herbal-deep"
+                      className="rounded-md border border-herbal-green/20 bg-herbal-soft px-3 py-1 text-sm font-medium text-herbal-deep"
                       key={blockRange}
                     >
                       {blockRange}
@@ -134,7 +134,7 @@ export default async function StreetDetailPage({
         {street.plantEntries.length > 0 ? (
           <section className="mt-8">
             <Reveal>
-              <h2 className="text-xl font-bold text-herbal-ink">
+              <h2 className="text-xl font-medium text-herbal-ink">
                 Tanaman pada jalan ini
               </h2>
               <p className="mt-2 max-w-3xl text-sm leading-6 text-herbal-muted">
@@ -160,7 +160,7 @@ export default async function StreetDetailPage({
         ) : (
           <Reveal>
             <BrandCard as="section" className="mt-8 text-sm leading-7 text-herbal-muted">
-              <h2 className="text-base font-bold text-herbal-ink">
+              <h2 className="text-base font-medium text-herbal-ink">
                 Catatan sumber foto
               </h2>
               <p className="mt-3">
@@ -174,13 +174,13 @@ export default async function StreetDetailPage({
         {street.relatedZones.length > 0 ? (
           <Reveal>
             <BrandCard as="section" className="mt-8">
-              <h2 className="text-base font-bold text-herbal-ink">
+              <h2 className="text-base font-medium text-herbal-ink">
                 Zona terkait
               </h2>
               <div className="mt-3 flex flex-wrap gap-1.5">
                 {street.relatedZones.map((zone) => (
                   <Link
-                    className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-2.5 py-1 text-xs font-bold text-herbal-green transition hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                    className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-2.5 py-1 text-xs font-medium text-herbal-green transition hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                     href={`/zona-kesehatan/${zone.slug}`}
                     key={zone.slug}
                   >

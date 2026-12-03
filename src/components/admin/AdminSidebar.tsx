@@ -74,7 +74,7 @@ export function AdminSidebar({ displayName, role }: AdminSidebarProps) {
         <button
           aria-controls="admin-nav-drawer"
           aria-expanded={isOpen}
-          className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md border border-white/25 px-3 py-2 text-sm font-semibold text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent"
+          className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md border border-white/25 px-3 py-2 text-sm font-medium text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent"
           onClick={openDrawer}
           type="button"
         >
@@ -151,15 +151,15 @@ function AdminNavContent({
   return (
     <div className="p-5">
       {showLogo ? <Logo className="mb-5" tone="solid" /> : null}
-      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/55">
+      <p className="text-xs font-medium text-white/55">
         Dashboard
       </p>
-      <h1 className="mt-2 text-xl font-bold text-white">
+      <p className="mt-2 text-xl font-medium text-white">
         Kampung Herbal Berua
-      </h1>
+      </p>
       <div className="mt-5 rounded-md border border-white/12 bg-white/8 p-4">
-        <p className="text-sm font-semibold text-white">{displayName}</p>
-        <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-admin-accent">
+        <p className="text-sm font-medium text-white">{displayName}</p>
+        <p className="mt-1 text-xs font-medium text-admin-accent">
           {roleLabels[role] ?? role}
         </p>
       </div>
@@ -174,7 +174,7 @@ function AdminNavContent({
                 <Link
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "flex min-h-11 items-center gap-3 rounded-md px-3 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent",
+                    "flex min-h-11 items-center gap-3 rounded-md px-3 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent",
                     active
                       ? "bg-admin-rail-active text-white"
                       : "text-white/70 hover:bg-white/10 hover:text-white",
@@ -198,7 +198,7 @@ function AdminNavContent({
       </nav>
       <form action={logoutAction} className="mt-5">
         <button
-          className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md border border-white/25 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent"
+          className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md border border-white/25 px-4 py-2 text-sm font-medium text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent"
           type="submit"
         >
           <LogOut aria-hidden="true" className="h-4.5 w-4.5" />

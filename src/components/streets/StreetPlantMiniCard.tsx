@@ -36,24 +36,24 @@ export function StreetPlantMiniCard({
         src={plant?.image}
       />
       <span className="flex min-w-0 flex-col p-3 sm:p-4">
-        <span className="text-[0.65rem] font-bold uppercase tracking-[0.1em] text-herbal-brown sm:text-xs sm:tracking-[0.12em]">
+        <span className="text-sm font-medium text-herbal-brown sm:text-sm ">
           Urutan {entry.sortOrder}
         </span>
-        <span className="mt-1 line-clamp-2 text-sm font-bold leading-snug text-herbal-ink transition group-hover/card:text-herbal-green sm:text-base">
+        <span className="mt-1 line-clamp-2 text-sm font-medium leading-snug text-herbal-ink transition group-hover/card:text-herbal-green sm:text-base">
           {localName}
         </span>
         {scientificName ? (
-          <span className="mt-1 line-clamp-1 text-xs italic text-herbal-muted">
+          <span className="mt-1 line-clamp-1 text-sm italic text-herbal-muted">
             {scientificName}
           </span>
         ) : null}
         {shortDescription ? (
-          <span className="mt-2 line-clamp-2 text-xs leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">
+          <span className="mt-2 line-clamp-2 text-sm leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">
             {shortDescription}
           </span>
         ) : null}
         {slug ? (
-          <span className="mt-auto pt-3 text-xs font-bold text-herbal-green sm:pt-4 sm:text-sm">
+          <span className="mt-auto pt-3 text-sm font-medium text-herbal-green sm:pt-4 sm:text-sm">
             Lihat tanaman
           </span>
         ) : null}

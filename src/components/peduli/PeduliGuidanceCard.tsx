@@ -56,14 +56,14 @@ export function PeduliGuidanceCard({
           <Icon aria-hidden="true" className={cn("h-6 w-6", style.accent)} />
         </div>
         <div className="mt-4 min-w-0">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-muted">
+          <p className="text-xs font-medium text-herbal-muted">
             {guidance.englishTitle}
           </p>
-          <h3 className="mt-1 text-lg font-extrabold leading-tight text-herbal-ink">
+          <h3 className="mt-1 text-lg font-medium leading-tight text-herbal-ink">
             {guidance.title}
           </h3>
           {guidance.ageRange ? (
-            <p className="mt-2 text-sm font-semibold text-[#24186f]">
+            <p className="mt-2 text-sm font-medium text-[#24186f]">
               {guidance.ageRange}
             </p>
           ) : null}
@@ -75,7 +75,7 @@ export function PeduliGuidanceCard({
               "Panduan PEDULI"}
           </p>
         ) : null}
-        <span className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-bold text-[#24186f]">
+        <span className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-medium text-[#24186f]">
           Buka panduan
           <ArrowRight
             aria-hidden="true"

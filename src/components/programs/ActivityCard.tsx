@@ -12,10 +12,10 @@ export function ActivityCard({ activity }: ActivityCardProps) {
     <PublicCard>
       <div className="brand-pattern flex aspect-[16/10] items-end justify-between gap-4 bg-herbal-green p-5 text-white">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-gold">
+          <p className="text-xs font-medium text-herbal-gold">
             Dokumentasi
           </p>
-          <p className="mt-2 max-w-44 text-lg font-extrabold leading-tight">
+          <p className="mt-2 max-w-44 text-lg font-medium leading-tight">
             {activity.category}
           </p>
         </div>
@@ -28,7 +28,7 @@ export function ActivityCard({ activity }: ActivityCardProps) {
           <StatusBadge tone="green">{activity.category}</StatusBadge>
           <StatusBadge tone="brown">{activity.dateLabel}</StatusBadge>
         </div>
-        <h3 className="mt-3 line-clamp-2 text-sm font-extrabold leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
+        <h3 className="mt-3 line-clamp-2 text-sm font-medium leading-tight text-herbal-ink sm:mt-4 sm:text-lg">
           {activity.title}
         </h3>
         <p className="mt-2 line-clamp-3 flex-1 text-xs leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-4 sm:text-sm sm:leading-6">

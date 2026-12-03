@@ -177,7 +177,7 @@ export default async function HerbaCodeAdminPage({
       ) : null}
 
       <section className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none">
-        <h2 className="text-lg font-bold text-herbal-ink">Riwayat perubahan</h2>
+        <h2 className="text-lg font-medium text-herbal-ink">Riwayat perubahan</h2>
         {historyResult.error ? (
           <p className="mt-3 text-sm text-herbal-muted">{historyResult.error}</p>
         ) : (historyResult.data ?? []).length === 0 ? (
@@ -189,7 +189,7 @@ export default async function HerbaCodeAdminPage({
                 className="rounded-md border border-herbal-green/10 px-3 py-2 text-herbal-muted"
                 key={item.id}
               >
-                <span className="font-semibold text-herbal-ink">
+                <span className="font-medium text-herbal-ink">
                   {historyActionLabels[item.action] ?? item.action}
                 </span>{" "}
                 &middot; {item.herbacode_plant_zone_entries?.local_name ?? "entri"} di{" "}
@@ -226,22 +226,22 @@ function HerbaCodeEntryCard({
             contentStatus={entry.content_status}
             validationStatus={entry.validation_status}
           />
-          <h3 className="mt-2 truncate text-lg font-bold text-herbal-ink">
+          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {entry.local_name}
           </h3>
           {entry.scientific_name ? (
             <p className="text-sm italic text-herbal-muted">{entry.scientific_name}</p>
           ) : null}
-          <p className="mt-1 text-sm font-semibold text-herbal-green">{entry.zone_title}</p>
+          <p className="mt-1 text-sm font-medium text-herbal-green">{entry.zone_title}</p>
           <div className="mt-2 flex flex-wrap gap-3 text-sm">
             <Link
-              className="font-semibold text-herbal-green hover:underline"
+              className="font-medium text-herbal-green hover:underline"
               href={`/tanaman/${entry.plants?.slug ?? entry.plant_id}`}
             >
               Lihat tanaman
             </Link>
             <Link
-              className="font-semibold text-herbal-green hover:underline"
+              className="font-medium text-herbal-green hover:underline"
               href={`/zona-kesehatan/${entry.health_zones?.slug ?? entry.zone_slug}`}
             >
               Lihat zona

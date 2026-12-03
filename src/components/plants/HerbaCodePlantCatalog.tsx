@@ -62,7 +62,7 @@ export function HerbaCodePlantCatalog({ plants }: HerbaCodePlantCatalogProps) {
         <div className="grid gap-4 md:grid-cols-[1fr_240px_auto] md:items-end">
           <div>
             <label
-              className="block text-sm font-semibold text-herbal-ink"
+              className="block text-sm font-medium text-herbal-ink"
               htmlFor="plant-search"
             >
               Cari tanaman
@@ -78,7 +78,7 @@ export function HerbaCodePlantCatalog({ plants }: HerbaCodePlantCatalogProps) {
           </div>
           <div>
             <label
-              className="block text-sm font-semibold text-herbal-ink"
+              className="block text-sm font-medium text-herbal-ink"
               htmlFor="plant-zone"
             >
               Filter zona
@@ -96,7 +96,7 @@ export function HerbaCodePlantCatalog({ plants }: HerbaCodePlantCatalogProps) {
             </select>
           </div>
           <button
-            className="h-11 rounded-md border border-herbal-green/20 px-4 text-sm font-semibold text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="h-11 rounded-md border border-herbal-green/20 px-4 text-sm font-medium text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             onClick={resetFilters}
             type="button"
           >

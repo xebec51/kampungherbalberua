@@ -85,7 +85,7 @@ export function SafeImage({
           src={resolvedSrc}
         />
         {labelIllustration ? (
-          <span className="absolute left-3 top-3 z-10 rounded-full border border-white/70 bg-white/90 px-3 py-1 text-xs font-bold text-herbal-deep shadow-none ">
+          <span className="absolute left-3 top-3 z-10 rounded-full border border-white/70 bg-white/90 px-3 py-1 text-xs font-medium text-herbal-deep shadow-none ">
             {illustrationLabel}
           </span>
         ) : null}

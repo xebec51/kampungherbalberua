@@ -71,7 +71,7 @@ export function WorkflowActionMenu({
         open={rejectOpen}
         title="Tandai perlu perbaikan"
       >
-        <label className="grid gap-2 text-sm font-semibold text-herbal-ink" htmlFor={reasonFieldId}>
+        <label className="grid gap-2 text-sm font-medium text-herbal-ink" htmlFor={reasonFieldId}>
           Alasan perlu perbaikan
           <textarea
             className="min-h-24 w-full rounded-md border border-herbal-green/20 bg-white px-3 py-2 text-sm text-herbal-ink outline-none transition focus:border-herbal-green focus:ring-2 focus:ring-herbal-green/20"

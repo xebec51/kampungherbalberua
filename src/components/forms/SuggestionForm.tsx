@@ -252,7 +252,7 @@ export function SuggestionForm() {
 
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
         <button
-          className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-5 py-2.5 text-sm font-semibold text-white shadow-none transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-70"
+          className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-5 py-2.5 text-sm font-medium text-white shadow-none transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-70"
           disabled={status === "submitting"}
           type="submit"
         >
@@ -280,7 +280,7 @@ function FieldWrapper({
 }: FieldWrapperProps) {
   return (
     <div>
-      <label className="block text-sm font-semibold text-herbal-ink" htmlFor={id}>
+      <label className="block text-sm font-medium text-herbal-ink" htmlFor={id}>
         {label}
         {required ? <span className="text-herbal-brown"> *</span> : null}
       </label>

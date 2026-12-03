@@ -54,8 +54,8 @@ export function NavigationLink({
         nested && "pl-7",
         isCta &&
           (mobile
-            ? "mt-2 justify-center px-4 font-bold"
-            : "px-4 font-bold"),
+            ? "mt-2 justify-center px-4 font-medium"
+            : "px-4 font-medium"),
         isCta
           ? ctaStyle
           : mobile

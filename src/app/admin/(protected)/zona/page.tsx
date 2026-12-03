@@ -251,11 +251,11 @@ function ZoneAdminCard({ canDelete, canEdit, canWorkflow, zone }: ZoneAdminCardP
             />
             {zone.featured ? <AdminToneBadge tone="neutral">Pilihan</AdminToneBadge> : null}
           </div>
-          <h3 className="mt-2 truncate text-lg font-bold text-herbal-ink">
+          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
             {zone.zone_name}
           </h3>
           {zone.street_name ? (
-            <p className="text-sm font-semibold text-herbal-green">{zone.street_name}</p>
+            <p className="text-sm font-medium text-herbal-green">{zone.street_name}</p>
           ) : null}
           {zone.block_ranges.length > 0 ? (
             <p className="mt-1 text-sm text-herbal-muted">Blok {zone.block_ranges.join(", ")}</p>
@@ -263,7 +263,7 @@ function ZoneAdminCard({ canDelete, canEdit, canWorkflow, zone }: ZoneAdminCardP
           <p className="mt-2 line-clamp-2 max-w-2xl text-sm leading-6 text-herbal-muted">
             {zone.short_description}
           </p>
-          <p className="mt-2 text-xs font-semibold uppercase tracking-[0.1em] text-herbal-muted">
+          <p className="mt-2 text-xs font-medium text-herbal-muted">
             QR /qr/zona/{zone.qr_key} &middot; Diperbarui{" "}
             {new Date(zone.updated_at).toLocaleString("id-ID")}
           </p>

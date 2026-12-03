@@ -36,7 +36,7 @@ export function TeamMemberPhoto({ member, className }: TeamMemberPhotoProps) {
         className,
       )}
     >
-      <span className="text-lg font-bold sm:text-2xl">
+      <span className="text-lg font-medium sm:text-2xl">
         {getInitials(member.name)}
       </span>
     </div>

@@ -44,17 +44,17 @@ export function ProfileSection() {
             <dl className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2">
               {profilePoints.map((item) => (
                 <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5" key={item.label}>
-                  <dt className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
+                  <dt className="text-sm font-medium text-herbal-brown">
                     {item.label}
                   </dt>
-                  <dd className="mt-2 text-sm font-semibold leading-6 text-herbal-ink min-[360px]:text-xs sm:text-sm">
+                  <dd className="mt-2 text-sm font-medium leading-6 text-herbal-ink min-[360px]:text-sm sm:text-sm">
                     {item.value}
                   </dd>
                 </div>
               ))}
             </dl>
             <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-6">
-              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
+              <h3 className="text-sm font-medium text-herbal-brown">
                 Kolaborasi Program
               </h3>
               <p className="mt-2 text-sm leading-6 text-herbal-muted">

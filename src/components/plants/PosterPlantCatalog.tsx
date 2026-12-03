@@ -210,7 +210,7 @@ export function PosterPlantCatalog({
               {`Menampilkan ${filteredCount} dari ${totalCount} tanaman.`}
             </p>
             <button
-              className="text-sm font-bold text-herbal-green hover:underline"
+              className="text-sm font-medium text-herbal-green hover:underline"
               onClick={resetFilters}
               type="button"
             >
@@ -266,7 +266,7 @@ export function PosterPlantCatalog({
                 <button
                   aria-current={page === currentPage ? "page" : undefined}
                   className={cn(
-                    "inline-flex h-11 min-w-11 shrink-0 items-center justify-center rounded-md border px-2 text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
+                    "inline-flex h-11 min-w-11 shrink-0 items-center justify-center rounded-md border px-2 text-sm font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
                     page === currentPage
                       ? "border-herbal-green bg-herbal-green text-white"
                       : "border-herbal-green/20 bg-white text-herbal-green hover:bg-herbal-soft",

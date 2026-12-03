@@ -25,7 +25,7 @@ export function AdminFormSection({
       )}
     >
       <div>
-        <h2 className="text-lg font-bold text-herbal-ink">{title}</h2>
+        <h2 className="text-lg font-medium text-herbal-ink">{title}</h2>
         {description ? (
           <p className="mt-1 text-sm leading-6 text-herbal-muted">{description}</p>
         ) : null}

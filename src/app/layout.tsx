@@ -14,11 +14,6 @@ const poppins = localFont({
   display: "swap",
   src: [
     {
-      path: "../assets/fonts/poppins/Poppins-Light.ttf",
-      style: "normal",
-      weight: "300",
-    },
-    {
       path: "../assets/fonts/poppins/Poppins-Regular.ttf",
       style: "normal",
       weight: "400",
@@ -28,13 +23,16 @@ const poppins = localFont({
       style: "normal",
       weight: "500",
     },
-    {
-      path: "../assets/fonts/poppins/Poppins-Bold.ttf",
-      style: "normal",
-      weight: "700",
-    },
   ],
   variable: "--font-poppins",
+});
+
+const lora = localFont({
+  display: "swap",
+  src: "../assets/fonts/lora/Lora-Variable.ttf",
+  weight: "400 700",
+  variable: "--font-lora",
+  fallback: ["Georgia"],
 });
 
 export const viewport: Viewport = {
@@ -48,7 +46,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html className={poppins.variable} data-scroll-behavior="smooth" lang="id">
+    <html className={`${poppins.variable} ${lora.variable}`} data-scroll-behavior="smooth" lang="id">
       <body>
         <SiteChrome
           footer={<Footer />}

@@ -231,7 +231,7 @@ export function RecipeCatalog({ recipes }: RecipeCatalogProps) {
               {`Menampilkan ${filteredRecipes.length} dari ${recipes.length} ramuan.`}
             </p>
             <button
-              className="text-sm font-bold text-herbal-green hover:underline"
+              className="text-sm font-medium text-herbal-green hover:underline"
               onClick={resetFilters}
               type="button"
             >

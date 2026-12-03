@@ -23,13 +23,13 @@ export function ProductCard({ priority = false, product }: ProductCardProps) {
           product={product}
         />
         <PublicCardBody>
-          <h3 className="line-clamp-2 text-sm font-extrabold leading-tight text-herbal-ink transition group-hover/card:text-herbal-green sm:text-lg">
+          <h3 className="line-clamp-2 text-base font-medium leading-snug text-herbal-ink transition group-hover/card:text-herbal-green sm:text-lg">
             {product.name}
           </h3>
-          <p className="mt-2 line-clamp-2 flex-1 text-xs leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">
+          <p className="mt-2 line-clamp-2 flex-1 text-sm leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">
             {product.description}
           </p>
-          <p className="mt-auto pt-3 text-xs font-bold text-herbal-brown sm:pt-4 sm:text-sm">
+          <p className="mt-auto pt-3 text-sm font-medium text-herbal-brown sm:pt-4 sm:text-sm">
             {formatPrice(product.price, product.unit)}
           </p>
         </PublicCardBody>

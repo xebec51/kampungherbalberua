@@ -28,7 +28,7 @@ export function LinkButton({
     <Link
       href={href}
       className={cn(
-        "inline-flex min-h-11 items-center justify-center rounded-md px-5 py-2.5 text-sm font-bold transition duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2",
+        "inline-flex min-h-11 items-center justify-center rounded-md px-5 py-2.5 text-sm font-medium transition duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2",
         variants[variant],
         className,
       )}
