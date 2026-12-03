@@ -137,7 +137,7 @@ export default async function StreetDetailPage({
               <h2 className="text-xl font-medium text-herbal-ink">
                 Tanaman pada jalan ini
               </h2>
-              <p className="mt-2 max-w-3xl text-sm leading-6 text-herbal-muted">
+              <p className="mt-2 max-w-3xl text-base leading-7 text-herbal-muted">
                 Daftar ini mengikuti entri HerbaCode yang telah dipublikasikan
                 pada zona kesehatan pasangan jalan ini. Jalan dan zona tetap
                 merupakan entitas serta QR yang berbeda.

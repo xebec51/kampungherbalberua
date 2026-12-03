@@ -41,7 +41,7 @@ export function QuickAccessSection() {
             <p className="text-sm font-medium text-herbal-brown sm:text-sm">
               Mulai dari sini
             </p>
-            <h2 className="mt-2 text-balance text-2xl font-medium text-herbal-ink sm:text-3xl" id="akses-cepat-title">
+            <h2 className="font-display mt-2 text-balance text-3xl leading-tight text-herbal-ink sm:text-4xl" id="akses-cepat-title">
               Apa yang ingin Anda jelajahi?
             </h2>
           </div>
@@ -49,25 +49,25 @@ export function QuickAccessSection() {
             Pilih jalur tercepat menuju informasi yang Anda butuhkan.
           </p>
         </Reveal>
-        <StaggerGroup className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 lg:grid-cols-4">
+        <StaggerGroup className="grid grid-cols-1 gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
           {quickLinks.map((item) => (
             <StaggerItem key={item.href}>
               <Link
-                className="group relative flex h-full min-h-28 items-start gap-4 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none transition hover:-translate-y-1 hover:border-herbal-green/25 hover:bg-herbal-soft/70 hover:shadow-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown min-[360px]:block min-[360px]:min-h-40 sm:min-h-48 sm:p-5"
+                className="group grid h-full grid-cols-[1.125rem_1fr_1.125rem] items-start gap-3 border-t border-herbal-green/20 py-5 transition-colors hover:border-herbal-green focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green"
                 href={item.href}
               >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-herbal-green text-white shadow-none sm:h-12 sm:w-12">
-                  <item.icon aria-hidden="true" className="h-4.5 w-4.5 sm:h-6 sm:w-6" />
+                <span className="mt-1 text-herbal-green">
+                  <item.icon aria-hidden="true" className="h-4.5 w-4.5" />
                 </span>
-                <span className="min-w-0 flex-1 min-[360px]:mt-4 min-[360px]:block sm:mt-5">
-                  <span className="block pr-7 text-base font-medium leading-tight text-herbal-ink group-hover:text-herbal-green sm:text-lg">
+                <span className="min-w-0">
+                  <span className="block text-base font-medium leading-6 text-herbal-ink group-hover:text-herbal-green">
                     {item.title}
                   </span>
-                  <span className="mt-1.5 line-clamp-2 block text-sm leading-5 text-herbal-muted sm:mt-2 sm:text-sm sm:leading-6">
+                  <span className="mt-2 block text-sm leading-6 text-herbal-muted">
                     {item.description}
                   </span>
                 </span>
-                <ArrowUpRight aria-hidden="true" className="absolute right-4 top-4 h-4.5 w-4.5 text-herbal-green transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 sm:right-5 sm:top-5" />
+                <ArrowUpRight aria-hidden="true" className="mt-1 h-4.5 w-4.5 text-herbal-muted" />
               </Link>
             </StaggerItem>
           ))}

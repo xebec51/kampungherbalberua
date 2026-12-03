@@ -25,15 +25,14 @@ export async function HerbaCodeSection() {
   );
 
   return (
-    <section className="home-section brand-pattern relative overflow-hidden bg-herbal-deep py-16 text-white sm:py-20">
-      <Container className="relative grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
+    <section className="home-section border-y border-herbal-green/10 bg-herbal-mist py-12 sm:py-16">
+      <Container className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div>
           <Reveal>
             <SectionHeading
               description="HerbaCode menghubungkan tanaman, zona kesehatan, bagian yang digunakan, perhatian, dan pemanfaatan tradisional dalam data yang mudah ditelusuri."
               eyebrow="HerbaCode"
               title="Data tanaman dan zona dari dokumen HerbaCode"
-              tone="dark"
             />
           </Reveal>
           <div className="mt-6">
@@ -60,13 +59,13 @@ export async function HerbaCodeSection() {
 
 function Metric({ label, value }: { label: string; value: number }) {
   return (
-    <div className="h-full rounded-2xl border border-white/12 bg-white/[0.09] p-3 shadow-none  sm:p-5">
-      <dd className="text-2xl font-medium text-herbal-gold sm:text-4xl">
-        {value}
-      </dd>
-      <dt className="mt-2 text-sm font-medium leading-tight text-white/70 sm:text-sm">
+    <div className="h-full border-l border-herbal-green/25 pl-4">
+      <dt className="text-sm leading-6 text-herbal-muted">
         {label}
       </dt>
+      <dd className="mt-3 text-3xl font-medium tabular-nums text-herbal-ink sm:text-4xl">
+        {value}
+      </dd>
     </div>
   );
 }

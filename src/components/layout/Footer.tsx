@@ -9,8 +9,8 @@ export function Footer() {
 
   return (
     <footer className="brand-pattern overflow-hidden bg-herbal-green text-white">
-      <Container className="relative grid gap-8 py-12 md:grid-cols-[1.2fr_1fr_1fr]">
-        <div>
+      <Container className="relative grid grid-cols-2 gap-8 py-12 lg:grid-cols-[1.2fr_1fr_1fr]">
+        <div className="col-span-2 lg:col-span-1">
           <Logo tone="solid" />
           <p className="mt-5 max-w-md text-sm leading-6 text-white/78">
             Portal informasi digital Kampung Herbal RT 009/RW 006 Kelurahan
@@ -27,7 +27,7 @@ export function Footer() {
         </div>
         <nav aria-label="Navigasi footer utama">
           <h2 className="text-sm font-medium text-white">Menu Utama</h2>
-          <ul className="mt-4 grid gap-1 text-sm text-white/76">
+          <ul className="mt-4 grid gap-1 text-sm text-white/85">
             {footerMainNavigation.map((item) => (
               <li key={item.href}>
                 <Link
@@ -42,7 +42,7 @@ export function Footer() {
         </nav>
         <nav aria-label="Navigasi footer tambahan">
           <h2 className="text-sm font-medium text-white">Informasi</h2>
-          <ul className="mt-4 grid gap-1 text-sm text-white/76">
+          <ul className="mt-4 grid gap-1 text-sm text-white/85">
             {footerNavigation.map((item) => (
               <li key={item.href}>
                 <Link

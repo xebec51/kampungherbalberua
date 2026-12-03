@@ -1,4 +1,4 @@
-import { ArrowRight, BadgeCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/LinkButton";
@@ -14,54 +14,37 @@ const profilePoints = [
 
 export function ProfileSection() {
   return (
-    <section className="home-section relative overflow-hidden bg-herbal-mist py-12 sm:py-16 lg:py-20">
-      <Container className="relative grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-stretch">
+    <section className="home-section border-t border-herbal-green/15 bg-herbal-cream py-12 sm:py-16 lg:py-20">
+      <Container className="grid gap-10 lg:grid-cols-2 lg:gap-16">
         <Reveal>
-          <div className="flex h-full flex-col rounded-[var(--radius-panel)] bg-herbal-deep p-6 text-white shadow-none sm:p-8 lg:p-10">
-            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-herbal-gold text-herbal-ink">
-              <BadgeCheck aria-hidden="true" className="h-6 w-6" />
-            </span>
-            <div className="mt-6">
-              <SectionHeading
-                description="Inisiatif lingkungan warga yang memadukan kebun TOGA, pemetaan kampung, pengelolaan lingkungan, dan edukasi pemanfaatan tradisional."
-                eyebrow="Tentang Kampung"
-                title="Tumbuh sehat bersama warga"
-                tone="dark"
-              />
-            </div>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <LinkButton href="/tentang">Baca Profil Kampung</LinkButton>
-              <LinkButton className="border-white/25 bg-white/10 !text-white hover:bg-white hover:!text-herbal-deep" href="/tim" variant="secondary">
-                Kenali Tim KKN
-                <ArrowRight aria-hidden="true" className="ml-2 h-4.5 w-4.5" />
-              </LinkButton>
-            </div>
+          <SectionHeading
+            description="Inisiatif lingkungan warga yang memadukan kebun TOGA, pemetaan kampung, pengelolaan lingkungan, dan edukasi pemanfaatan tradisional."
+            eyebrow="Tentang Kampung"
+            title="Tumbuh sehat bersama warga"
+          />
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <LinkButton href="/tentang">Baca Profil Kampung</LinkButton>
+            <LinkButton href="/tim" variant="ghost">
+              Kenali Tim KKN
+              <ArrowRight aria-hidden="true" className="ml-2 h-4.5 w-4.5" />
+            </LinkButton>
           </div>
         </Reveal>
-
-        <Reveal delay={0.08}>
-          <div className="grid h-full content-start gap-4">
-            <dl className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2">
-              {profilePoints.map((item) => (
-                <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5" key={item.label}>
-                  <dt className="text-sm font-medium text-herbal-brown">
-                    {item.label}
-                  </dt>
-                  <dd className="mt-2 text-sm font-medium leading-6 text-herbal-ink min-[360px]:text-sm sm:text-sm">
-                    {item.value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-            <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-6">
-              <h3 className="text-sm font-medium text-herbal-brown">
-                Kolaborasi Program
-              </h3>
-              <p className="mt-2 text-sm leading-6 text-herbal-muted">
-                KKN Universitas Hasanuddin bersama Pemerintah Kota Makassar.
-              </p>
-              <PartnerLogos className="mt-4" singleRow />
-            </div>
+        <Reveal>
+          <dl className="divide-y divide-herbal-green/15 border-t border-herbal-green/15">
+            {profilePoints.map((item) => (
+              <div className="grid gap-2 py-4 sm:grid-cols-[7rem_1fr] sm:gap-4" key={item.label}>
+                <dt className="text-sm text-herbal-muted">{item.label}</dt>
+                <dd className="text-base leading-7 text-herbal-ink">{item.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="mt-6 border-t border-herbal-green/15 pt-6">
+            <h3 className="text-sm font-medium text-herbal-ink">Kolaborasi Program</h3>
+            <p className="mt-2 text-sm leading-6 text-herbal-muted">
+              KKN Universitas Hasanuddin bersama Pemerintah Kota Makassar.
+            </p>
+            <PartnerLogos className="mt-4" singleRow />
           </div>
         </Reveal>
       </Container>

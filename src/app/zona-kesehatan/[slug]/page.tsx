@@ -123,7 +123,7 @@ export default async function HealthZoneDetailPage({
             <h2 className="text-xl font-medium text-herbal-ink">
               Tanaman pada zona ini
             </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-6 text-herbal-muted">
+            <p className="mt-2 max-w-3xl text-base leading-7 text-herbal-muted">
               Informasi tanaman dan pemanfaatan tradisional pada bagian ini
               bersumber dari HerbaCode.
             </p>
@@ -142,7 +142,7 @@ export default async function HealthZoneDetailPage({
         </section>
 
         <Reveal>
-          <BrandCard as="section" className="mt-8 text-sm leading-6 text-herbal-muted">
+          <BrandCard as="section" className="mt-8 text-base leading-7 text-herbal-muted">
             <h2 className="text-base font-medium text-herbal-ink">Sumber</h2>
             <p className="mt-3">HerbaCode Kampung Herbal Harmony</p>
           </BrandCard>
@@ -298,7 +298,7 @@ function TextSection({ title, value }: { title: string; value: string | null }) 
   return (
     <BrandCard as="section">
       <h2 className="text-base font-medium text-herbal-ink">{title}</h2>
-      <p className="mt-3 text-sm leading-6 text-herbal-muted">{value}</p>
+      <p className="mt-3 text-base leading-7 text-herbal-muted">{value}</p>
     </BrandCard>
   );
 }
@@ -311,7 +311,7 @@ function ListSection({ title, values }: { title: string; values: string[] }) {
   return (
     <BrandCard as="section">
       <h2 className="text-base font-medium text-herbal-ink">{title}</h2>
-      <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
+      <ul className="mt-3 grid gap-2 text-base leading-7 text-herbal-muted">
         {values.map((value) => (
           <li className="flex gap-2" key={value}>
             <span

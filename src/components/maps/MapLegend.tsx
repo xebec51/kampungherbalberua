@@ -19,7 +19,7 @@ export function MapLegend() {
       <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
         {communityMapLegend.map((item) => (
           <li
-            className="rounded-md border border-herbal-green/10 bg-herbal-mist p-4"
+            className="border-t border-herbal-green/15 pt-4"
             key={item.id}
           >
             <span

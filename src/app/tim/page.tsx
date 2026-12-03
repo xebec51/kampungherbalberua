@@ -30,7 +30,7 @@ export default function TeamPage() {
             title="Kolaborasi lintas bidang"
           />
         </Reveal>
-        <StaggerGroup className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+        <StaggerGroup className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {teamMembers.map((member) => (
             <StaggerItem key={member.id}>
               <HoverCard

@@ -75,13 +75,13 @@ export function FilterDialog({
         aria-expanded={isOpen}
         aria-haspopup="dialog"
         aria-label={hasActiveFilters ? `Atur filter, ${activeCount} aktif` : "Atur filter"}
-        className="relative inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-herbal-green px-4 text-sm font-medium text-white transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown lg:h-11 lg:w-11 lg:px-0"
+        className="relative inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-herbal-green/35 bg-white px-4 text-sm font-medium text-herbal-green transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green"
         onClick={openDialog}
         ref={triggerRef}
         type="button"
       >
         <FilterIcon />
-        <span aria-hidden="true" className="lg:hidden">
+        <span aria-hidden="true">
           Atur filter
         </span>
         {hasActiveFilters ? (

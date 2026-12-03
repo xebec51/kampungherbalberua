@@ -138,15 +138,7 @@ export function PosterPlantCatalog({
       onReset={resetFilters}
       title="Atur filter tanaman"
     >
-      <div className="sm:col-span-2">
-        <SearchInput
-          id="plant-search"
-          label="Cari tanaman"
-          onChange={(event) => setQueryInput(event.target.value)}
-          placeholder="Contoh: jahe, cincau, willow"
-          value={queryInput}
-        />
-      </div>
+
       <div>
         <label
           className="block text-sm font-medium text-herbal-ink"
@@ -202,7 +194,13 @@ export function PosterPlantCatalog({
 
   return (
     <div>
-      <CatalogPageHeader eyebrow={eyebrow} filter={filterDialog} title={title} />
+      <CatalogPageHeader eyebrow={eyebrow} filter={filterDialog} search={<SearchInput
+          id="plant-search"
+          label="Cari tanaman"
+          onChange={(event) => setQueryInput(event.target.value)}
+          placeholder="Contoh: jahe, cincau, willow"
+          value={queryInput}
+        />} title={title} />
       {activeFilters.length > 0 ? (
         <div className="mt-3 flex flex-col gap-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -237,7 +235,7 @@ export function PosterPlantCatalog({
 
       {items.length > 0 ? (
         <>
-          <StaggerGroup className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
+          <StaggerGroup className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
             {items.map((plant, index) => (
               <StaggerItem key={plant.id}>
                 <PosterPlantCard

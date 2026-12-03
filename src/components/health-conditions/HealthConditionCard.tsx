@@ -15,20 +15,15 @@ export function HealthConditionCard({ healthCondition }: HealthConditionCardProp
       href={`/penyakit/${healthCondition.slug}`}
     >
       <PublicCard className="transition duration-200 hover:border-herbal-green/25 hover:shadow-none">
-        <div className="flex h-24 items-center justify-center bg-herbal-soft sm:h-32">
-          <HealthConditionIcon
-            className="h-9 w-9 text-herbal-green sm:h-12 sm:w-12"
-            slug={healthCondition.slug}
-          />
-        </div>
         <PublicCardBody>
-          <h3 className="line-clamp-2 text-sm font-medium leading-tight text-herbal-ink transition group-hover/card:text-herbal-green sm:text-lg">
+          <HealthConditionIcon className="mb-4 h-4.5 w-4.5 text-herbal-muted" slug={healthCondition.slug} />
+          <h3 className="text-base font-medium leading-7 text-herbal-ink transition-colors group-hover/card:text-herbal-green sm:text-lg">
             {healthCondition.name}
           </h3>
-          <p className="mt-2 line-clamp-2 flex-1 text-xs leading-5 text-herbal-muted sm:mt-3 sm:line-clamp-3 sm:text-sm sm:leading-6">
+          <p className="mt-3 flex-1 text-sm leading-6 text-herbal-muted">
             {healthCondition.shortDescription}
           </p>
-          <p className="mt-auto pt-3 text-xs font-medium text-herbal-brown sm:pt-4 sm:text-sm">
+          <p className="mt-auto pt-4 text-sm text-herbal-muted">
             {healthCondition.linkedPlants.length} tanaman terkait
           </p>
         </PublicCardBody>

@@ -200,7 +200,7 @@ export default async function AdminZonesPage({ searchParams }: AdminZonesPagePro
           title="Belum ada zona yang cocok"
         />
       ) : (
-        <section aria-label="Daftar zona admin" className="grid gap-3">
+        <section aria-label="Daftar zona admin" className="divide-y divide-admin-rail/15 overflow-hidden rounded-lg border border-admin-rail/15 bg-white">
           {zones.map((zone) => (
             <ZoneAdminCard
               canDelete={canDeleteContent(profile.role)}
@@ -240,7 +240,7 @@ type ZoneAdminCardProps = {
 
 function ZoneAdminCard({ canDelete, canEdit, canWorkflow, zone }: ZoneAdminCardProps) {
   return (
-    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5">
+    <article className="admin-record p-4 sm:px-5">
       <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">

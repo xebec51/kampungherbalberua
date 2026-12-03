@@ -181,8 +181,8 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
           ]}
         />
 
-        <div className="mt-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7">
-          <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-start">
+        <div className="mt-8 border-b border-herbal-green/20 pb-8">
+          <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-center">
             <Reveal className="min-w-0">
             <div className="flex flex-wrap gap-2">
               <StatusBadge tone="green">HerbaCode</StatusBadge>
@@ -203,21 +203,22 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
                 Nama lain: {plant.aliases.join(", ")}
               </p>
             ) : null}
-            <div className="mt-4 flex flex-wrap gap-1.5">
-              {plant.zoneEntries.map((entry) => (
-                <Link
-                  className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-2.5 py-1 text-xs font-medium text-herbal-green transition hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
-                  href={`/zona-kesehatan/${entry.zoneSlug}`}
-                  key={entry.zoneCode}
-                >
-                  {entry.zoneTitle}
-                </Link>
-              ))}
-            </div>
+
             </Reveal>
 
             <PlantDetailImage priority visual={visual} />
           </div>
+          <nav aria-label="Zona terkait tanaman" className="mt-6 flex flex-wrap gap-x-5 gap-y-0 border-t border-herbal-green/15 pt-4">
+            {plant.zoneEntries.map((entry) => (
+              <Link
+                className="inline-flex min-h-11 items-center text-sm text-herbal-green underline decoration-herbal-green/25 underline-offset-4 transition-colors hover:decoration-herbal-green focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-green"
+                href={`/zona-kesehatan/${entry.zoneSlug}`}
+                key={entry.zoneCode}
+              >
+                {entry.zoneTitle}
+              </Link>
+            ))}
+          </nav>
         </div>
 
         <StaggerGroup className="mt-8 grid gap-6 lg:grid-cols-2">
@@ -259,7 +260,7 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
         <LinkedHealthConditions conditions={linkedConditions} />
 
         <Reveal>
-          <BrandCard as="section" className="mt-8 text-sm leading-6 text-herbal-muted">
+          <BrandCard as="section" variant="section" className="mt-8 text-base leading-7 text-herbal-muted">
             <h2 className="text-base font-medium text-herbal-ink">Sumber</h2>
             <p className="mt-3">{plant.sourceDocumentName}</p>
           </BrandCard>
@@ -314,7 +315,7 @@ function CatalogPlantDetail({
           ]}
         />
 
-        <div className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-start">
+        <div className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-center">
           <div className="min-w-0">
             <div className="flex flex-wrap gap-2">
               <StatusBadge tone="green">Katalog tanaman</StatusBadge>
@@ -336,14 +337,14 @@ function CatalogPlantDetail({
         </div>
 
         {hasSeparateDescription ? (
-          <BrandCard as="section" className="mt-8 text-sm leading-6 text-herbal-muted">
+          <BrandCard as="section" variant="section" className="mt-8 text-base leading-7 text-herbal-muted">
             <h2 className="text-base font-medium text-herbal-ink">Deskripsi</h2>
             <p className="mt-3">{plant.description}</p>
           </BrandCard>
         ) : null}
 
         {sourceNotes ? (
-          <BrandCard as="section" className="mt-8 text-sm leading-6 text-herbal-muted">
+          <BrandCard as="section" variant="section" className="mt-8 text-base leading-7 text-herbal-muted">
             <h2 className="text-base font-medium text-herbal-ink">Sumber</h2>
             <p className="mt-3">{sourceNotes}</p>
           </BrandCard>
@@ -405,7 +406,7 @@ function PosterPlantDetail({
           ]}
         />
 
-        <div className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-start">
+        <div className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-center">
           <div className="min-w-0">
             <div className="flex flex-wrap gap-2">
               <StatusBadge tone="green">Katalog Harmony</StatusBadge>
@@ -570,13 +571,13 @@ function BenefitsByZone({ entries }: { entries: HerbaCodePlantZoneEntry[] }) {
       <div className="mt-4 grid gap-5">
         {entriesWithBenefits.map((entry) => (
           <section
-            className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none"
+            className="grid gap-4 border-t border-herbal-green/20 py-6 sm:grid-cols-[minmax(12rem,0.7fr)_minmax(0,1.3fr)]"
             key={entry.id}
           >
             <h3 className="text-base font-medium text-herbal-ink">
               {entry.zoneTitle}
             </h3>
-            <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
+            <ul className="mt-3 grid gap-2 text-base leading-7 text-herbal-muted">
               {entry.benefits.map((benefit) => (
                 <li className="flex gap-2" key={benefit}>
                   <span
@@ -606,9 +607,9 @@ function DetailSection({
   }
 
   return (
-    <BrandCard as="section">
+    <BrandCard as="section" variant="section">
       <h2 className="text-base font-medium text-herbal-ink">{title}</h2>
-      <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
+      <ul className="mt-3 grid gap-2 text-base leading-7 text-herbal-muted">
         {values.map((value) => (
           <li className="flex gap-2" key={value}>
             <span

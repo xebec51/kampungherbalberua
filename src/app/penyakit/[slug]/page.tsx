@@ -69,10 +69,10 @@ export default async function HealthConditionDetailPage({
           ]}
         />
         <Reveal>
-          <div className="mt-8 grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
-            <div className="flex items-center justify-center rounded-[var(--radius-card)] border border-herbal-green/10 bg-herbal-soft p-10 shadow-none">
+          <div className="mt-8 grid gap-6 lg:grid-cols-[4rem_minmax(0,48rem)] lg:gap-8">
+            <div className="flex h-16 w-16 items-center justify-center rounded-lg bg-herbal-soft">
               <HealthConditionIcon
-                className="h-24 w-24 text-herbal-green sm:h-32 sm:w-32"
+                className="h-8 w-8 text-herbal-green"
                 slug={healthCondition.slug}
               />
             </div>
@@ -88,7 +88,7 @@ export default async function HealthConditionDetailPage({
               {healthCondition.benefits.length > 0 ? (
                 <section className="mt-8">
                   <h2 className="text-lg font-medium text-herbal-ink">Manfaat</h2>
-                  <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
+                  <ul className="mt-3 grid gap-2 text-base leading-7 text-herbal-muted">
                     {healthCondition.benefits.map((benefit) => (
                       <li className="flex gap-2" key={benefit}>
                         <span

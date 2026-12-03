@@ -2,27 +2,30 @@ import Image from "next/image";
 import Link from "next/link";
 import { HoverCard } from "@/components/motion/HoverCard";
 import type { PublicStreet } from "@/lib/data/streets";
+import { cn } from "@/lib/utils";
 
 type StreetCardProps = {
   compact?: boolean;
   priority?: boolean;
   street: PublicStreet;
+  layout?: "row" | "stacked";
 };
 
 export function StreetCard({
   compact = false,
   priority = false,
   street,
+  layout = "stacked",
 }: StreetCardProps) {
   return (
     <HoverCard as="div" className="h-full">
       <Link
         aria-label={`Buka detail ${street.streetName}`}
-        className={
-          compact
-            ? "group public-card relative flex min-h-32 flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-brown/20 bg-white shadow-none transition hover:border-herbal-brown/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
-            : "group public-card relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-brown/20 bg-white shadow-none transition hover:border-herbal-brown/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
-        }
+        className={cn(
+          "group public-card relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/15 bg-white transition-colors hover:border-herbal-green/40 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green",
+          compact && "min-h-32",
+          layout === "row" && street.imagePath && "sm:grid sm:grid-cols-[0.9fr_1.1fr]",
+        )}
         href={`/jalan/${street.slug}`}
       >
         <div
@@ -30,7 +33,7 @@ export function StreetCard({
           className="absolute inset-x-0 top-0 z-10 h-1 bg-herbal-green/15"
         />
         {street.imagePath ? (
-          <div className={compact ? "relative aspect-[16/9]" : "relative aspect-[4/3]"}>
+          <div className={cn(compact ? "relative aspect-[16/9]" : "relative aspect-[4/3]", layout === "row" && "sm:aspect-auto sm:min-h-48")}>
             <Image
               alt={street.imageAlt}
               className="object-cover transition duration-500 group-hover:scale-[1.03]"

@@ -114,7 +114,7 @@ export function MobileNavigation({ tone = "default" }: MobileNavigationProps) {
 
       {open ? (
         <div
-          className="absolute right-0 top-[calc(100%+0.65rem)] z-50 max-h-[calc(100dvh-5.75rem)] w-[26rem] max-w-[calc(100vw-2rem)] overflow-y-auto overscroll-contain rounded-2xl border border-herbal-green/15 bg-herbal-cream p-3 text-herbal-ink shadow-none  sm:p-4"
+          className="absolute right-0 top-[calc(100%+1rem)] z-50 max-h-[calc(100dvh-6rem)] w-[26rem] max-w-[calc(100vw-2.5rem)] overflow-y-auto overscroll-contain rounded-lg border border-herbal-green/20 bg-herbal-cream p-4 text-herbal-ink shadow-[var(--shadow-lift)]"
           id={menuId}
         >
           <div className="mb-3 border-b border-herbal-green/10 px-1 pb-3">
@@ -133,12 +133,12 @@ export function MobileNavigation({ tone = "default" }: MobileNavigationProps) {
                 return (
                   <section
                     aria-labelledby={groupHeadingId}
-                    className="rounded-xl border border-herbal-green/10 bg-white/75 p-2"
+                    className="border-t border-herbal-green/15 pt-4"
                     key={item.label}
                   >
                     <p
                       className={cn(
-                        "px-2 pb-1 pt-1 text-xs font-medium ",
+                        "px-3 pb-2 text-sm font-medium",
                         active ? "text-herbal-green" : "text-herbal-muted",
                       )}
                       id={groupHeadingId}

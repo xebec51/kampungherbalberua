@@ -55,7 +55,7 @@ export default async function AdminDashboardPage() {
           <p className="mt-2">{result.error ?? "Data dashboard belum tersedia."}</p>
         </section>
       ) : (
-        <section aria-label="Statistik dashboard" className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <section aria-label="Statistik dashboard" className="grid gap-x-8 gap-y-6 sm:grid-cols-2 xl:grid-cols-3">
           <StatCard icon={Leaf} label="Seluruh tanaman" value={stats.totalPlants} />
           <StatCard icon={FileEdit} label="Tanaman draft" value={stats.draftPlants} />
           <StatCard
@@ -80,7 +80,7 @@ export default async function AdminDashboardPage() {
         </section>
       )}
 
-      <section className="grid gap-4 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none">
+      <section className="grid gap-4 border-t border-herbal-green/20 pt-6">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
           <div>
             <h3 className="text-xl font-medium text-herbal-ink">
@@ -139,7 +139,7 @@ type QrListProps = {
 
 function QrList({ emptyText, items, title }: QrListProps) {
   return (
-    <section className="rounded-md border border-herbal-green/10 bg-herbal-soft p-4">
+    <section className="min-w-0 border-t border-herbal-green/20 pt-4">
       <h4 className="text-base font-medium text-herbal-ink">{title}</h4>
       {items.length === 0 ? (
         <p className="mt-3 text-sm leading-6 text-herbal-muted">{emptyText}</p>
@@ -147,7 +147,7 @@ function QrList({ emptyText, items, title }: QrListProps) {
         <div className="mt-4 grid gap-3">
           {items.map((item) => (
             <article
-              className="rounded-md border border-herbal-green/10 bg-white p-4"
+              className="border-b border-herbal-green/15 py-4"
               key={item.qrUrl}
             >
               <p className="font-medium text-herbal-ink">{item.label}</p>
@@ -185,14 +185,12 @@ type StatCardProps = {
 
 function StatCard({ icon: Icon, label, value }: StatCardProps) {
   return (
-    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none">
+    <article className="border-l border-herbal-green/25 pl-4">
       <div className="flex items-center gap-3">
-        <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-admin-canvas text-admin-rail-active">
-          <Icon aria-hidden="true" className="h-4 w-4" />
-        </span>
+        <Icon aria-hidden="true" className="h-4.5 w-4.5 shrink-0 text-herbal-muted" />
         <p className="text-sm font-medium text-herbal-muted">{label}</p>
       </div>
-      <p className="mt-3 text-3xl font-medium text-herbal-ink">
+      <p className="mt-3 text-3xl font-medium tabular-nums text-herbal-ink">
         {value === null ? "Belum tersedia" : value}
       </p>
     </article>

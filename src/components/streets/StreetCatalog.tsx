@@ -168,15 +168,7 @@ export function StreetCatalog({ eyebrow, streets, title }: StreetCatalogProps) {
       onReset={resetFilters}
       title="Atur filter jalan"
     >
-      <div className="sm:col-span-2">
-        <SearchInput
-          id="street-search"
-          label="Cari jalan"
-          onChange={(event) => setQueryInput(event.target.value)}
-          placeholder="Contoh: imun, digestia, blok E"
-          value={queryInput}
-        />
-      </div>
+
       <div>
         <label
           className="block text-sm font-medium text-herbal-ink"
@@ -217,7 +209,13 @@ export function StreetCatalog({ eyebrow, streets, title }: StreetCatalogProps) {
 
   return (
     <div>
-      <CatalogPageHeader eyebrow={eyebrow} filter={filterDialog} title={title} />
+      <CatalogPageHeader eyebrow={eyebrow} filter={filterDialog} search={<SearchInput
+          id="street-search"
+          label="Cari jalan"
+          onChange={(event) => setQueryInput(event.target.value)}
+          placeholder="Contoh: imun, digestia, blok E"
+          value={queryInput}
+        />} title={title} />
       {activeFilters.length > 0 ? (
         <div className="mt-3 flex flex-col gap-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -251,7 +249,7 @@ export function StreetCatalog({ eyebrow, streets, title }: StreetCatalogProps) {
       ) : null}
 
       {filteredStreets.length > 0 ? (
-        <StaggerGroup className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4 xl:grid-cols-5">
+        <StaggerGroup className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {filteredStreets.map((street, index) => (
             <StaggerItem key={street.slug}>
               <StreetCard priority={index === 0} street={street} />

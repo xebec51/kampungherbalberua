@@ -24,7 +24,7 @@ export function AdminPageHeader({
   return (
     <header
       className={cn(
-        "rounded-[var(--radius-card)] border border-admin-rail/12 bg-white p-5 shadow-none sm:p-6",
+        "border-b border-admin-rail/20 pb-6",
         className,
       )}
     >

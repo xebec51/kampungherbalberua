@@ -147,15 +147,7 @@ export function HealthConditionCatalog({
       onReset={resetFilters}
       title="Atur filter penyakit"
     >
-      <div className="sm:col-span-2">
-        <SearchInput
-          id="health-condition-search"
-          label="Cari penyakit"
-          onChange={(event) => setQueryInput(event.target.value)}
-          placeholder="Contoh: hipertensi, demam, tanaman jahe"
-          value={queryInput}
-        />
-      </div>
+
       <label className="grid gap-2 text-sm font-medium text-herbal-ink">
         Urutkan
         <select
@@ -175,7 +167,13 @@ export function HealthConditionCatalog({
 
   return (
     <div>
-      <CatalogPageHeader eyebrow={eyebrow} filter={filterDialog} title={title} />
+      <CatalogPageHeader eyebrow={eyebrow} filter={filterDialog} search={<SearchInput
+          id="health-condition-search"
+          label="Cari penyakit"
+          onChange={(event) => setQueryInput(event.target.value)}
+          placeholder="Contoh: hipertensi, demam, tanaman jahe"
+          value={queryInput}
+        />} title={title} />
       {activeFilters.length > 0 ? (
         <div className="mt-3 flex flex-col gap-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -209,7 +207,7 @@ export function HealthConditionCatalog({
       ) : null}
 
       {filteredHealthConditions.length > 0 ? (
-        <StaggerGroup className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4 xl:grid-cols-5">
+        <StaggerGroup className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {filteredHealthConditions.map((healthCondition) => (
             <StaggerItem key={healthCondition.id}>
               <HealthConditionCard healthCondition={healthCondition} />

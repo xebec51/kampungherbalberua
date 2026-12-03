@@ -28,6 +28,7 @@ export async function FeaturedHealthZonesSection() {
         <HomeCardRail
           ariaLabel="Carousel zona kesehatan"
           className="mt-8"
+          desktopColumns={2}
         >
           {featuredZones.map((zone) => (
             <HerbaCodeZoneCard key={zone.zoneCode} zone={zone} />

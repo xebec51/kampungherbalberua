@@ -1,82 +1,81 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Leaf, MapPin } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
-import { HoverCard } from "@/components/motion/HoverCard";
-import { StaggerGroup } from "@/components/motion/StaggerGroup";
-import { StaggerItem } from "@/components/motion/StaggerItem";
+import { SafeImage } from "@/components/ui/SafeImage";
+import { getHerbaCodePlantCatalog } from "@/lib/data/herbacode";
+import { getPublishedStreets } from "@/lib/data/streets";
 
-export function HeroSection() {
+export async function HeroSection() {
+  const [plants, streets] = await Promise.all([
+    getHerbaCodePlantCatalog(),
+    getPublishedStreets(),
+  ]);
+  const plant = plants.find((item) => item.slug === "pegagan" && item.imageMedia)
+    ?? plants.find((item) => item.imageMedia && item.imageMedia.imageType !== "illustration");
+  const street = streets.find((item) => item.slug === "digestia") ?? streets[0];
+
   return (
-    <section className="relative isolate flex min-h-[46rem] items-center overflow-hidden bg-herbal-deep text-white sm:min-h-[48rem] lg:min-h-[50rem]">
-      <Image
-        alt="Lorong Kampung Herbal Berua dengan pot tanaman obat keluarga di pagi hari"
-        className="absolute inset-0 -z-30 h-full w-full object-cover object-[62%_center] sm:object-center"
-        fetchPriority="high"
-        fill
-        preload
-        quality={76}
-        sizes="100vw"
-        src="/images/home/kampung-herbal-hero.webp"
-      />
-      <div className="absolute inset-0 -z-20 bg-[linear-gradient(90deg,rgba(5,31,19,0.96)_0%,rgba(8,39,25,0.84)_48%,rgba(8,39,25,0.38)_100%)]" />
-      <div className="absolute inset-0 -z-20 bg-[linear-gradient(180deg,rgba(5,31,19,0.38)_0%,rgba(5,31,19,0.12)_42%,rgba(5,31,19,0.96)_100%)]" />
-      <Container className="flex min-h-[46rem] items-end pb-28 pt-32 sm:min-h-[48rem] sm:pb-32 lg:min-h-[50rem] lg:items-center lg:pb-24 lg:pt-32">
-        <StaggerGroup amount={0.35} className="max-w-4xl" staggerDelay={0.1}>
-          <StaggerItem>
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-white/10 px-3.5 py-2 text-sm font-medium text-herbal-gold  sm:text-sm">
-              <MapPin aria-hidden="true" className="h-4.5 w-4.5" />
-              RT 009/RW 006 Kelurahan Berua
-            </p>
-          </StaggerItem>
-          <StaggerItem>
-            <h1 className="font-display mt-6 max-w-4xl text-balance text-[clamp(2.25rem,7vw,5rem)] font-normal leading-[1.04] text-white shadow-none">
-              Kampung Herbal Harmony Berua
-            </h1>
-          </StaggerItem>
-          <StaggerItem>
-            <p className="mt-6 max-w-2xl text-pretty text-base leading-7 text-white/85 shadow-none sm:text-lg sm:leading-8">
-              Kenali tanaman obat keluarga, zona kesehatan, jalan tematik,
-              dan karya warga RT 009/RW 006 Kelurahan Berua.
-            </p>
-          </StaggerItem>
-          <StaggerItem
-            as="div"
-            className="mt-8 flex w-full max-w-xl flex-col gap-3 sm:flex-row"
-          >
+    <section className="border-b border-herbal-green/15 bg-herbal-cream py-10 sm:py-14 lg:py-16">
+      <Container className="grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
+        <div className="hero-intro">
+          <p className="text-sm leading-6 text-herbal-brown">
+            RT 009/RW 006 · Kelurahan Berua
+          </p>
+          <h1 className="font-display mt-5 max-w-2xl text-[clamp(2.5rem,5vw,4rem)] leading-[1.1] text-herbal-ink">
+            Kampung Herbal Harmony Berua
+          </h1>
+          <p className="mt-6 max-w-lg text-base leading-8 text-herbal-muted sm:text-lg">
+            Kenali tanaman obat keluarga, zona kesehatan, jalan tematik,
+            dan karya warga RT 009/RW 006 Kelurahan Berua.
+          </p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <Link
-              className="block rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-gold"
+              className="inline-flex min-h-12 items-center justify-center gap-3 rounded-lg bg-herbal-green px-5 py-3 text-base font-medium text-white transition-colors hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green"
               href="/tanaman"
             >
-              <HoverCard
-                as="div"
-                className="flex min-h-14 items-center justify-center gap-2 rounded-xl bg-herbal-gold px-7 py-3 text-base font-medium !text-herbal-ink shadow-none transition-colors hover:bg-white"
-              >
-                Jelajahi Tanaman
-                <ArrowRight aria-hidden="true" className="h-4.5 w-4.5" />
-              </HoverCard>
+              Jelajahi Tanaman
+              <ArrowRight aria-hidden="true" className="h-4.5 w-4.5" />
             </Link>
             <Link
-              className="block rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              className="inline-flex min-h-12 items-center justify-center rounded-lg px-4 py-3 text-base font-medium text-herbal-green underline decoration-herbal-green/35 underline-offset-4 transition-colors hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green"
               href="/jalan"
             >
-              <HoverCard
-                as="div"
-                className="flex min-h-14 items-center justify-center gap-2 rounded-xl border border-white/[0.55] bg-white/[0.12] px-7 py-3 text-base font-medium text-white shadow-none  transition-colors hover:bg-white hover:!text-[#111b15]"
-              >
-                <Leaf aria-hidden="true" className="h-4.5 w-4.5" />
-                Lihat Jalan Tematik
-              </HoverCard>
+              Lihat Jalan Tematik
             </Link>
-          </StaggerItem>
-          <StaggerItem>
-            <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-white/72">
-              <li className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-herbal-gold" />Edukasi umum</li>
-              <li className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-herbal-gold" />Peta kampung</li>
-              <li className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-herbal-gold" />Produk warga</li>
-            </ul>
-          </StaggerItem>
-        </StaggerGroup>
+          </div>
+        </div>
+        <div className="min-w-0">
+          {plant?.imageMedia ? (
+            <>
+              <SafeImage
+                alt={`Tanaman ${plant.localName}`}
+                className="aspect-[5/4] !rounded-lg !border-0 !shadow-none"
+                fallbackLabel={`Tanaman ${plant.localName}`}
+                imageClassName="object-cover"
+                media={plant.imageMedia}
+                priority
+                showAttribution
+                sizes="(max-width: 1023px) 100vw, 50vw"
+              />
+              <div className="mt-4 border-l-2 border-herbal-green pl-4">
+                <p className="text-sm text-herbal-muted">Tanaman dalam katalog</p>
+                <h2 className="mt-1 text-lg font-medium text-herbal-ink">{plant.localName}</h2>
+                {plant.scientificName ? <p className="text-sm italic text-herbal-muted">{plant.scientificName}</p> : null}
+              </div>
+            </>
+          ) : street?.imagePath ? (
+            <figure>
+              <div className="relative aspect-[5/4] overflow-hidden rounded-lg bg-herbal-mist">
+                <Image alt={street.imageAlt} className="object-cover" fill preload sizes="(max-width: 1023px) 100vw, 50vw" src={street.imagePath} />
+              </div>
+              <figcaption className="mt-4 border-l-2 border-herbal-green pl-4 text-sm text-herbal-muted">
+                <span className="block text-base font-medium text-herbal-ink">{street.streetName}</span>
+                {street.attributionText}
+              </figcaption>
+            </figure>
+          ) : null}
+        </div>
       </Container>
     </section>
   );

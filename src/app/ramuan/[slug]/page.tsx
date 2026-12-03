@@ -70,7 +70,7 @@ export default async function RecipeDetailPage({
               label={`Gambar ramuan ${recipe.name}`}
               variant="recipe"
             />
-            <div className="mt-5 rounded-md border border-herbal-green/10 bg-white p-5 text-sm leading-6 text-herbal-muted shadow-none">
+            <div className="mt-5 rounded-md border border-herbal-green/10 bg-white p-5 text-base leading-7 text-herbal-muted shadow-none">
               <h2 className="text-base font-medium text-herbal-ink">
                 Status validasi
               </h2>
@@ -143,7 +143,7 @@ function DetailList({ title, items }: DetailListProps) {
   return (
     <section className="mt-6 rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
       <h2 className="text-xl font-medium text-herbal-ink">{title}</h2>
-      <ol className="mt-4 grid gap-3 text-sm leading-6 text-herbal-muted">
+      <ol className="mt-4 grid gap-3 text-base leading-7 text-herbal-muted">
         {items.map((item, index) => (
           <li className="flex gap-3" key={item}>
             <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-herbal-soft text-xs font-medium text-herbal-green">

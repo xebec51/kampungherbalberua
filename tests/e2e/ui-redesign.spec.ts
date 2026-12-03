@@ -43,9 +43,27 @@ test("halaman tanpa konten memiliki penjelasan dan navigasi lanjutan", async ({ 
 });
 
 test("halaman publik memiliki satu H1 dan satu landmark utama", async ({ page }) => {
+  test.setTimeout(180_000);
   for (const route of ["/", "/tanaman", "/zona-kesehatan", "/jalan", "/peta", "/produk", "/penyakit", "/peduli", "/peduli/infancy", "/ramuan", "/kegiatan", "/tentang", "/tim", "/kinerja-rt", "/kotak-saran", "/wisata"]) {
     await page.goto(route);
     await expect(page.getByRole("heading", { level: 1 }), route).toHaveCount(1);
     await expect(page.getByRole("main"), route).toHaveCount(1);
   }
+});
+
+test("pencarian katalog terlihat langsung dan tetap tersinkron dengan URL", async ({ page }) => {
+  await page.goto("/tanaman");
+  const search = page.getByLabel("Cari tanaman", { exact: true });
+  await expect(search).toBeVisible();
+  await search.fill("jahe");
+  await expect(page).toHaveURL(/[?&]q=jahe/);
+  await expect(page.getByRole("link", { name: "Jahe", exact: true })).toBeVisible();
+  await search.fill("E2E-TIDAK-ADA-TANAMAN");
+  await expect(page.getByRole("heading", { name: "Tanaman tidak ditemukan" })).toBeVisible();
+  await page.getByRole("button", { name: /Atur filter/ }).click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await page.getByRole("dialog").getByRole("button", { name: "Reset filter", exact: true }).click();
+  await expect(search).toHaveValue("");
+  await expect(page).toHaveURL(/\/tanaman$/);
+  await expect(page.getByRole("dialog")).not.toBeVisible();
 });

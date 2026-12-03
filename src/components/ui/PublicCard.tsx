@@ -56,12 +56,12 @@ export function PublicCardAction({
   children,
   href,
   className,
-  variant = "primary",
+  variant = "ghost",
 }: PublicCardActionProps) {
   return (
     <Link
       className={cn(
-        "mt-3 inline-flex min-h-11 items-center justify-between gap-2 rounded-md border px-3 py-2 text-sm font-medium transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown sm:mt-5 sm:gap-3 sm:px-4 sm:py-2.5 sm:text-sm",
+        "mt-4 inline-flex min-h-11 items-center justify-between gap-3 rounded-md border px-2 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-green",
         actionVariants[variant],
         className,
       )}

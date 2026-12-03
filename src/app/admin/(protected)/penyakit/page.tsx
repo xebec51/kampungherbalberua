@@ -115,7 +115,7 @@ export default async function AdminHealthConditionsPage({
           title="Belum ada penyakit yang cocok"
         />
       ) : (
-        <section aria-label="Daftar penyakit admin" className="grid gap-3">
+        <section aria-label="Daftar penyakit admin" className="divide-y divide-admin-rail/15 overflow-hidden rounded-lg border border-admin-rail/15 bg-white">
           {healthConditions.map((healthCondition) => (
             <HealthConditionAdminCard
               canDelete={canDeleteContent(profile.role)}
@@ -153,7 +153,7 @@ function HealthConditionAdminCard({
   healthCondition,
 }: HealthConditionAdminCardProps) {
   return (
-    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5">
+    <article className="admin-record p-4 sm:px-5">
       <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
         <div className="min-w-0">
           <p className="text-xs font-medium text-herbal-muted">

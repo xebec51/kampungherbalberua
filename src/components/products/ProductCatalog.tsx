@@ -207,15 +207,7 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
       onReset={resetFilters}
       title="Atur filter produk"
     >
-      <div className="sm:col-span-2">
-        <SearchInput
-          id="product-search"
-          label="Cari produk"
-          onChange={(event) => setQueryInput(event.target.value)}
-          placeholder="Contoh: teh herbal, jahe, bibit"
-          value={queryInput}
-        />
-      </div>
+
       <div>
         <label
           className="block text-sm font-medium text-herbal-ink"
@@ -273,7 +265,13 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
 
   return (
     <div>
-      <CatalogPageHeader eyebrow={eyebrow} filter={filterDialog} title={title} />
+      <CatalogPageHeader eyebrow={eyebrow} filter={filterDialog} search={<SearchInput
+          id="product-search"
+          label="Cari produk"
+          onChange={(event) => setQueryInput(event.target.value)}
+          placeholder="Contoh: teh herbal, jahe, bibit"
+          value={queryInput}
+        />} title={title} />
       {activeFilters.length > 0 ? (
         <div className="mt-3 flex flex-col gap-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -308,7 +306,7 @@ export function ProductCatalog({ eyebrow, products, title }: ProductCatalogProps
 
       {filteredProducts.length > 0 ? (
         <div data-product-grid>
-          <StaggerGroup className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4 xl:grid-cols-5">
+          <StaggerGroup className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
             {filteredProducts.map((product, index) => (
               <StaggerItem key={product.id}>
                 <ProductCard priority={index < 5} product={product} />

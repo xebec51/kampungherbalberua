@@ -183,7 +183,7 @@ export default async function AdminProductsPage({
           title="Belum ada produk yang cocok"
         />
       ) : (
-        <section aria-label="Daftar produk admin" className="grid gap-3">
+        <section aria-label="Daftar produk admin" className="divide-y divide-admin-rail/15 overflow-hidden rounded-lg border border-admin-rail/15 bg-white">
           {products.map((product) => (
             <ProductAdminCard
               canDelete={canDeleteContent(profile.role)}
@@ -220,7 +220,7 @@ type ProductAdminCardProps = {
 
 function ProductAdminCard({ canDelete, canEdit, product }: ProductAdminCardProps) {
   return (
-    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5">
+    <article className="admin-record p-4 sm:px-5">
       <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">

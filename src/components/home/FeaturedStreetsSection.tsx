@@ -33,9 +33,10 @@ export async function FeaturedStreetsSection() {
         <HomeCardRail
           ariaLabel="Carousel jalan tematik"
           className="mt-8"
+          desktopColumns={2}
         >
           {featuredStreets.map((street, index) => (
-            <StreetCard key={street.slug} priority={index === 0} street={street} />
+            <StreetCard key={street.slug} layout="row" priority={index === 0} street={street} />
           ))}
         </HomeCardRail>
       </Container>

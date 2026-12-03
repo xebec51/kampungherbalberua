@@ -83,7 +83,7 @@ export default async function ProductDetailPage({
                 {product.description}
               </p>
 
-              <dl className="mt-8 grid grid-cols-2 gap-3 sm:gap-4">
+              <dl className="mt-8 divide-y divide-herbal-green/15 border-y border-herbal-green/15">
                 <ProductInfo label="Harga" value={formatPrice(product.price, product.unit)} />
                 <ProductInfo label="Satuan" value={product.unit ?? "Per item"} />
                 <ProductInfo label="Produsen" value={product.producerName} />
@@ -96,7 +96,7 @@ export default async function ProductDetailPage({
               {product.benefits.length > 0 ? (
                 <section className="mt-8">
                   <h2 className="text-lg font-medium text-herbal-ink">Manfaat</h2>
-                  <ul className="mt-3 grid gap-2 text-sm leading-6 text-herbal-muted">
+                  <ul className="mt-3 grid gap-2 text-base leading-7 text-herbal-muted">
                     {product.benefits.map((benefit) => (
                       <li className="flex gap-2" key={benefit}>
                         <span
@@ -129,7 +129,7 @@ export default async function ProductDetailPage({
                     {whatsappAction.label}
                   </a>
                 )}
-                <p className="mt-3 text-sm leading-6 text-herbal-muted">
+                <p className="mt-3 text-base leading-7 text-herbal-muted">
                   Transaksi, pembayaran, dan pengiriman diselesaikan langsung
                   bersama pengelola produk melalui WhatsApp.
                 </p>
@@ -149,9 +149,9 @@ type ProductInfoProps = {
 
 function ProductInfo({ label, value }: ProductInfoProps) {
   return (
-    <div className="rounded-md border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5">
-      <dt className="text-xs font-medium text-herbal-muted sm:text-sm">{label}</dt>
-      <dd className="mt-1 line-clamp-2 text-sm font-medium text-herbal-ink sm:mt-2 sm:text-base">
+    <div className="grid grid-cols-[6rem_1fr] gap-4 py-3">
+      <dt className="text-sm text-herbal-muted">{label}</dt>
+      <dd className="text-base text-herbal-ink">
         {value}
       </dd>
     </div>

@@ -6,6 +6,7 @@ type HomeCardRailProps = {
   children: ReactNode;
   className?: string;
   itemClassName?: string;
+  desktopColumns?: 2 | 4;
 };
 
 export function HomeCardRail({
@@ -13,6 +14,7 @@ export function HomeCardRail({
   children,
   className,
   itemClassName,
+  desktopColumns = 4,
 }: HomeCardRailProps) {
   const items = Children.toArray(children);
 
@@ -24,7 +26,10 @@ export function HomeCardRail({
       </div>
       <div
         aria-label={ariaLabel}
-        className="home-card-rail grid snap-x snap-mandatory grid-flow-col auto-cols-[86%] gap-4 overflow-x-auto overscroll-x-contain px-1 pb-4 pt-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-brown min-[520px]:auto-cols-[48%] lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-4 lg:overflow-visible lg:pb-1"
+        className={cn(
+          "home-card-rail grid snap-x snap-mandatory grid-flow-col auto-cols-[86%] gap-4 overflow-x-auto overscroll-x-contain px-1 pb-4 pt-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green min-[520px]:auto-cols-[48%] lg:grid-flow-row lg:auto-cols-auto lg:gap-6 lg:overflow-visible lg:pb-1",
+          desktopColumns === 2 ? "lg:grid-cols-2" : "lg:grid-cols-4",
+        )}
         role="region"
         tabIndex={0}
       >
