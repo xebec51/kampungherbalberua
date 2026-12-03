@@ -50,7 +50,7 @@ export default async function AdminDashboardPage() {
       />
 
       {result.error || !stats ? (
-        <section className="rounded-md border border-herbal-brown/20 bg-[#F5E9DF] p-5 text-sm leading-6 text-herbal-brown shadow-sm">
+        <section className="rounded-md border border-herbal-brown/20 bg-[#F5E9DF] p-5 text-sm leading-6 text-herbal-brown shadow-none">
           <h3 className="text-base font-bold">Dashboard belum dapat dimuat</h3>
           <p className="mt-2">{result.error ?? "Data dashboard belum tersedia."}</p>
         </section>
@@ -80,7 +80,7 @@ export default async function AdminDashboardPage() {
         </section>
       )}
 
-      <section className="grid gap-4 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)]">
+      <section className="grid gap-4 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
           <div>
             <h3 className="text-xl font-bold text-herbal-ink">
@@ -185,7 +185,7 @@ type StatCardProps = {
 
 function StatCard({ icon: Icon, label, value }: StatCardProps) {
   return (
-    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)]">
+    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none">
       <div className="flex items-center gap-3">
         <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-admin-canvas text-admin-rail-active">
           <Icon aria-hidden="true" className="h-4 w-4" />

@@ -105,7 +105,7 @@ export function FilterDialog({
           className="flex min-h-full items-end justify-center p-3 sm:items-center sm:p-6"
           onClick={handleBackdropClick}
         >
-          <div className="w-full max-w-2xl rounded-md bg-white p-5 shadow-[0_22px_70px_rgba(12,62,34,0.24)] sm:p-6">
+          <div className="w-full max-w-2xl rounded-md bg-white p-5 shadow-none sm:p-6">
             <div className="flex items-start justify-between gap-4">
               <h2
                 className="text-lg font-bold leading-tight text-herbal-ink"

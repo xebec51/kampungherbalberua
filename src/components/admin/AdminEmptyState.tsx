@@ -18,7 +18,7 @@ export function AdminEmptyState({
   return (
     <section
       className={cn(
-        "grid place-items-center gap-3 rounded-[var(--radius-card)] border border-dashed border-admin-rail/25 bg-white p-10 text-center shadow-[var(--shadow-soft)]",
+        "grid place-items-center gap-3 rounded-[var(--radius-card)] border border-dashed border-admin-rail/25 bg-white p-10 text-center shadow-none",
         className,
       )}
     >

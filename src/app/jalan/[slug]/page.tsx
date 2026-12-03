@@ -76,7 +76,7 @@ export default async function StreetDetailPage({
 
         <Reveal
           as="div"
-          className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)] sm:p-7 lg:grid-cols-[minmax(0,0.9fr)_minmax(20rem,1.1fr)] lg:items-start"
+          className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7 lg:grid-cols-[minmax(0,0.9fr)_minmax(20rem,1.1fr)] lg:items-start"
         >
           <div className="min-w-0">
             <div className="flex flex-wrap gap-2">
@@ -113,7 +113,7 @@ export default async function StreetDetailPage({
           </div>
 
           {street.imagePath ? (
-            <figure className="overflow-hidden rounded-md border border-herbal-green/10 bg-white shadow-sm">
+            <figure className="overflow-hidden rounded-md border border-herbal-green/10 bg-white shadow-none">
               <div className="relative aspect-[4/3]">
                 <Image
                   alt={street.imageAlt}

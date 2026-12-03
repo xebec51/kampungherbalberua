@@ -26,7 +26,7 @@ export function PublicCard({ children, className }: PublicCardProps) {
     <HoverCard
       as="article"
       className={cn(
-        "public-card group/card flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/10 bg-white/96 shadow-[var(--shadow-soft)] ring-1 ring-white/70",
+        "public-card group/card flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/10 bg-white shadow-none ",
         className,
       )}
     >
@@ -45,7 +45,7 @@ export function PublicCardBody({ children, className }: PublicCardBodyProps) {
 
 const actionVariants = {
   primary:
-    "border-herbal-deep bg-herbal-deep text-white shadow-[0_10px_24px_rgba(7,25,15,0.16)] hover:border-herbal-green hover:bg-herbal-green",
+    "border-herbal-deep bg-herbal-deep text-white shadow-none hover:border-herbal-green hover:bg-herbal-green",
   secondary:
     "border-herbal-green/22 bg-herbal-soft text-herbal-deep hover:border-herbal-green/45 hover:bg-white",
   ghost:

@@ -58,7 +58,7 @@ export function HerbaCodePlantCatalog({ plants }: HerbaCodePlantCatalogProps) {
 
   return (
     <div className="mt-8">
-      <div className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-sm">
+      <div className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
         <div className="grid gap-4 md:grid-cols-[1fr_240px_auto] md:items-end">
           <div>
             <label

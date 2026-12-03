@@ -20,14 +20,14 @@ export function StreetCard({
         aria-label={`Buka detail ${street.streetName}`}
         className={
           compact
-            ? "group public-card relative flex min-h-32 flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-brown/20 bg-white shadow-[var(--shadow-soft)] transition hover:border-herbal-brown/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
-            : "group public-card relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-brown/20 bg-white shadow-[var(--shadow-soft)] transition hover:border-herbal-brown/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            ? "group public-card relative flex min-h-32 flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-brown/20 bg-white shadow-none transition hover:border-herbal-brown/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            : "group public-card relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-herbal-brown/20 bg-white shadow-none transition hover:border-herbal-brown/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
         }
         href={`/jalan/${street.slug}`}
       >
         <div
           aria-hidden="true"
-          className="absolute inset-x-0 top-0 z-10 h-1 bg-[repeating-linear-gradient(90deg,#7C592D_0_2rem,#E5BA21_2rem_2.55rem,transparent_2.55rem_3rem)]"
+          className="absolute inset-x-0 top-0 z-10 h-1 bg-herbal-green/15"
         />
         {street.imagePath ? (
           <div className={compact ? "relative aspect-[16/9]" : "relative aspect-[4/3]"}>

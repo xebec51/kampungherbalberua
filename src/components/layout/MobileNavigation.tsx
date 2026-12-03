@@ -90,9 +90,9 @@ export function MobileNavigation({ tone = "default" }: MobileNavigationProps) {
         aria-expanded={open}
         aria-label={open ? "Tutup menu navigasi" : "Buka menu navigasi"}
         className={cn(
-          "inline-flex h-11 w-11 touch-manipulation items-center justify-center rounded-full border shadow-sm transition focus-visible:outline-2 focus-visible:outline-offset-2",
+          "inline-flex h-11 w-11 touch-manipulation items-center justify-center rounded-full border shadow-none transition focus-visible:outline-2 focus-visible:outline-offset-2",
           tone === "hero"
-            ? "border-white/[0.35] bg-white/[0.14] text-white backdrop-blur hover:bg-white/[0.22] focus-visible:outline-white"
+            ? "border-white/[0.35] bg-white/[0.14] text-white  hover:bg-white/[0.22] focus-visible:outline-white"
             : tone === "solid"
               ? "border-white/[0.25] bg-white text-herbal-deep hover:bg-herbal-soft focus-visible:outline-white"
               : "border-herbal-green/20 bg-white text-herbal-deep hover:bg-herbal-soft focus-visible:outline-herbal-brown",
@@ -114,7 +114,7 @@ export function MobileNavigation({ tone = "default" }: MobileNavigationProps) {
 
       {open ? (
         <div
-          className="absolute right-0 top-[calc(100%+0.65rem)] z-50 max-h-[calc(100dvh-5.75rem)] w-[26rem] max-w-[calc(100vw-2rem)] overflow-y-auto overscroll-contain rounded-2xl border border-herbal-green/15 bg-herbal-cream/98 p-3 text-herbal-ink shadow-[0_24px_70px_rgba(7,25,15,0.28)] backdrop-blur-xl sm:p-4"
+          className="absolute right-0 top-[calc(100%+0.65rem)] z-50 max-h-[calc(100dvh-5.75rem)] w-[26rem] max-w-[calc(100vw-2rem)] overflow-y-auto overscroll-contain rounded-2xl border border-herbal-green/15 bg-herbal-cream p-3 text-herbal-ink shadow-none  sm:p-4"
           id={menuId}
         >
           <div className="mb-3 border-b border-herbal-green/10 px-1 pb-3">

@@ -28,7 +28,7 @@ export function MapPreviewSection() {
           <Reveal>
             <Link
               aria-label={`Buka ${communityMapConfig.mapTitle} lengkap`}
-              className="group relative block h-full min-h-80 overflow-hidden rounded-[var(--radius-panel)] border border-herbal-green/12 bg-white p-3 shadow-[var(--shadow-soft)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-brown sm:p-4"
+              className="group relative block h-full min-h-80 overflow-hidden rounded-[var(--radius-panel)] border border-herbal-green/12 bg-white p-3 shadow-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-brown sm:p-4"
               href="/peta"
             >
               <div className="relative h-full min-h-72 overflow-hidden rounded-2xl bg-white sm:min-h-[28rem]">
@@ -40,7 +40,7 @@ export function MapPreviewSection() {
                   src={communityMapConfig.mapImageSrc}
                 />
               </div>
-              <div className="absolute inset-x-6 bottom-6 flex items-center justify-between gap-3 rounded-2xl border border-white/70 bg-white/90 px-4 py-3 text-sm font-bold text-herbal-deep shadow-lg backdrop-blur sm:inset-x-8 sm:bottom-8">
+              <div className="absolute inset-x-6 bottom-6 flex items-center justify-between gap-3 rounded-2xl border border-white/70 bg-white/90 px-4 py-3 text-sm font-bold text-herbal-deep shadow-none  sm:inset-x-8 sm:bottom-8">
                 <span>{communityMapConfig.mapStatus}</span>
                 <ArrowUpRight aria-hidden="true" className="h-5 w-5 text-herbal-green transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </div>
@@ -49,7 +49,7 @@ export function MapPreviewSection() {
 
           <div className="grid gap-5">
             <Reveal delay={0.08}>
-              <div className="h-full rounded-[var(--radius-panel)] border border-herbal-green/12 bg-herbal-deep p-6 text-white shadow-[var(--shadow-soft)] sm:p-7">
+              <div className="h-full rounded-[var(--radius-panel)] border border-herbal-green/12 bg-herbal-deep p-6 text-white shadow-none sm:p-7">
                 <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-herbal-gold text-herbal-ink">
                   <MapPin aria-hidden="true" className="h-6 w-6" />
                 </span>
@@ -74,7 +74,7 @@ export function MapPreviewSection() {
             </Reveal>
 
             <Reveal delay={0.12}>
-              <div className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-sm">
+              <div className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-none">
                 <div className="flex items-start gap-3">
                   <ShieldCheck aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-herbal-green" />
                   <div>

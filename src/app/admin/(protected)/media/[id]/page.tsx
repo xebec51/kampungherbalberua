@@ -47,7 +47,7 @@ export default async function AdminMediaDetailPage({
       />
 
       <section className="grid gap-6 xl:grid-cols-[1fr_0.9fr]">
-        <div className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-sm">
+        <div className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
           <h3 className="text-base font-bold text-herbal-ink">Preview public</h3>
           {media.publicUrl ? (
             <figure className="relative mt-4 aspect-[4/3] overflow-hidden rounded-md border border-herbal-green/10 bg-herbal-soft">
@@ -76,7 +76,7 @@ export default async function AdminMediaDetailPage({
           ) : null}
         </div>
 
-        <div className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-sm">
+        <div className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
           <h3 className="text-base font-bold text-herbal-ink">Metadata</h3>
           <dl className="mt-4 grid gap-4 text-sm">
             <MetadataRow label="Alt text" value={media.altText} />

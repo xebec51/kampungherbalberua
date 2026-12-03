@@ -11,7 +11,7 @@ type LinkButtonProps = {
 
 const variants = {
   primary:
-    "bg-herbal-gold !text-herbal-ink shadow-[0_12px_28px_rgba(7,25,15,0.16)] hover:bg-white focus-visible:outline-herbal-gold",
+    "bg-herbal-green !text-white hover:bg-herbal-deep focus-visible:outline-herbal-green",
   secondary:
     "border border-herbal-green/70 bg-white !text-herbal-deep hover:bg-herbal-soft focus-visible:outline-herbal-brown",
   ghost:

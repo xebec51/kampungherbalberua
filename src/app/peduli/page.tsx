@@ -42,7 +42,7 @@ export default async function PeduliPage() {
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a
-                  className="inline-flex min-h-11 items-center gap-2 rounded-md bg-[#24186f] px-4 py-2.5 text-sm font-bold text-white shadow-[0_12px_26px_rgba(36,24,111,0.2)] transition hover:bg-[#342488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-md bg-[#24186f] px-4 py-2.5 text-sm font-bold text-white shadow-none transition hover:bg-[#342488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
                   href="#zona-anak"
                 >
                   Mulai dari Zona Anak
@@ -57,7 +57,7 @@ export default async function PeduliPage() {
               </div>
             </div>
 
-            <aside className="rounded-md border border-white/20 bg-[#24186f] p-5 text-white shadow-[0_24px_54px_rgba(36,24,111,0.22)] sm:p-6">
+            <aside className="rounded-md border border-white/20 bg-[#24186f] p-5 text-white shadow-none sm:p-6">
               <div className="rounded-md bg-white p-3">
                 <Image
                   alt="Logo Kampung Herbal Harmony Berua"
@@ -103,7 +103,7 @@ export default async function PeduliPage() {
 
       <section className="py-8">
         <Container>
-          <div className="grid gap-4 rounded-md border border-[#24186f]/12 bg-white p-5 shadow-[0_16px_36px_rgba(16,18,42,0.08)] sm:grid-cols-[auto_1fr] sm:p-6">
+          <div className="grid gap-4 rounded-md border border-[#24186f]/12 bg-white p-5 shadow-none sm:grid-cols-[auto_1fr] sm:p-6">
             <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[#fff4d6] text-[#24186f]">
               <HeartHandshake aria-hidden="true" className="h-6 w-6" />
             </div>
@@ -137,7 +137,7 @@ export default async function PeduliPage() {
             <div className="grid gap-3 sm:grid-cols-3">
               {zones.map((zone) => (
                 <a
-                  className="rounded-md border border-[#24186f]/12 bg-white p-4 text-sm font-bold text-[#24186f] shadow-sm transition hover:border-[#24186f]/30 hover:bg-[#faf8ed] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
+                  className="rounded-md border border-[#24186f]/12 bg-white p-4 text-sm font-bold text-[#24186f] shadow-none transition hover:border-[#24186f]/30 hover:bg-[#faf8ed] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
                   href={`#zona-${zone.id}`}
                   key={zone.id}
                 >

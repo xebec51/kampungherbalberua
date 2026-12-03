@@ -83,7 +83,7 @@ export function AdminFilterBar({
   }
 
   return (
-    <div className="rounded-[var(--radius-card)] border border-admin-rail/12 bg-white p-4 shadow-[var(--shadow-soft)]">
+    <div className="rounded-[var(--radius-card)] border border-admin-rail/12 bg-white p-4 shadow-none">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm leading-6 text-herbal-muted" aria-live="polite">
           {resultSummary}
@@ -128,7 +128,7 @@ export function AdminFilterBar({
         >
           <form
             className={cn(
-              "w-full max-w-3xl rounded-md bg-white p-5 shadow-[0_22px_70px_rgba(12,62,34,0.24)] sm:p-6",
+              "w-full max-w-3xl rounded-md bg-white p-5 shadow-none sm:p-6",
               className,
             )}
             method="get"

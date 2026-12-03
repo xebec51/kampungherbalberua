@@ -59,10 +59,10 @@ export function ProgramCard({ program }: ProgramCardProps) {
             <span>Progres</span>
             <span>{hasProgress ? `${program.progress}%` : "Pendataan"}</span>
           </div>
-          <div className="mt-2 h-2 overflow-hidden rounded-full bg-herbal-soft shadow-inner">
+          <div className="mt-2 h-2 overflow-hidden rounded-full bg-herbal-soft shadow-none">
             <span
               aria-hidden="true"
-              className="block h-full rounded-full bg-gradient-to-r from-herbal-green to-herbal-clay"
+              className="block h-full rounded-full bg-herbal-green"
               style={{ width: `${progress}%` }}
             />
           </div>

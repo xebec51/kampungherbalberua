@@ -271,7 +271,7 @@ export function AutoCarousel({
       >
         <button
           aria-label="Geser kartu ke kiri"
-          className="pointer-events-auto inline-flex h-11 w-11 -translate-x-1/2 items-center justify-center rounded-full border border-white/70 bg-white/92 text-herbal-deep shadow-[0_14px_34px_rgba(17,27,21,0.16)] backdrop-blur transition hover:-translate-x-[55%] hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown sm:h-11 sm:w-11"
+          className="pointer-events-auto inline-flex h-11 w-11 -translate-x-1/2 items-center justify-center rounded-full border border-white/70 bg-white text-herbal-deep shadow-none  transition hover:-translate-x-[55%] hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown sm:h-11 sm:w-11"
           onClick={() => scrollByItem(-1)}
           type="button"
         >
@@ -293,7 +293,7 @@ export function AutoCarousel({
         </button>
         <button
           aria-label="Geser kartu ke kanan"
-          className="pointer-events-auto inline-flex h-11 w-11 translate-x-1/2 items-center justify-center rounded-full border border-white/20 bg-herbal-green/96 text-white shadow-[0_14px_34px_rgba(17,27,21,0.2)] backdrop-blur transition hover:translate-x-[55%] hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown sm:h-11 sm:w-11"
+          className="pointer-events-auto inline-flex h-11 w-11 translate-x-1/2 items-center justify-center rounded-full border border-white/20 bg-herbal-green text-white shadow-none  transition hover:translate-x-[55%] hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown sm:h-11 sm:w-11"
           onClick={() => scrollByItem(1)}
           type="button"
         >

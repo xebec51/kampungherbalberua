@@ -12,7 +12,7 @@ export async function PlantQrPanel({ plant }: PlantQrPanelProps) {
   const svg = await createPlantQrSvg(plant.qr_key);
 
   return (
-    <section className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-sm">
+    <section className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
       <div className="grid gap-5 lg:grid-cols-[14rem_1fr] lg:items-start">
         <div
           aria-label={`Pratinjau QR untuk ${plant.local_name}`}

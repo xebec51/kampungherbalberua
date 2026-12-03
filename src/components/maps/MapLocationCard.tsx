@@ -4,7 +4,7 @@ export function MapLocationCard() {
   return (
     <section
       aria-labelledby="map-location-title"
-      className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-[var(--shadow-soft)] sm:p-6"
+      className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-none sm:p-6"
     >
       <p className="text-xs font-bold uppercase tracking-[0.16em] text-herbal-brown">
         Lokasi kompleks
@@ -24,7 +24,7 @@ export function MapLocationCard() {
       </address>
       <div className="mt-6 flex flex-col gap-3 sm:flex-row">
         <a
-          className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-gold px-5 py-2.5 text-sm font-bold text-herbal-ink shadow-[0_12px_28px_rgba(7,25,15,0.16)] transition hover:-translate-y-0.5 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-gold"
+          className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-gold px-5 py-2.5 text-sm font-bold text-herbal-ink shadow-none transition hover:-translate-y-0.5 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-gold"
           href={communityMapConfig.googleMapsUrl}
           rel="noopener noreferrer"
           target="_blank"

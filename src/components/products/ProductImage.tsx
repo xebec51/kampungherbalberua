@@ -36,7 +36,7 @@ export function ProductImage({
       className={cn(
         "public-card-media relative overflow-hidden bg-herbal-mist",
         size === "detail"
-          ? "aspect-[4/3] rounded-[var(--radius-card)] border border-herbal-green/10 shadow-[var(--shadow-soft)]"
+          ? "aspect-[4/3] rounded-[var(--radius-card)] border border-herbal-green/10 shadow-none"
           : "aspect-[16/10]",
         className,
       )}

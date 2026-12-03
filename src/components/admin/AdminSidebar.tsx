@@ -69,7 +69,7 @@ export function AdminSidebar({ displayName, role }: AdminSidebarProps) {
 
   return (
     <>
-      <div className="flex items-center justify-between gap-3 rounded-[var(--radius-card)] bg-admin-rail p-4 shadow-[var(--shadow-soft)] lg:hidden">
+      <div className="flex items-center justify-between gap-3 rounded-[var(--radius-card)] bg-admin-rail p-4 shadow-none lg:hidden">
         <Logo className="min-w-0 shrink" compact tone="solid" />
         <button
           aria-controls="admin-nav-drawer"
@@ -84,7 +84,7 @@ export function AdminSidebar({ displayName, role }: AdminSidebarProps) {
       </div>
 
       <aside className="hidden lg:block lg:h-fit">
-        <div className="overflow-hidden rounded-[var(--radius-card)] bg-admin-rail shadow-[var(--shadow-soft)]">
+        <div className="overflow-hidden rounded-[var(--radius-card)] bg-admin-rail shadow-none">
           <AdminNavContent
             displayName={displayName}
             pathname={pathname ?? ""}
@@ -106,7 +106,7 @@ export function AdminSidebar({ displayName, role }: AdminSidebarProps) {
           className="flex h-full w-full justify-start"
           onClick={handleBackdropClick}
         >
-          <div className="h-full w-[85vw] max-w-xs overflow-y-auto bg-admin-rail p-5 shadow-[var(--shadow-lift)]">
+          <div className="h-full w-[85vw] max-w-xs overflow-y-auto bg-admin-rail p-5 shadow-none">
             <div className="flex items-center justify-between gap-3">
               <Logo className="min-w-0 shrink" compact tone="solid" />
               <button

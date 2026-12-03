@@ -159,7 +159,7 @@ export default async function AdminSuggestionsPage({
         <div className="grid gap-4">
           {pageSuggestions.map((suggestion) => (
             <article
-              className="grid gap-3 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)]"
+              className="grid gap-3 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none"
               key={suggestion.id}
             >
               <div className="flex flex-wrap items-center gap-2">

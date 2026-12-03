@@ -21,7 +21,7 @@ const TRANSITION = { duration: 0.25, ease: [0.22, 1, 0.36, 1] as const };
 /**
  * Adds a subtle hover-lift + scale to a card or button. Only handles the
  * motion (transform) part — pair it with the site's existing shadow/border
- * classes (e.g. `shadow-[var(--shadow-soft)]` -> `hover:shadow-[var(--shadow-lift)]`,
+ * classes (e.g. `shadow-none` -> `hover:shadow-none`,
  * as `BrandCard`/`.public-card` already do) rather than baking shadow
  * styling in here, so it composes cleanly with existing card components.
  *
@@ -37,7 +37,7 @@ const TRANSITION = { duration: 0.25, ease: [0.22, 1, 0.36, 1] as const };
  *
  * Usage:
  * ```tsx
- * <HoverCard as="article" className="rounded-[var(--radius-card)] shadow-[var(--shadow-soft)] transition-shadow hover:shadow-[var(--shadow-lift)]">
+ * <HoverCard as="article" className="rounded-[var(--radius-card)] shadow-none transition-shadow hover:shadow-none">
  *   ...card content...
  * </HoverCard>
  * ```

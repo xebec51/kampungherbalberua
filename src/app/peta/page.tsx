@@ -71,7 +71,7 @@ export default async function MapPage() {
                   >
                     <HoverCard
                       as="div"
-                      className="public-card h-full rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-[var(--shadow-soft)] sm:p-5"
+                      className="public-card h-full rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5"
                     >
                       <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-herbal-brown sm:text-xs">
                         Zona kesehatan

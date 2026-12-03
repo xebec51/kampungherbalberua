@@ -3,41 +3,40 @@
 @theme {
   --color-herbal-green: #0c3e22;
   --color-herbal-deep: #082719;
-  --color-herbal-soft: #e8f2df;
+  --color-herbal-soft: #eef1e9;
   --color-herbal-brown: #7c592d;
-  --color-herbal-cream: #f5f1dd;
+  --color-herbal-cream: #faf9f5;
   --color-herbal-white: #ffffff;
-  --color-herbal-ink: #07190f;
-  --color-herbal-muted: #536154;
+  --color-herbal-ink: #1c2a20;
+  --color-herbal-muted: #656d64;
   --color-herbal-sage: #89bb5e;
   --color-herbal-clay: #7c592d;
-  --color-herbal-mist: #f9f7ed;
+  --color-herbal-mist: #f2f1eb;
   --color-herbal-gold: #e5ba21;
   --color-herbal-danger: #a3352b;
 
-  /* Admin dashboard surface -- reuses the existing dark brand greens for the
-     nav rail instead of a bolted-on generic admin palette; admin-canvas is
-     the one genuinely new value, sitting between herbal-cream and herbal-soft
-     so the admin workspace reads as distinct without leaving the brand family. */
-  --color-admin-canvas: #eef0e6;
+  --color-admin-canvas: #f7f8f6;
   --color-admin-rail: #082719;
   --color-admin-rail-active: #0c3e22;
   --color-admin-accent: #e5ba21;
 }
 
 :root {
-  --background: #f5f1dd;
-  --foreground: #07190f;
+  --background: #faf9f5;
+  --foreground: #1c2a20;
   --font-sans: var(--font-poppins), Arial, Helvetica, sans-serif;
   --brand-green: #0c3e22;
   --brand-leaf: #89bb5e;
   --brand-cream: #f5f1dd;
   --brand-gold: #e5ba21;
   --brand-earth: #7c592d;
-    --radius-card: 0.5rem;
-    --radius-panel: 0.75rem;
-  --shadow-soft: 0 18px 50px rgba(7, 25, 15, 0.08);
-  --shadow-lift: 0 26px 70px rgba(7, 25, 15, 0.14);
+  --text-secondary: #505b51;
+  --border-subtle: #d9ded4;
+  --border-control: #929c8d;
+  --radius-card: 0.5rem;
+  --radius-panel: 0.75rem;
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-lift: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
 
 * {
@@ -103,25 +102,11 @@ textarea {
 }
 
 .brand-surface {
-  background:
-    radial-gradient(circle at top right, rgba(137, 187, 94, 0.18), transparent 26rem),
-    linear-gradient(180deg, #ffffff 0%, #f9f7ed 100%);
+  background: var(--background);
 }
 
 .brand-pattern {
   position: relative;
-}
-
-.brand-pattern::before {
-  background-image:
-    radial-gradient(circle at 16px 16px, rgba(137, 187, 94, 0.18) 0 2px, transparent 3px),
-    radial-gradient(circle at 44px 36px, rgba(12, 62, 34, 0.1) 0 2px, transparent 3px);
-  background-size: 64px 64px;
-  content: "";
-  inset: 0;
-  opacity: 0.45;
-  pointer-events: none;
-  position: absolute;
 }
 
 .reveal {
@@ -143,44 +128,10 @@ textarea {
     box-shadow 320ms ease;
 }
 
-.public-card::before {
-  background: linear-gradient(90deg, #0c3e22, #89bb5e, #e5ba21);
-  content: "";
-  height: 3px;
-  inset: 0 0 auto;
-  opacity: 0;
-  position: absolute;
-  transition: opacity 320ms ease;
-  z-index: 1;
-}
-
 .public-card:hover,
 .public-card:focus-within {
   border-color: rgba(12, 62, 34, 0.28);
-  box-shadow: var(--shadow-lift);
-}
-
-.public-card:hover::before,
-.public-card:focus-within::before {
-  opacity: 1;
-}
-
-.public-card-media::after {
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.14), transparent 44%),
-    linear-gradient(135deg, transparent 0 38%, rgba(255, 255, 255, 0.16) 45%, transparent 54%);
-  content: "";
-  inset: 0;
-  opacity: 0.56;
-  pointer-events: none;
-  position: absolute;
-  transition: opacity 320ms ease;
-  z-index: 1;
-}
-
-.public-card:hover .public-card-media::after,
-.public-card:focus-within .public-card-media::after {
-  opacity: 0.86;
+  box-shadow: none;
 }
 
 .carousel-card {
@@ -204,22 +155,6 @@ textarea {
 
 .navigation-dropdown-menu {
   animation: navigation-dropdown-in 160ms ease-out both;
-}
-
-.image-placeholder::before {
-  background: linear-gradient(
-    118deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.55) 42%,
-    transparent 66%
-  );
-  content: "";
-  inset: -35% 18% auto auto;
-  height: 120%;
-  position: absolute;
-  transform: rotate(12deg);
-  width: 34%;
-  z-index: 0;
 }
 
 @keyframes carousel-card-in {

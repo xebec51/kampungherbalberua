@@ -21,7 +21,7 @@ export function StaticPageQrPanel({
   targetUrl,
 }: StaticPageQrPanelProps) {
   return (
-    <section className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-sm">
+    <section className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
       <div className="grid gap-5 lg:grid-cols-[14rem_1fr] lg:items-start">
         <div
           aria-label={previewLabel}

@@ -70,7 +70,7 @@ export default async function HealthConditionDetailPage({
         />
         <Reveal>
           <div className="mt-8 grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
-            <div className="flex items-center justify-center rounded-[var(--radius-card)] border border-herbal-green/10 bg-herbal-soft p-10 shadow-[var(--shadow-soft)]">
+            <div className="flex items-center justify-center rounded-[var(--radius-card)] border border-herbal-green/10 bg-herbal-soft p-10 shadow-none">
               <HealthConditionIcon
                 className="h-24 w-24 text-herbal-green sm:h-32 sm:w-32"
                 slug={healthCondition.slug}

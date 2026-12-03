@@ -46,7 +46,7 @@ export function PeduliGuidanceCard({
       className="group block h-full rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#24186f]"
       href={`/peduli/${guidance.slug}`}
     >
-      <article className="flex h-full flex-col rounded-md border border-[#24186f]/12 bg-white p-4 shadow-[0_16px_38px_rgba(16,18,42,0.08)] transition duration-200 group-hover:-translate-y-0.5 group-hover:border-[#24186f]/30 group-hover:shadow-[0_22px_48px_rgba(16,18,42,0.13)] sm:p-5">
+      <article className="flex h-full flex-col rounded-md border border-[#24186f]/12 bg-white p-4 shadow-none transition duration-200 group-hover:-translate-y-0.5 group-hover:border-[#24186f]/30 group-hover:shadow-none sm:p-5">
         <div
           className={cn(
             "flex h-12 w-12 items-center justify-center rounded-md",

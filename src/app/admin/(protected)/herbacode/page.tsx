@@ -176,7 +176,7 @@ export default async function HerbaCodeAdminPage({
         />
       ) : null}
 
-      <section className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)]">
+      <section className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none">
         <h2 className="text-lg font-bold text-herbal-ink">Riwayat perubahan</h2>
         {historyResult.error ? (
           <p className="mt-3 text-sm text-herbal-muted">{historyResult.error}</p>
@@ -219,7 +219,7 @@ function HerbaCodeEntryCard({
   entry: HerbaCodeAdminEntry;
 }) {
   return (
-    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-[var(--shadow-soft)] sm:p-5">
+    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5">
       <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
         <div className="min-w-0">
           <AdminStatusBadge

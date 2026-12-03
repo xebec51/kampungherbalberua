@@ -19,7 +19,7 @@ export function InteractiveMap() {
   return (
     <section
       aria-labelledby="interactive-map-title"
-      className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-[var(--shadow-soft)] sm:p-6"
+      className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-none sm:p-6"
     >
       <p className="text-xs font-bold uppercase tracking-[0.16em] text-herbal-brown">
         Peta interaktif
@@ -40,7 +40,7 @@ export function InteractiveMap() {
           <MapControls showLocate showZoom />
           <MapMarker latitude={complexCoordinates[1]} longitude={complexCoordinates[0]}>
             <MarkerContent>
-              <div className="h-4 w-4 rounded-full border-2 border-white bg-herbal-green shadow-lg" />
+              <div className="h-4 w-4 rounded-full border-2 border-white bg-herbal-green shadow-none" />
             </MarkerContent>
             <MarkerPopup>
               <p className="text-sm font-bold text-herbal-ink">

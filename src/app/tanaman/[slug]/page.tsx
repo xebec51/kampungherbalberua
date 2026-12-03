@@ -181,7 +181,7 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
           ]}
         />
 
-        <div className="mt-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)] sm:p-7">
+        <div className="mt-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7">
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-start">
             <Reveal className="min-w-0">
             <div className="flex flex-wrap gap-2">
@@ -314,7 +314,7 @@ function CatalogPlantDetail({
           ]}
         />
 
-        <div className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)] sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-start">
+        <div className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-start">
           <div className="min-w-0">
             <div className="flex flex-wrap gap-2">
               <StatusBadge tone="green">Katalog tanaman</StatusBadge>
@@ -405,7 +405,7 @@ function PosterPlantDetail({
           ]}
         />
 
-        <div className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)] sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-start">
+        <div className="mt-8 grid gap-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.78fr)] lg:items-start">
           <div className="min-w-0">
             <div className="flex flex-wrap gap-2">
               <StatusBadge tone="green">Katalog Harmony</StatusBadge>
@@ -570,7 +570,7 @@ function BenefitsByZone({ entries }: { entries: HerbaCodePlantZoneEntry[] }) {
       <div className="mt-4 grid gap-5">
         {entriesWithBenefits.map((entry) => (
           <section
-            className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)]"
+            className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none"
             key={entry.id}
           >
             <h3 className="text-base font-bold text-herbal-ink">

@@ -65,7 +65,7 @@ export function Header() {
         "inset-x-0 top-0 z-50 transition-[background-color,border-color,box-shadow] duration-300",
         isHome ? "fixed" : "sticky",
         solid
-          ? "border-b border-white/10 bg-herbal-green/96 text-white shadow-[0_16px_42px_rgba(7,25,15,0.2)] backdrop-blur"
+          ? "border-b border-white/10 bg-herbal-green text-white shadow-none "
           : "border-b border-transparent bg-transparent text-white",
       )}
     >

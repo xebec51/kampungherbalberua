@@ -32,7 +32,7 @@ export default async function AdminLoginPage({
   return (
     <main className="brand-pattern min-h-screen bg-admin-canvas py-12 sm:py-16" id="konten-utama">
       <Container className="max-w-xl">
-        <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-6 shadow-[var(--shadow-soft)] sm:p-8">
+        <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-6 shadow-none sm:p-8">
           <Logo className="mb-7" />
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-herbal-brown">
             Admin

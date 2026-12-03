@@ -12,7 +12,7 @@ export function AgeDistributionMapSection() {
       className="mt-12 scroll-mt-28 sm:scroll-mt-32"
       id="peta-kelompok-usia"
     >
-      <div className="overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-4 shadow-[var(--shadow-soft)] ring-1 ring-white/70 sm:p-6 lg:p-7">
+      <div className="overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-4 shadow-none  sm:p-6 lg:p-7">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between">
           <div className="max-w-3xl">
             <span className="inline-flex rounded-full border border-[#0A2D78]/20 bg-[#EAF0FF] px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#0A2D78]">
@@ -35,7 +35,7 @@ export function AgeDistributionMapSection() {
             </p>
           </div>
 
-          <div className="w-fit rounded-md bg-[#0A2D78] px-4 py-3 text-sm font-bold leading-6 text-white shadow-[0_12px_28px_rgba(10,45,120,0.16)]">
+          <div className="w-fit rounded-md bg-[#0A2D78] px-4 py-3 text-sm font-bold leading-6 text-white shadow-none">
             {config.sourceLabel}
           </div>
         </div>

@@ -14,7 +14,7 @@ export function HealthConditionCard({ healthCondition }: HealthConditionCardProp
       className="block h-full rounded-[var(--radius-card)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-brown"
       href={`/penyakit/${healthCondition.slug}`}
     >
-      <PublicCard className="transition duration-200 hover:border-herbal-green/25 hover:shadow-[0_18px_40px_rgba(17,27,21,0.12)]">
+      <PublicCard className="transition duration-200 hover:border-herbal-green/25 hover:shadow-none">
         <div className="flex h-24 items-center justify-center bg-herbal-soft sm:h-32">
           <HealthConditionIcon
             className="h-9 w-9 text-herbal-green sm:h-12 sm:w-12"

@@ -60,7 +60,7 @@ export async function HerbaCodeSection() {
 
 function Metric({ label, value }: { label: string; value: number }) {
   return (
-    <div className="h-full rounded-2xl border border-white/12 bg-white/[0.09] p-3 shadow-sm backdrop-blur sm:p-5">
+    <div className="h-full rounded-2xl border border-white/12 bg-white/[0.09] p-3 shadow-none  sm:p-5">
       <dd className="text-2xl font-bold tracking-[-0.03em] text-herbal-gold sm:text-4xl">
         {value}
       </dd>

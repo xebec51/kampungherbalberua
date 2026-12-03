@@ -53,10 +53,10 @@ export function QuickAccessSection() {
           {quickLinks.map((item) => (
             <StaggerItem key={item.href}>
               <Link
-                className="group relative flex h-full min-h-28 items-start gap-4 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white/92 p-4 shadow-sm transition hover:-translate-y-1 hover:border-herbal-green/25 hover:bg-herbal-soft/70 hover:shadow-[var(--shadow-soft)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown min-[360px]:block min-[360px]:min-h-40 sm:min-h-48 sm:p-5"
+                className="group relative flex h-full min-h-28 items-start gap-4 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none transition hover:-translate-y-1 hover:border-herbal-green/25 hover:bg-herbal-soft/70 hover:shadow-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown min-[360px]:block min-[360px]:min-h-40 sm:min-h-48 sm:p-5"
                 href={item.href}
               >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-herbal-green text-white shadow-[0_10px_24px_rgba(12,62,34,0.2)] sm:h-12 sm:w-12">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-herbal-green text-white shadow-none sm:h-12 sm:w-12">
                   <item.icon aria-hidden="true" className="h-5 w-5 sm:h-6 sm:w-6" />
                 </span>
                 <span className="min-w-0 flex-1 min-[360px]:mt-4 min-[360px]:block sm:mt-5">

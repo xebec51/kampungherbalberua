@@ -70,7 +70,7 @@ export function PartnerLogos({
       {partnerLogos.map((partner) => (
         <div
           className={cn(
-            "flex items-center justify-center rounded-md border border-herbal-green/15 bg-white shadow-sm",
+            "flex items-center justify-center rounded-md border border-herbal-green/15 bg-white shadow-none",
             singleRow ? "h-11 px-1 sm:h-12 sm:px-1.5" : "px-4",
             !singleRow && (compact ? "h-14" : "h-20"),
             itemClassName,

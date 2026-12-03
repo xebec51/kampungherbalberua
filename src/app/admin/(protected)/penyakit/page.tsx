@@ -153,7 +153,7 @@ function HealthConditionAdminCard({
   healthCondition,
 }: HealthConditionAdminCardProps) {
   return (
-    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-[var(--shadow-soft)] sm:p-5">
+    <article className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5">
       <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
         <div className="min-w-0">
           <p className="text-xs font-semibold uppercase tracking-[0.1em] text-herbal-muted">

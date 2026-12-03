@@ -181,7 +181,7 @@ export function NavigationDropdown({
       {open ? (
         <div
           aria-label={`Submenu ${item.label}`}
-          className="navigation-dropdown-menu absolute left-1/2 top-[calc(100%+0.55rem)] z-50 w-64 max-w-[calc(100vw-2rem)] -translate-x-1/2 rounded-xl border border-herbal-green/15 bg-white p-2 text-herbal-ink shadow-[0_20px_55px_rgba(17,27,21,0.18)]"
+          className="navigation-dropdown-menu absolute left-1/2 top-[calc(100%+0.55rem)] z-50 w-64 max-w-[calc(100vw-2rem)] -translate-x-1/2 rounded-xl border border-herbal-green/15 bg-white p-2 text-herbal-ink shadow-none"
           id={menuId}
           role="menu"
         >

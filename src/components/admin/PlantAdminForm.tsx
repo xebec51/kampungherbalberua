@@ -230,7 +230,7 @@ export function PlantAdminForm({
       {!disabled ? (
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <button
-            className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex min-h-11 items-center justify-center rounded-md bg-herbal-green px-5 py-2.5 text-sm font-semibold text-white shadow-none transition hover:bg-herbal-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             type="submit"
           >
             {mode === "create" ? "Simpan tanaman" : "Simpan perubahan"}

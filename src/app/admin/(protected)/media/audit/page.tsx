@@ -66,7 +66,7 @@ export default async function AdminMediaAuditPage() {
             <MetricCard icon={Eye} label="Needs review" value={audit.needsReview} />
           </section>
 
-          <section className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-sm">
+          <section className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
               <h3 className="text-lg font-bold text-herbal-ink">
                 Penggunaan ulang berlebihan
@@ -124,7 +124,7 @@ function MetricCard({
   value: number;
 }) {
   return (
-    <article className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-sm">
+    <article className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
       <div className="flex items-center gap-3">
         <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-admin-canvas text-admin-rail-active">
           <Icon aria-hidden="true" className="h-4 w-4" />

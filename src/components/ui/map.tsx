@@ -607,7 +607,7 @@ function MarkerContent({ children, className }: MarkerContentProps) {
 
 function DefaultMarkerIcon() {
   return (
-    <div className="relative h-4 w-4 rounded-full border-2 border-white bg-blue-500 shadow-lg" />
+    <div className="relative h-4 w-4 rounded-full border-2 border-white bg-blue-500 shadow-none" />
   );
 }
 
@@ -681,7 +681,7 @@ function MarkerPopup({
   return createPortal(
     <div
       className={cn(
-        "bg-white text-herbal-ink relative max-w-62 rounded-md border p-3 shadow-md",
+        "bg-white text-herbal-ink relative max-w-62 rounded-md border p-3 shadow-none",
         "animate-in fade-in-0 zoom-in-95 duration-200 ease-out",
         className,
       )}
@@ -753,7 +753,7 @@ function MarkerTooltip({
   return createPortal(
     <div
       className={cn(
-        "bg-foreground text-background pointer-events-none rounded-md px-2 py-1 text-xs text-balance shadow-md",
+        "bg-foreground text-background pointer-events-none rounded-md px-2 py-1 text-xs text-balance shadow-none",
         "animate-in fade-in-0 zoom-in-95 duration-200 ease-out",
         className,
       )}
@@ -823,7 +823,7 @@ const positionClasses = {
 
 function ControlGroup({ children }: { children: React.ReactNode }) {
   return (
-    <div className="border-herbal-green/15 bg-background [&>button:not(:last-child)]:border-herbal-green/15 flex flex-col overflow-hidden rounded-md border shadow-sm [&>button:not(:last-child)]:border-b">
+    <div className="border-herbal-green/15 bg-background [&>button:not(:last-child)]:border-herbal-green/15 flex flex-col overflow-hidden rounded-md border shadow-none [&>button:not(:last-child)]:border-b">
       {children}
     </div>
   );
@@ -1092,7 +1092,7 @@ function MapPopup({
   return createPortal(
     <div
       className={cn(
-        "bg-white text-herbal-ink relative max-w-62 rounded-md border p-3 shadow-md",
+        "bg-white text-herbal-ink relative max-w-62 rounded-md border p-3 shadow-none",
         "animate-in fade-in-0 zoom-in-95 duration-200 ease-out",
         className,
       )}

@@ -64,7 +64,7 @@ export function SafeImage({
     <figure>
       <div
         className={cn(
-          "public-card-media relative isolate aspect-[4/3] w-full overflow-hidden rounded-md border border-herbal-green/12 bg-herbal-soft shadow-sm",
+          "public-card-media relative isolate aspect-[4/3] w-full overflow-hidden rounded-md border border-herbal-green/12 bg-herbal-soft shadow-none",
           className,
         )}
       >
@@ -85,7 +85,7 @@ export function SafeImage({
           src={resolvedSrc}
         />
         {labelIllustration ? (
-          <span className="absolute left-3 top-3 z-10 rounded-full border border-white/70 bg-white/90 px-3 py-1 text-xs font-bold text-herbal-deep shadow-sm backdrop-blur">
+          <span className="absolute left-3 top-3 z-10 rounded-full border border-white/70 bg-white/90 px-3 py-1 text-xs font-bold text-herbal-deep shadow-none ">
             {illustrationLabel}
           </span>
         ) : null}

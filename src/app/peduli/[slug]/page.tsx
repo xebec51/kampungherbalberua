@@ -78,7 +78,7 @@ function DetailSection({
   }[tone];
 
   return (
-    <section className={cn("rounded-md border p-5 shadow-sm", toneClass)}>
+    <section className={cn("rounded-md border p-5 shadow-none", toneClass)}>
       <div className="flex items-center gap-3">
         <span className="flex h-10 w-10 items-center justify-center rounded-md bg-[#f3f0df] text-[#24186f]">
           {icon}
@@ -131,7 +131,7 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
 
           <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start">
             <div>
-              <header className="rounded-md border border-[#24186f]/12 bg-white p-5 shadow-[0_18px_44px_rgba(16,18,42,0.08)] sm:p-7">
+              <header className="rounded-md border border-[#24186f]/12 bg-white p-5 shadow-none sm:p-7">
                 <p className="text-sm font-bold uppercase tracking-[0.16em] text-[#7c592d]">
                   {zone?.title ?? "PEDULI"}
                 </p>
@@ -159,7 +159,7 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
                 </div>
               </header>
 
-              <section className="mt-8 rounded-md border border-[#24186f]/12 bg-white p-5 shadow-sm sm:p-6">
+              <section className="mt-8 rounded-md border border-[#24186f]/12 bg-white p-5 shadow-none sm:p-6">
                 <div className="flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-md bg-[#f3f0df] text-[#24186f]">
                     <BookOpen aria-hidden="true" className="h-5 w-5" />
@@ -229,7 +229,7 @@ export default async function PeduliDetailPage({ params }: PeduliDetailPageProps
             </div>
 
             <aside className="lg:sticky lg:top-24">
-              <div className="rounded-md border border-[#24186f]/12 bg-white p-4 shadow-[0_16px_36px_rgba(16,18,42,0.08)]">
+              <div className="rounded-md border border-[#24186f]/12 bg-white p-4 shadow-none">
                 <Link
                   className="inline-flex items-center gap-2 text-sm font-bold text-[#24186f] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#24186f]"
                   href="/peduli"

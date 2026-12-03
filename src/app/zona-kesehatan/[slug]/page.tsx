@@ -95,7 +95,7 @@ export default async function HealthZoneDetailPage({
           ]}
         />
 
-        <div className="mt-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-[var(--shadow-soft)] sm:p-7">
+        <div className="mt-8 rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-7">
           <Reveal>
             <div className="flex flex-wrap gap-2">
               <StatusBadge tone="green">Zona HerbaCode</StatusBadge>

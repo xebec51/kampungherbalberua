@@ -10,7 +10,7 @@ type BrandButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
 
 const variants = {
   primary:
-    "border-herbal-gold bg-herbal-gold text-herbal-ink shadow-[0_14px_30px_rgba(17,27,21,0.16)] hover:bg-white",
+    "border-herbal-green bg-herbal-green text-white hover:bg-herbal-deep",
   secondary:
     "border-herbal-green/24 bg-white text-herbal-green hover:bg-herbal-soft",
   ghost:

@@ -5,7 +5,7 @@ export function MapLegend() {
   return (
     <section
       aria-labelledby="map-legend-title"
-      className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-[var(--shadow-soft)] sm:p-6"
+      className="rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-5 shadow-none sm:p-6"
     >
       <p className="text-xs font-bold uppercase tracking-[0.16em] text-herbal-brown">
         Legenda peta

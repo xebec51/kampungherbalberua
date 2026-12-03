@@ -32,7 +32,7 @@ export function CommunityMapPlaceholder({
     <section
       aria-labelledby={compact ? "home-map-preview-title" : "community-map-title"}
       className={cn(
-        "rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-4 shadow-[var(--shadow-soft)] sm:p-5",
+        "rounded-[var(--radius-card)] border border-herbal-green/12 bg-white p-4 shadow-none sm:p-5",
       )}
     >
       <span className="inline-flex rounded-full border border-herbal-brown/30 bg-[#F5E9DF] px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">

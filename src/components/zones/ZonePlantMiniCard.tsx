@@ -20,7 +20,7 @@ export function ZonePlantMiniCard({
 
   return (
     <Link
-      className="group/card grid h-full grid-cols-1 overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/10 bg-white shadow-[var(--shadow-soft)] transition duration-200 hover:-translate-y-0.5 hover:border-herbal-green/35 hover:shadow-[var(--shadow-lift)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+      className="group/card grid h-full grid-cols-1 overflow-hidden rounded-[var(--radius-card)] border border-herbal-green/10 bg-white shadow-none transition duration-200 hover:-translate-y-0.5 hover:border-herbal-green/35 hover:shadow-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
       data-zone-plant-card
       href={`/tanaman/${slug}`}
     >

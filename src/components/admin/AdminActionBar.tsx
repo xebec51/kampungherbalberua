@@ -15,7 +15,7 @@ const variantClass: Record<AdminActionVariant, string> = {
   danger:
     "bg-herbal-danger text-white hover:bg-[#872a22] focus-visible:outline-herbal-danger",
   primary:
-    "bg-herbal-green text-white shadow-sm hover:bg-herbal-deep focus-visible:outline-herbal-brown",
+    "bg-herbal-green text-white shadow-none hover:bg-herbal-deep focus-visible:outline-herbal-brown",
   secondary:
     "border border-herbal-green bg-white text-herbal-green hover:bg-herbal-soft focus-visible:outline-herbal-brown",
   // Distinct from `danger`: reversible "needs attention" actions (e.g. the

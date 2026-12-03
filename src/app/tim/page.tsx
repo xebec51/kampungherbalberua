@@ -35,7 +35,7 @@ export default function TeamPage() {
             <StaggerItem key={member.id}>
               <HoverCard
                 as="article"
-                className="flex h-full overflow-hidden rounded-md border border-herbal-green/10 bg-white shadow-sm"
+                className="flex h-full overflow-hidden rounded-md border border-herbal-green/10 bg-white shadow-none"
               >
                 <TeamMemberPhoto
                   className="w-[40%] shrink-0 sm:w-[38%]"

@@ -17,7 +17,7 @@ export function ProfileSection() {
     <section className="home-section relative overflow-hidden bg-herbal-mist py-12 sm:py-16 lg:py-20">
       <Container className="relative grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-stretch">
         <Reveal>
-          <div className="flex h-full flex-col rounded-[var(--radius-panel)] bg-herbal-deep p-6 text-white shadow-[var(--shadow-soft)] sm:p-8 lg:p-10">
+          <div className="flex h-full flex-col rounded-[var(--radius-panel)] bg-herbal-deep p-6 text-white shadow-none sm:p-8 lg:p-10">
             <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-herbal-gold text-herbal-ink">
               <BadgeCheck aria-hidden="true" className="h-6 w-6" />
             </span>
@@ -43,7 +43,7 @@ export function ProfileSection() {
           <div className="grid h-full content-start gap-4">
             <dl className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2">
               {profilePoints.map((item) => (
-                <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-sm sm:p-5" key={item.label}>
+                <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-4 shadow-none sm:p-5" key={item.label}>
                   <dt className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
                     {item.label}
                   </dt>
@@ -53,7 +53,7 @@ export function ProfileSection() {
                 </div>
               ))}
             </dl>
-            <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-sm sm:p-6">
+            <div className="rounded-[var(--radius-card)] border border-herbal-green/10 bg-white p-5 shadow-none sm:p-6">
               <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-herbal-brown">
                 Kolaborasi Program
               </h3>
