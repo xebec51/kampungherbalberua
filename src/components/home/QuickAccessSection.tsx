@@ -34,7 +34,7 @@ const quickLinks = [
 
 export function QuickAccessSection() {
   return (
-    <section aria-labelledby="akses-cepat-title" className="home-section bg-herbal-cream py-14 sm:py-16">
+    <section aria-labelledby="akses-cepat-title" className="home-section bg-herbal-cream py-12 sm:py-16">
       <Container>
         <Reveal className="mb-5 flex flex-col gap-2 sm:mb-6 sm:flex-row sm:items-end sm:justify-between">
           <div>

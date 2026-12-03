@@ -42,7 +42,7 @@ export async function HerbaCodeSection() {
             </LinkButton>
           </div>
         </div>
-        <StaggerGroup as="dl" className="grid grid-cols-3 gap-2.5 sm:gap-4">
+        <StaggerGroup as="dl" className="grid grid-cols-3 gap-3 sm:gap-4">
           <StaggerItem>
             <Metric label="Zona" value={zones.length} />
           </StaggerItem>

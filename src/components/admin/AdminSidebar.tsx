@@ -111,7 +111,7 @@ export function AdminSidebar({ displayName, role }: AdminSidebarProps) {
               <Logo className="min-w-0 shrink" compact tone="solid" />
               <button
                 aria-label="Tutup menu"
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-white/25 text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-white/25 text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-admin-accent"
                 onClick={closeDrawer}
                 type="button"
               >

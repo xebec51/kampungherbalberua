@@ -37,7 +37,7 @@ export function PublicCard({ children, className }: PublicCardProps) {
 
 export function PublicCardBody({ children, className }: PublicCardBodyProps) {
   return (
-    <div className={cn("flex flex-1 flex-col p-3.5 sm:p-5", className)}>
+    <div className={cn("flex flex-1 flex-col p-4 sm:p-5", className)}>
       {children}
     </div>
   );

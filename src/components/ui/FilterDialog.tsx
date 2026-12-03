@@ -115,7 +115,7 @@ export function FilterDialog({
               </h2>
               <button
                 aria-label="Tutup filter"
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 text-xl font-bold leading-none text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 text-xl font-bold leading-none text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 onClick={closeDialog}
                 type="button"
               >

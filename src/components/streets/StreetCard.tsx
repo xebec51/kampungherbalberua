@@ -45,7 +45,7 @@ export function StreetCard({
             />
           </div>
         ) : null}
-        <div className={compact ? "flex flex-1 flex-col p-3 sm:p-4" : "flex flex-1 flex-col p-3.5 sm:p-5"}>
+        <div className={compact ? "flex flex-1 flex-col p-3 sm:p-4" : "flex flex-1 flex-col p-4 sm:p-5"}>
           <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-herbal-brown sm:text-xs">
             Jalan tematik
           </p>

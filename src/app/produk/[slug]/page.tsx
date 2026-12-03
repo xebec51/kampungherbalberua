@@ -149,7 +149,7 @@ type ProductInfoProps = {
 
 function ProductInfo({ label, value }: ProductInfoProps) {
   return (
-    <div className="rounded-md border border-herbal-green/10 bg-white p-3.5 shadow-sm sm:p-5">
+    <div className="rounded-md border border-herbal-green/10 bg-white p-4 shadow-sm sm:p-5">
       <dt className="text-xs font-semibold text-herbal-muted sm:text-sm">{label}</dt>
       <dd className="mt-1 line-clamp-2 text-sm font-bold text-herbal-ink sm:mt-2 sm:text-base">
         {value}

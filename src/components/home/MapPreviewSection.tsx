@@ -9,7 +9,7 @@ import { communityMapConfig } from "@/data/map-config";
 
 export function MapPreviewSection() {
   return (
-    <section className="home-section relative overflow-hidden bg-herbal-cream py-16 sm:py-20">
+    <section className="home-section relative overflow-hidden bg-herbal-cream py-12 sm:py-16 lg:py-20">
       <Container className="relative">
         <Reveal>
           <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">

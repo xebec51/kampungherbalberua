@@ -14,7 +14,7 @@ const profilePoints = [
 
 export function ProfileSection() {
   return (
-    <section className="home-section relative overflow-hidden bg-herbal-mist py-16 sm:py-20">
+    <section className="home-section relative overflow-hidden bg-herbal-mist py-12 sm:py-16 lg:py-20">
       <Container className="relative grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-stretch">
         <Reveal>
           <div className="flex h-full flex-col rounded-[var(--radius-panel)] bg-herbal-deep p-6 text-white shadow-[var(--shadow-soft)] sm:p-8 lg:p-10">

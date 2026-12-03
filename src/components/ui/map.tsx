@@ -846,7 +846,7 @@ function ControlButton({
       aria-label={label}
       type="button"
       className={cn(
-        "flex size-8 items-center justify-center transition-colors",
+        "flex size-11 items-center justify-center transition-colors",
         "first:rounded-t-md last:rounded-b-md",
         "hover:bg-herbal-soft",
         "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",

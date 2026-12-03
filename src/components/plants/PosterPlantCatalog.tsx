@@ -255,7 +255,7 @@ export function PosterPlantCatalog({
             >
               <button
                 aria-label="Halaman sebelumnya"
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 bg-white text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 bg-white text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white"
                 disabled={currentPage <= 1}
                 onClick={() => goToPage(currentPage - 1)}
                 type="button"
@@ -266,7 +266,7 @@ export function PosterPlantCatalog({
                 <button
                   aria-current={page === currentPage ? "page" : undefined}
                   className={cn(
-                    "inline-flex h-10 min-w-10 shrink-0 items-center justify-center rounded-md border px-2 text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
+                    "inline-flex h-11 min-w-11 shrink-0 items-center justify-center rounded-md border px-2 text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
                     page === currentPage
                       ? "border-herbal-green bg-herbal-green text-white"
                       : "border-herbal-green/20 bg-white text-herbal-green hover:bg-herbal-soft",
@@ -280,7 +280,7 @@ export function PosterPlantCatalog({
               ))}
               <button
                 aria-label="Halaman berikutnya"
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 bg-white text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-herbal-green/20 bg-white text-herbal-green transition hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-white"
                 disabled={currentPage >= totalPages}
                 onClick={() => goToPage(currentPage + 1)}
                 type="button"
