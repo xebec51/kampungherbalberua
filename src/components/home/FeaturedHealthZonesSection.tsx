@@ -19,9 +19,8 @@ export async function FeaturedHealthZonesSection() {
               description="Zona HerbaCode mengelompokkan tanaman berdasarkan tema kesehatan dan menyimpan manfaat sesuai zona masing-masing."
               eyebrow="Zona Kesehatan"
               title="Kenali tanaman menurut zona kesehatan"
-              tone="dark"
             />
-            <LinkButton className="w-full sm:w-auto" href="/zona-kesehatan" variant="gold">
+            <LinkButton className="w-full sm:w-auto" href="/zona-kesehatan" variant="secondary">
               Lihat Semua Zona
             </LinkButton>
           </div>

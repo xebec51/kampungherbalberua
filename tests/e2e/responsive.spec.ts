@@ -23,12 +23,12 @@ async function expectHomeResponsive(page: Page, viewportWidth: number) {
     page.getByRole("heading", { exact: true, name: "Kampung Herbal Harmony Berua" }),
   ).toBeVisible();
   await expect(page.getByRole("link", { name: "Jelajahi Tanaman" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Ke mana Anda ingin menuju?" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Pilih arah penjelajahan" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Peta Kompleks Kampung Herbal" })).toBeVisible();
   await expectNoHorizontalOverflow(page);
 
   const quickAccessTop = await page
-    .getByRole("heading", { name: "Ke mana Anda ingin menuju?" })
+    .getByRole("heading", { name: "Pilih arah penjelajahan" })
     .evaluate((element) => element.getBoundingClientRect().top + window.scrollY);
   const mapTop = await page
     .getByRole("heading", { name: "Peta Kompleks Kampung Herbal" })
@@ -36,9 +36,9 @@ async function expectHomeResponsive(page: Page, viewportWidth: number) {
   const pageHeight = await page.evaluate(() => document.documentElement.scrollHeight);
 
   expect(quickAccessTop).toBeLessThan(mapTop);
-  // The approved direction adds documentary photos and a team preview. Keep
-  // a content budget while allowing the richer composition (old budget: rails only).
-  expect(pageHeight).toBeLessThanOrEqual(viewportWidth < 768 ? 16000 : 13000);
+  // A+B adds a large specimen plate and full-width map; keep a bounded content
+  // budget rather than the compact horizontal-index budget of the rejected C.
+  expect(pageHeight).toBeLessThanOrEqual(viewportWidth < 768 ? 18000 : 14500);
 }
 
 for (const viewport of viewports) {

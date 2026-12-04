@@ -113,7 +113,8 @@ test("beranda menampilkan ringkasan HerbaCode tanpa placeholder publik", async (
   await expectNoPublicPlaceholderText(page);
   await expectNoHorizontalOverflow(page);
   await expectNoBrokenImages(page);
-  await expectPageHeightBelow(page, 11500);
+  // The approved A+B herbarium includes a featured specimen and a full map plate.
+  await expectPageHeightBelow(page, 14000);
 });
 
 test("desktop dan mobile navbar tetap accessible dengan struktur publik", async ({

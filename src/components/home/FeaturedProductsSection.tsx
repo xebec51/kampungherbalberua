@@ -31,8 +31,9 @@ export async function FeaturedProductsSection() {
           </div>
         </Reveal>
         <HomeCardRail
-          ariaLabel="Carousel produk pilihan warga"
+          ariaLabel="Koleksi produk pilihan warga"
           className="mt-8"
+          layout="grid"
         >
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />

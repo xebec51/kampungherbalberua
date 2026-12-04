@@ -10,7 +10,7 @@ const quickLinks = [
 ];
 export function QuickAccessSection() {
   return <section className="home-quick" aria-labelledby="akses-cepat-title"><Container>
-    <h2 id="akses-cepat-title">Ke mana Anda ingin menuju?</h2>
+    <h2 id="akses-cepat-title">Pilih arah penjelajahan</h2>
     <div className="home-quick-grid">{quickLinks.map(item => <Link className="home-wayfinding" href={item.href} key={item.href}>
       <item.icon aria-hidden="true" className="size-6 shrink-0" /><span className="min-w-0"><strong>{item.title}</strong><span>{item.description}</span></span><ArrowRight aria-hidden="true" className="size-5 shrink-0" />
     </Link>)}</div>

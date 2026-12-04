@@ -18,21 +18,21 @@ export function MapPreviewSection() {
           />
           <LinkButton className="shrink-0" href="/peta" variant="ghost">Lihat Peta Kampung</LinkButton>
         </div>
-        <div className="mt-8 grid gap-8 lg:grid-cols-[2fr_0.75fr] lg:items-center lg:gap-12">
+        <div className="home-map-layout mt-8">
           <Link
             aria-label={`Buka ${communityMapConfig.mapTitle} lengkap`}
             className="block rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green"
             href="/peta"
           >
-            <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-herbal-green/15 bg-white">
-              <Image alt={`Peta visual ${communityMapConfig.locationName}`} className="object-contain" fill sizes="(max-width: 1023px) 100vw, 66vw" src={communityMapConfig.mapImageSrc} />
+            <div className="home-map-visual relative aspect-[4/3] overflow-hidden border border-herbal-green/15 bg-white">
+              <Image alt={`Peta visual ${communityMapConfig.locationName}`} className="object-contain" fill sizes="(max-width: 1279px) 100vw, 1216px" src={communityMapConfig.mapImageSrc} />
             </div>
             <p className="mt-3 flex items-center justify-between gap-3 text-sm font-medium text-herbal-green">
               {communityMapConfig.mapStatus}
               <ArrowUpRight aria-hidden="true" className="h-4.5 w-4.5" />
             </p>
           </Link>
-          <div>
+          <div className="home-map-context">
             <h3 className="text-xl font-medium leading-8 text-herbal-ink">
               Lokasi {communityMapConfig.locationName}
             </h3>

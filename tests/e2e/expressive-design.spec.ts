@@ -7,7 +7,7 @@ test("homepage mempertahankan identitas lokal dan semua gambar yang tersedia ter
   await expect.poll(() => page.locator("main img").evaluateAll(images => images.filter(image => !(image as HTMLImageElement).complete || !(image as HTMLImageElement).naturalWidth).length)).toBe(0);
   const streets = await page.locator(".home-street-gallery img").evaluateAll(images => images.map(image => image.getAttribute("src")));
   expect(streets.every(src => !src?.includes("digestia"))).toBe(true);
-  await expect(page.getByRole("heading",{name:"Ke mana Anda ingin menuju?"})).toBeVisible();
+  await expect(page.getByRole("heading",{name:"Pilih arah penjelajahan"})).toBeVisible();
   const partners = page.locator(".home-collaborators img");
   await expect(partners).toHaveCount(4);
   for (const partner of await partners.all()) {
