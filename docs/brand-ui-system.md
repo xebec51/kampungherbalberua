@@ -1,6 +1,6 @@
 # Brand UI System Kampung Herbal Harmony Berua
 
-Arah yang disetujui: **Botanical Editorial × Community Portal**, Lora untuk judul publik dan Poppins untuk isi, navigasi, serta admin. Karakter: membumi, hangat, informatif. Kekayaan visual berasal dari tanaman, dokumentasi papan jalan, peta, dan karya masyarakat yang tersedia.
+Arah final yang disetujui: **Lorong Kehidupan — Expressive Botanical Community Portal**, hybrid A/C. Lora untuk judul publik dan Poppins untuk isi, navigasi, serta admin. Karakter: hangat, ekspresif, terarah. Kekayaan visual berasal dari tanaman, dokumentasi papan jalan, peta, dan karya masyarakat yang tersedia. Komposisi, hasil pengujian dan batas implementasi terbaru: [laporan Phase 2](ui-redesign-phase2.md).
 
 Workflow diadaptasi dari [Unslop, Damir Sokolovsky](https://heydamir.design/unslop), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -11,13 +11,15 @@ Sumber implementasi: src/app/globals.css.
 | Peran | Nilai | Pemakaian |
 | --- | --- | --- |
 | Hijau resmi | #0c3e22 | Navigasi, tombol primer, tautan, fokus |
-| Hijau dalam | #082719 | Footer dan rail admin |
-| Latar publik | #faf9f5 | Kanvas halaman |
-| Permukaan netral | #f2f1eb | Area media dan pemisahan isi |
-| Permukaan hijau | #eef1e9 | Umpan balik interaksi dan konteks |
+| Forest | #153c2d | Hero, navigasi dan zona unggulan |
+| Hijau dalam | #102e23 | Footer dan HerbaCode; rail admin tetap #082719 |
+| Latar publik | #f5f1e7 | Kanvas halaman |
+| Permukaan netral | #ece8dd | Area media dan pemisahan isi |
+| Permukaan hijau | #dfe7d8 | Konteks dan topik edukasi |
+| Paper | #fffdf7 | Area baca/kartu publik |
 | Teks | #1c2a20 | Judul dan isi |
 | Teks sekunder | #505b51 | Penjelasan sekunder |
-| Metadata | #656d64 | Keterangan dan atribusi |
+| Metadata | #526258 | Keterangan dan atribusi |
 | Garis | #d9ded4 | Divider |
 | Batas kontrol | #7c8876 | Input/select/textarea |
 | Coklat resmi | #7c592d | Label konteks |
@@ -26,13 +28,13 @@ Sumber implementasi: src/app/globals.css.
 | Error | #a3352b | Validasi form |
 | Kanvas admin | #f7f8f6 | Area kerja |
 
-Radius kartu 8px, panel 12px. Bayangan 0 1px 2px digunakan hemat; bayangan 0 8px 24px untuk lapisan mengambang seperti menu. Hindari radial glow, gradient dekoratif, ornamen mengambang, dan panel berulang untuk setiap paragraf.
+Kontrol dan kartu pada bahasa publik baru memakai radius 4px; panel existing 8/12px dipertahankan sesuai fungsi. Bayangan 0 1px 2px digunakan hemat; bayangan 0 8px 24px untuk lapisan seperti menu/peta. Hindari radial glow, ornamen mengambang, dan panel berulang untuk setiap paragraf. Kekayaan visual dibangun lewat komposisi, warna yang terarah dan aset autentik.
 
 ## Tipografi dan ritme
 
 Font disajikan lokal melalui next/font/local. Lora variable beserta OFL tersedia di src/assets/fonts/lora/; Poppins Regular dan Medium memakai aset existing.
 
-- Lora 400: judul halaman dan section publik. Hero memakai clamp(2.5rem, 5vw, 4rem), line height 1.1.
+- Lora 400: judul publik dan angka HerbaCode. Hero desktop hingga 72px, section 32–48px; skala mobile disusun terpisah dengan line height sekitar 1.1.
 - Poppins 400: isi; 500: navigasi, tombol, judul kartu. Admin memakai Poppins sepenuhnya.
 - Isi utama 16px, line height sekitar 1.75; metadata 14px. Input 16px untuk keterbacaan dan menghindari zoom otomatis pada mobile.
 - Nama ilmiah tetap miring. Label konteks memakai kalimat biasa, tanpa uppercase dan tracking lebar.
@@ -42,8 +44,8 @@ Font disajikan lokal melalui next/font/local. Lora variable beserta OFL tersedia
 ## Komposisi dan komponen
 
 - Header hijau solid, logo resmi, lima item utama, dropdown keyboard/Escape dengan pengembalian fokus. Mobile tetap memuat semua tautan publik.
-- Hero memisahkan judul dari foto referensi tanaman beratribusi; label botani mengikat visual dengan katalog. Foto referensi tidak dinyatakan sebagai dokumentasi lapangan Berua. Fallback memakai dokumentasi papan jalan existing.
-- Akses cepat berupa daftar tautan. HerbaCode memakai angka dan divider. Jalan/zona memakai dua kolom, tanaman memakai grid foto, sehingga section tidak mengulang pola yang sama.
+- Hero memakai dokumentasi Digestia utuh, judul emas pada forest dan dua tindakan. Galeri jalan memakai papan berbeda. Foto tanaman referensi beratribusi berada pada katalog dan tidak dinyatakan sebagai dokumentasi lapangan Berua.
+- Akses cepat memakai petunjuk arah di bidang emas. HerbaCode memakai angka besar dan divider. Jalan memakai galeri asimetris, zona bidang hijau, katalog foto/label horizontal dan peta asli lebih dominan. Mobile memakai album untuk dokumentasi dan produk, dengan keyboard serta seluruh item tetap tersedia.
 - Pencarian katalog tampil langsung; dialog menyimpan filter lanjutan. Parameter URL, pagination, serta logika seleksi dipertahankan.
 - Detail tanaman memakai area baca dan foto tanpa panel pembungkus besar. Relasi dan manfaat tetap dipisahkan per zona.
 - BrandCard menyediakan varian section tanpa kotak. PublicCard memakai batas tipis dan tautan teks. Status publik berupa metadata; status admin tetap semantik.

@@ -41,9 +41,11 @@ test("preview deployment public smoke @preview", async ({ page, request }) => {
   await page.keyboard.press("Escape");
 
   await page.goto("/tanaman");
+  await expect(page.getByLabel("Cari tanaman")).toBeVisible();
   await expect(page.getByRole("button", { name: /Atur filter/ })).toBeVisible();
   await page.getByRole("button", { name: /Atur filter/ }).click();
-  await expect(page.getByLabel("Cari tanaman")).toBeVisible();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await page.keyboard.press("Escape");
 
   await page.goto("/zona-kesehatan");
   await expect(
