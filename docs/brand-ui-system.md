@@ -1,6 +1,6 @@
 # Brand UI System Kampung Herbal Harmony Berua
 
-Arah final yang disetujui: **Lorong Kehidupan — Expressive Botanical Community Portal**, hybrid A/C. Lora untuk judul publik dan Poppins untuk isi, navigasi, serta admin. Karakter: hangat, ekspresif, terarah. Kekayaan visual berasal dari tanaman, dokumentasi papan jalan, peta, dan karya masyarakat yang tersedia. Komposisi, hasil pengujian dan batas implementasi terbaru: [laporan Phase 2](ui-redesign-phase2.md).
+Arah terbaru: **Lorong Kehidupan × Herbarium Terbuka**, perpaduan A + B. Lora untuk judul publik dan Poppins untuk isi, navigasi, serta admin. Karakter: dokumenter, kuratorial, hangat. Kekayaan visual berasal dari tanaman, dokumentasi papan jalan, peta, dan karya masyarakat yang tersedia. Komposisi terbaru: [revisi A + B](ui-redesign-ab.md). Pengujian dan perbaikan dasar sebelumnya tercatat pada [laporan Phase 2](ui-redesign-phase2.md).
 
 Workflow diadaptasi dari [Unslop, Damir Sokolovsky](https://heydamir.design/unslop), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -45,7 +45,7 @@ Font disajikan lokal melalui next/font/local. Lora variable beserta OFL tersedia
 
 - Header hijau solid, logo resmi, lima item utama, dropdown keyboard/Escape dengan pengembalian fokus. Mobile tetap memuat semua tautan publik.
 - Hero memakai dokumentasi Digestia utuh, judul emas pada forest dan dua tindakan. Galeri jalan memakai papan berbeda. Foto tanaman referensi beratribusi berada pada katalog dan tidak dinyatakan sebagai dokumentasi lapangan Berua.
-- Akses cepat memakai petunjuk arah di bidang emas. HerbaCode memakai angka besar dan divider. Jalan memakai galeri asimetris, zona bidang hijau, katalog foto/label horizontal dan peta asli lebih dominan. Mobile memakai album untuk dokumentasi dan produk, dengan keyboard serta seluruh item tetap tersedia.
+- Akses cepat memakai navigasi editorial pada paper dengan divider. HerbaCode memakai angka besar dan divider; jalan memakai galeri asimetris. Zona berupa indeks hangat, katalog tanaman menjadi lembar spesimen dengan skala bervariasi, dan peta tampil sebagai satu lembar besar. Produk memakai framing lengkung dan grid dua kolom pada ponsel. Album dokumentasi jalan tetap mendukung keyboard.
 - Pencarian katalog tampil langsung; dialog menyimpan filter lanjutan. Parameter URL, pagination, serta logika seleksi dipertahankan.
 - Detail tanaman memakai area baca dan foto tanpa panel pembungkus besar. Relasi dan manfaat tetap dipisahkan per zona.
 - BrandCard menyediakan varian section tanpa kotak. PublicCard memakai batas tipis dan tautan teks. Status publik berupa metadata; status admin tetap semantik.

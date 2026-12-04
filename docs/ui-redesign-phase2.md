@@ -1,5 +1,7 @@
 # Lorong Kehidupan — Expressive Botanical Community Portal
 
+Catatan: komposisi A/C pada laporan ini telah digantikan oleh [revisi A + B](ui-redesign-ab.md) sesuai arahan terbaru pengguna. Laporan ini dipertahankan sebagai catatan implementasi dan pengujian sebelumnya.
+
 Implementasi tahap kedua, 4 Desember 2026. Fondasi: `design/unslop-berua` pada `0562853`; prototipe pembanding `5afcbe5`; branch aplikasi `design/lorong-kehidupan`.
 
 Workflow diadaptasi dari [Unslop oleh Damir Sokolovsky](https://heydamir.design/unslop), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Arah hybrid A/C telah disetujui pengguna. Minimalisme bukan tujuan; identitas kawasan, kejelasan informasi, dan kekayaan konten menjadi acuan.
