@@ -86,7 +86,7 @@ function PaginationLink({
 }) {
   const className = cn(
     "inline-flex min-h-11 items-center justify-center rounded-md border text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown",
-    square ? "w-10 shrink-0" : "min-w-10 px-3",
+    square ? "w-11 shrink-0" : "min-w-11 px-3",
     ariaCurrent
       ? "border-herbal-green bg-herbal-green text-white"
       : "border-herbal-green/20 bg-white text-herbal-green hover:bg-herbal-soft",

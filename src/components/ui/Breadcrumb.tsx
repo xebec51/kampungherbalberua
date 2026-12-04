@@ -14,7 +14,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
     <nav aria-label="Breadcrumb" className="text-sm text-herbal-muted">
       <ol className="flex flex-wrap items-center gap-2">
         <li>
-          <Link className="font-medium text-herbal-green hover:underline" href="/">
+          <Link className="inline-flex min-h-11 items-center font-medium text-herbal-green hover:underline" href="/">
             Beranda
           </Link>
         </li>
@@ -23,7 +23,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
             <span aria-hidden="true">/</span>
             {item.href ? (
               <Link
-                className="font-medium text-herbal-green hover:underline"
+                className="inline-flex min-h-11 items-center font-medium text-herbal-green hover:underline"
                 href={item.href}
               >
                 {item.label}

@@ -5,10 +5,10 @@ export default function NotFound() {
   return (
     <section className="bg-herbal-cream py-16 sm:py-24">
       <Container className="max-w-3xl text-center">
-        <p className="text-sm font-semibold uppercase tracking-[0.16em] text-herbal-brown">
+        <p className="text-sm font-medium text-herbal-brown">
           Halaman tidak ditemukan
         </p>
-        <h1 className="mt-4 text-4xl font-bold text-herbal-ink sm:text-5xl">
+        <h1 className="font-display mt-4 text-4xl font-normal leading-tight text-herbal-ink sm:text-5xl">
           Halaman yang dicari tidak ditemukan
         </h1>
         <p className="mt-5 text-base leading-8 text-herbal-muted">

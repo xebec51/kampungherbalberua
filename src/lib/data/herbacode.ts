@@ -70,7 +70,9 @@ type LocalHerbaCodeData = {
   }>;
 };
 
-const herbaCodeQueryTimeoutMs = 5_000;
+// The profile read includes two sequential requests (entries, then approved media).
+// Each transport has a 3s budget; a 5s outer limit discarded healthy late media.
+const herbaCodeQueryTimeoutMs = 8_000;
 const localData = localHerbaCodeData as LocalHerbaCodeData;
 const localPlantBySlug = new Map(
   localPlants

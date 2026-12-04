@@ -226,9 +226,9 @@ function HerbaCodeEntryCard({
             contentStatus={entry.content_status}
             validationStatus={entry.validation_status}
           />
-          <h3 className="mt-2 truncate text-lg font-medium text-herbal-ink">
+          <h2 className="mt-2 break-words text-lg font-medium text-herbal-ink">
             {entry.local_name}
-          </h3>
+          </h2>
           {entry.scientific_name ? (
             <p className="text-sm italic text-herbal-muted">{entry.scientific_name}</p>
           ) : null}

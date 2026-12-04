@@ -180,7 +180,7 @@ export default async function StreetDetailPage({
               <div className="mt-3 flex flex-wrap gap-1.5">
                 {street.relatedZones.map((zone) => (
                   <Link
-                    className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-2.5 py-1 text-xs font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                    className="inline-flex min-h-11 items-center rounded border border-herbal-green/30 bg-herbal-soft px-3 py-2 text-sm font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                     href={`/zona-kesehatan/${zone.slug}`}
                     key={zone.slug}
                   >

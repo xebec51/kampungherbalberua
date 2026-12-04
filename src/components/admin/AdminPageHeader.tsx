@@ -30,7 +30,7 @@ export function AdminPageHeader({
     >
       {backHref ? (
         <Link
-          className="mb-3 inline-flex items-center gap-1 text-sm font-medium text-herbal-green hover:underline"
+          className="mb-3 inline-flex min-h-11 items-center gap-1 text-sm font-medium text-herbal-green hover:underline"
           href={backHref}
         >
           &larr; {backLabel}
@@ -50,7 +50,7 @@ export function AdminPageHeader({
             </p>
           ) : null}
         </div>
-        {actions ? <div className="flex shrink-0 flex-wrap gap-2">{actions}</div> : null}
+        {actions ? <div className="flex min-w-0 max-w-full flex-wrap gap-2">{actions}</div> : null}
       </div>
     </header>
   );

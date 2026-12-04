@@ -68,9 +68,9 @@ export default async function AdminMediaAuditPage() {
 
           <section className="rounded-md border border-herbal-green/10 bg-white p-5 shadow-none">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-              <h3 className="text-lg font-medium text-herbal-ink">
+              <h2 className="text-lg font-medium text-herbal-ink">
                 Penggunaan ulang berlebihan
-              </h3>
+              </h2>
               <StatusBadge tone={audit.excessiveReuse.length ? "brown" : "green"}>
                 {audit.excessiveReuse.length ? "Perlu ditinjau" : "Terkendali"}
               </StatusBadge>

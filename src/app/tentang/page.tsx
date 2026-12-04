@@ -71,7 +71,7 @@ export default function AboutPage() {
               <StatusBadge tone="green">KKN Prestasi Gelombang 116</StatusBadge>
               <StatusBadge tone="brown">Juli–Agustus 2026</StatusBadge>
               <a
-                className="inline-flex items-center gap-1.5 rounded-full border border-herbal-green/20 bg-white px-3 py-1 text-xs font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+                className="inline-flex min-h-11 items-center gap-2 rounded border border-herbal-green/20 bg-white px-3 py-2 text-sm font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-herbal-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
                 href="https://www.instagram.com/kknprestasi116_berua/"
                 rel="noreferrer"
                 target="_blank"

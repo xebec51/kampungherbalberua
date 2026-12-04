@@ -82,7 +82,7 @@ test("halaman publik memiliki satu H1 dan satu landmark utama", async ({ page })
     await page.goto(route);
     await expect(page.getByRole("heading", { level: 1 }), route).toHaveCount(1);
     await expect(page.getByRole("main"), route).toHaveCount(1);
-    const levels = await page.locator("main h1, main h2, main h3").evaluateAll((headings) => headings.map((heading) => Number(heading.tagName.slice(1))));
+    const levels = await page.getByRole("main").getByRole("heading").evaluateAll((headings) => headings.map((heading) => Number(heading.tagName.slice(1))));
     for (let index = 1; index < levels.length; index += 1) {
       expect(levels[index], `Urutan heading pada ${route}`).toBeLessThanOrEqual(levels[index - 1] + 1);
     }
@@ -163,8 +163,8 @@ test("QR publik tetap mengarah ke halaman yang sama", async ({ request }) => {
   }
 });
 
-test("kredit visual hero dapat dibuka dengan keyboard", async ({ page }) => {
-  await page.goto("/");
+test("kredit foto referensi tetap dapat dibuka dengan keyboard", async ({ page }) => {
+  await page.goto("/tanaman/pegagan");
   const summary = page.locator("main summary").filter({ hasText: "Kredit gambar" });
   await expect(summary).toBeVisible();
   await summary.focus();

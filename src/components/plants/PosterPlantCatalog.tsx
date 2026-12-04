@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef } from "react";
+import { useCatalogQuery } from "@/lib/use-catalog-query";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import type { PosterPlantCatalogItem } from "@/types";
 import { getPaginationWindow } from "@/lib/pagination";
@@ -53,8 +54,7 @@ export function PosterPlantCatalog({
   const sort = plantCatalogSortOptions.some((option) => option.value === rawSort)
     ? rawSort
     : "az";
-  const [queryInput, setQueryInput] = useState(query);
-  const lastSyncedQuery = useRef(query);
+  const [queryInput, setQueryInput] = useCatalogQuery(query);
 
   useEffect(() => {
     paramsRef.current = searchParamsString;
@@ -84,15 +84,6 @@ export function PosterPlantCatalog({
     },
     [pathname, router],
   );
-
-  useEffect(() => {
-    // Initial state already contains the URL query. Do not erase early typing.
-    if (lastSyncedQuery.current === query) return;
-    lastSyncedQuery.current = query;
-    const syncId = window.setTimeout(() => setQueryInput(query), 0);
-
-    return () => window.clearTimeout(syncId);
-  }, [query]);
 
   useEffect(() => {
     const nextQuery = queryInput.trim();
@@ -244,6 +235,7 @@ export function PosterPlantCatalog({
               <StaggerItem key={plant.id}>
                 <PosterPlantCard
                   className="catalog-card"
+                  headingLevel="h2"
                   plant={plant}
                   priority={index < 5}
                 />
@@ -253,7 +245,7 @@ export function PosterPlantCatalog({
           {totalPages > 1 ? (
             <nav
               aria-label="Navigasi halaman katalog tanaman"
-              className="mt-8 flex items-center justify-center gap-1.5"
+              className="catalog-pagination mt-8"
             >
               <button
                 aria-label="Halaman sebelumnya"

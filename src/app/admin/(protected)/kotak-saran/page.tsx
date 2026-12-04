@@ -174,7 +174,7 @@ export default async function AdminSuggestionsPage({
                   })}
                 </span>
               </div>
-              <h3 className="text-lg font-medium text-herbal-ink">{suggestion.title}</h3>
+              <h2 className="text-lg font-medium text-herbal-ink">{suggestion.title}</h2>
               <p className="whitespace-pre-line text-sm leading-6 text-herbal-muted">
                 {suggestion.content}
               </p>

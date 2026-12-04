@@ -15,6 +15,7 @@ test("pengguna belum login diarahkan dari admin ke login", async ({ page }) => {
 });
 
 test("login gagal menampilkan pesan umum", async ({ page }) => {
+  test.skip(!hasSupabaseE2EEnv(), "Login negatif hanya diuji dengan Supabase lokal; jangan mengirim percobaan login ke production.");
   await page.goto("/admin/login");
   await page.getByLabel("Email").fill("tidak-ada@test.invalid");
   await page.getByLabel("Kata sandi").fill("salah");

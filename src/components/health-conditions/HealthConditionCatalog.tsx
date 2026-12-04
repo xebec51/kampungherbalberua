@@ -1,4 +1,5 @@
 "use client";
+import { useCatalogQuery } from "@/lib/use-catalog-query";
 
 import {
   useCallback,
@@ -6,7 +7,7 @@ import {
   useEffect,
   useMemo,
   useRef,
-  useState,
+
 } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import type { HealthCondition } from "@/types";
@@ -51,8 +52,8 @@ export function HealthConditionCatalog({
   const sort = allowedSorts.has(searchParams.get("urut") ?? "")
     ? searchParams.get("urut") ?? "default"
     : "default";
-  const [queryInput, setQueryInput] = useState(query);
-  const lastSyncedQuery = useRef(query);
+  const [queryInput, setQueryInput] = useCatalogQuery(query);
+
   const deferredQueryInput = useDeferredValue(queryInput);
 
   useEffect(() => {
@@ -80,16 +81,7 @@ export function HealthConditionCatalog({
     [pathname, router],
   );
 
-  useEffect(() => {
-    // Initial state already contains the URL query. Do not erase early typing.
-    if (lastSyncedQuery.current === query) return;
-    lastSyncedQuery.current = query;
-    const syncId = window.setTimeout(() => setQueryInput(query), 0);
-
-    return () => window.clearTimeout(syncId);
-  }, [query]);
-
-  useEffect(() => {
+useEffect(() => {
     const nextQuery = queryInput.trim();
 
     if (nextQuery === query) {

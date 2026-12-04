@@ -204,10 +204,24 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
               </p>
             ) : null}
 
+            <p className="mt-5 text-sm leading-7 text-herbal-muted">Profil tanaman HerbaCode. Pilih zona pada bagian manfaat untuk membaca pemanfaatan tradisional sesuai konteksnya.</p>
+            <nav className="plant-orientation" aria-label="Panduan profil HerbaCode">
+              {warnings.length > 0 ? <a href="#perhatian-tanaman">Baca perhatian</a> : null}
+              <a href="#manfaat-per-zona">Manfaat per zona</a>
+              <Link href="/tanaman">Katalog tanaman</Link>
+            </nav>
+            {warnings.length > 0 ? <section className="plant-attention" id="perhatian-tanaman">
+              <h2>Perhatian</h2>
+              <ul>{warnings.map(warning => <li key={warning}>{warning}</li>)}</ul>
+            </section> : null}
             </Reveal>
 
             <PlantDetailImage priority visual={visual} />
           </div>
+        </div>
+
+        <BenefitsByZone entries={plant.zoneEntries} />
+
           <nav aria-label="Zona terkait tanaman" className="mt-6 flex flex-wrap gap-x-5 gap-y-0 border-t border-herbal-green/15 pt-4">
             {plant.zoneEntries.map((entry) => (
               <Link
@@ -219,8 +233,6 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
               </Link>
             ))}
           </nav>
-        </div>
-
         <StaggerGroup className="mt-8 grid gap-6 lg:grid-cols-2">
           {activeCompounds.length > 0 ? (
             <StaggerItem>
@@ -248,14 +260,7 @@ export default async function PlantDetailPage({ params }: PlantDetailPageProps) 
               />
             </StaggerItem>
           ) : null}
-          {warnings.length > 0 ? (
-            <StaggerItem>
-              <DetailSection title="Perhatian" values={warnings} />
-            </StaggerItem>
-          ) : null}
         </StaggerGroup>
-
-        <BenefitsByZone entries={plant.zoneEntries} />
 
         <LinkedHealthConditions conditions={linkedConditions} />
 
@@ -472,7 +477,7 @@ function LinkedHealthConditions({
       <div className="mt-3 flex flex-wrap gap-2">
         {conditions.map((condition) => (
           <Link
-            className="inline-flex items-center rounded-full border border-herbal-green/30 bg-herbal-soft px-3 py-1.5 text-sm font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
+            className="inline-flex min-h-11 items-center rounded border border-herbal-green/30 bg-herbal-soft px-3 py-2 text-sm font-medium text-herbal-green transition-colors hover:border-herbal-green hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herbal-brown"
             href={`/penyakit/${condition.slug}`}
             key={condition.slug}
           >
@@ -566,7 +571,7 @@ function BenefitsByZone({ entries }: { entries: HerbaCodePlantZoneEntry[] }) {
   }
 
   return (
-    <section className="mt-8">
+    <section className="mt-8" id="manfaat-per-zona">
       <h2 className="text-lg font-medium text-herbal-ink">Manfaat per zona</h2>
       <div className="mt-4 grid gap-5">
         {entriesWithBenefits.map((entry) => (
