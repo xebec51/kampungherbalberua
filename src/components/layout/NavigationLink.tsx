@@ -34,7 +34,7 @@ export function NavigationLink({
     ? "bg-white/[0.18] !text-white"
     : "!text-white/95 hover:bg-white/[0.12] hover:!text-white";
   const solidStyle = active
-    ? "bg-white !text-herbal-deep"
+    ? "bg-transparent !text-white underline decoration-herbal-gold underline-offset-8"
     : "!text-white/90 hover:bg-white/[0.14] hover:!text-white";
   const ctaStyle = active
     ? "bg-herbal-brown !text-white ring-2 ring-white/70"

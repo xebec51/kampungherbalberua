@@ -25,7 +25,7 @@ export async function FeaturedPlantsSection() {
     .slice(0, 4);
 
   return (
-    <section className="home-section bg-white py-12 sm:py-16 lg:py-20">
+    <section className="home-section home-plants bg-herbal-paper py-12 sm:py-16 lg:py-20">
       <Container>
         <Reveal>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
@@ -42,8 +42,10 @@ export async function FeaturedPlantsSection() {
           </div>
         </Reveal>
         <HomeCardRail
-          ariaLabel="Carousel tanaman pilihan"
+          ariaLabel="Koleksi tanaman pilihan"
           className="mt-8"
+          desktopColumns={2}
+          layout="grid"
         >
           {featuredPlants.map((plant, index) => (
             <HerbaCodePlantCard key={plant.id} plant={plant} priority={index === 0} />

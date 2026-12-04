@@ -9,7 +9,7 @@ type CatalogPageHeaderProps = {
 
 export function CatalogPageHeader({ eyebrow, filter, search, title }: CatalogPageHeaderProps) {
   return (
-    <div className="border-b border-herbal-green/15 pb-6">
+    <div className="catalog-page-heading border-b border-herbal-green/15 pb-6">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div className="min-w-0">
           <p className="text-sm font-medium text-herbal-brown">{eyebrow}</p>

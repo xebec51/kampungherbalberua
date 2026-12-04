@@ -23,12 +23,12 @@ async function expectHomeResponsive(page: Page, viewportWidth: number) {
     page.getByRole("heading", { exact: true, name: "Kampung Herbal Harmony Berua" }),
   ).toBeVisible();
   await expect(page.getByRole("link", { name: "Jelajahi Tanaman" })).toBeVisible();
-  await expect(page.getByText("Apa yang ingin Anda jelajahi?")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Ke mana Anda ingin menuju?" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Peta Kompleks Kampung Herbal" })).toBeVisible();
   await expectNoHorizontalOverflow(page);
 
   const quickAccessTop = await page
-    .getByText("Apa yang ingin Anda jelajahi?")
+    .getByRole("heading", { name: "Ke mana Anda ingin menuju?" })
     .evaluate((element) => element.getBoundingClientRect().top + window.scrollY);
   const mapTop = await page
     .getByRole("heading", { name: "Peta Kompleks Kampung Herbal" })
@@ -36,7 +36,9 @@ async function expectHomeResponsive(page: Page, viewportWidth: number) {
   const pageHeight = await page.evaluate(() => document.documentElement.scrollHeight);
 
   expect(quickAccessTop).toBeLessThan(mapTop);
-  expect(pageHeight).toBeLessThanOrEqual(viewportWidth < 768 ? 12500 : 10500);
+  // The approved direction adds documentary photos and a team preview. Keep
+  // a content budget while allowing the richer composition (old budget: rails only).
+  expect(pageHeight).toBeLessThanOrEqual(viewportWidth < 768 ? 16000 : 13000);
 }
 
 for (const viewport of viewports) {

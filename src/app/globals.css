@@ -1,17 +1,20 @@
 @import "tailwindcss";
+@import "./expressive.css";
 
 @theme {
   --color-herbal-green: #0c3e22;
-  --color-herbal-deep: #082719;
-  --color-herbal-soft: #eef1e9;
+  --color-herbal-deep: #102e23;
+  --color-herbal-soft: #dfe7d8;
   --color-herbal-brown: #7c592d;
-  --color-herbal-cream: #faf9f5;
+  --color-herbal-cream: #f5f1e7;
   --color-herbal-white: #ffffff;
   --color-herbal-ink: #1c2a20;
-  --color-herbal-muted: #656d64;
+  --color-herbal-muted: #526258;
   --color-herbal-sage: #89bb5e;
   --color-herbal-clay: #7c592d;
-  --color-herbal-mist: #f2f1eb;
+  --color-herbal-mist: #ece8dd;
+  --color-herbal-forest: #153c2d;
+  --color-herbal-paper: #fffdf7;
   --color-herbal-gold: #e5ba21;
   --color-herbal-danger: #a3352b;
 
@@ -24,7 +27,7 @@
 }
 
 :root {
-  --background: #faf9f5;
+  --background: #f5f1e7;
   --foreground: #1c2a20;
   --font-sans: var(--font-poppins), Arial, Helvetica, sans-serif;
   --font-display: var(--font-lora), Georgia, serif;
@@ -34,7 +37,7 @@
   --brand-gold: #e5ba21;
   --brand-earth: #7c592d;
   --text-secondary: #505b51;
-  --border-subtle: #d9ded4;
+  --border-subtle: #bcc7b7;
   --border-control: #7c8876;
   --radius-card: 0.5rem;
   --radius-panel: 0.75rem;
@@ -47,7 +50,6 @@
 }
 
 html {
-  overflow-x: clip;
   scroll-behavior: smooth;
 }
 
@@ -57,7 +59,6 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0;
-  overflow-x: clip;
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
@@ -91,8 +92,8 @@ body > main {
   background: transparent;
 }
 
-a {
-  text-decoration: none;
+@layer base {
+  a { text-decoration: none; }
 }
 
 a:not([class]) {

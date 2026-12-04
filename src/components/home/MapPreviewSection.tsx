@@ -8,7 +8,7 @@ import { communityMapConfig } from "@/data/map-config";
 
 export function MapPreviewSection() {
   return (
-    <section className="home-section border-y border-herbal-green/10 bg-herbal-mist py-12 sm:py-16 lg:py-20">
+    <section className="home-section home-map border-y border-herbal-green/10 bg-herbal-mist py-12 sm:py-16 lg:py-20">
       <Container>
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <SectionHeading
@@ -18,7 +18,7 @@ export function MapPreviewSection() {
           />
           <LinkButton className="shrink-0" href="/peta" variant="ghost">Lihat Peta Kampung</LinkButton>
         </div>
-        <div className="mt-8 grid gap-8 lg:grid-cols-[1.5fr_0.75fr] lg:items-center lg:gap-12">
+        <div className="mt-8 grid gap-8 lg:grid-cols-[2fr_0.75fr] lg:items-center lg:gap-12">
           <Link
             aria-label={`Buka ${communityMapConfig.mapTitle} lengkap`}
             className="block rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-herbal-green"

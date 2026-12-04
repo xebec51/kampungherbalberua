@@ -73,7 +73,7 @@ test("beranda menampilkan ringkasan HerbaCode tanpa placeholder publik", async (
     .toContain("Kampung Herbal Harmony Berua");
   await expect(
     page.getByRole("heading", {
-      name: "Data tanaman dan zona dari dokumen HerbaCode",
+      name: "Dari papan di kampung, ke pengetahuan bersama",
     }),
   ).toBeVisible();
   await expect(page.getByText("Relasi tanaman-zona")).toBeVisible();
@@ -87,12 +87,12 @@ test("beranda menampilkan ringkasan HerbaCode tanpa placeholder publik", async (
   await expect(page.getByRole("link", { name: /Sumber Gambar/ })).toHaveCount(0);
   await expect(page.getByRole("link", { name: /Jalan Tematik/ }).first()).toBeVisible();
   await expect(
-    page.getByLabel("Carousel tanaman pilihan").getByRole("link", {
+    page.getByLabel("Koleksi tanaman pilihan").getByRole("link", {
       name: "Buka profil tanaman",
     }),
   ).toHaveCount(4);
-  await expect(page.getByLabel("Carousel tanaman pilihan")).toBeVisible();
-  await expect(page.getByLabel("Carousel jalan tematik").getByRole("link")).toHaveCount(4);
+  await expect(page.getByLabel("Koleksi tanaman pilihan")).toBeVisible();
+  await expect(page.getByLabel("Dokumentasi jalan tematik").getByRole("article")).toHaveCount(4);
   await expect(page.getByRole("heading", { name: "Peta Kompleks Kampung Herbal" })).toBeVisible();
   await expect(page.getByText("Denah Kompleks").first()).toBeVisible();
   await expect(page.getByText("9", { exact: true }).first()).toBeVisible();
@@ -103,10 +103,10 @@ test("beranda menampilkan ringkasan HerbaCode tanpa placeholder publik", async (
     }),
   ).toHaveCount(0);
   for (const streetName of [
-    "Jl. Digestia",
     "Jl. Respiria",
     "Jl. Glycemia",
     "Jl. Lipidia",
+    "Jl. Imun",
   ]) {
     await expect(page.getByText(streetName, { exact: true }).first()).toBeVisible();
   }

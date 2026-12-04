@@ -22,7 +22,7 @@ export function PageHero({
   return (
     <section
       className={cn(
-        "brand-pattern border-b py-10 sm:py-14",
+        "public-page-hero brand-pattern border-b py-10 sm:py-14",
         tone === "green"
           ? "border-white/10 bg-herbal-green text-white"
           : "border-herbal-green/10 bg-herbal-cream text-herbal-ink",

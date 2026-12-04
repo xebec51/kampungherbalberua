@@ -12,7 +12,7 @@ export function Header() {
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
   return (
-    <header className="sticky inset-x-0 top-0 z-50 border-b border-white/15 bg-herbal-green text-white">
+    <header className="public-header sticky inset-x-0 top-0 z-50 border-b border-white/15 bg-herbal-green text-white">
       <Container className="relative flex min-h-18 items-center justify-between gap-4 lg:min-h-20">
         <Logo className="min-w-0" priority tone="solid" />
         <nav aria-label="Navigasi utama" className="hidden items-center gap-1 lg:flex">

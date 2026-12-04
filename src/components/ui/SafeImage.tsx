@@ -37,7 +37,7 @@ export function SafeImage({
   src, media, alt, fallbackLabel, fallbackVariant = "plant", className,
   imageClassName, illustrationLabel = "Visual referensi", labelIllustration = false,
   priority = false, quality = 72, sizes = "100vw", showAttribution = false,
-  attributionDisplay = "full",
+  attributionDisplay = "disclosure",
 }: SafeImageProps) {
   const resolvedSrc = media?.publicUrl ?? src;
   const attribution = media?.attributionText ?? media?.creatorName ?? null;

@@ -17,7 +17,7 @@ export function SectionHeading({
   tone = "light",
 }: SectionHeadingProps) {
   return (
-    <div className="max-w-3xl">
+    <div className="section-heading max-w-3xl">
       {eyebrow ? (
         <p
           className={cn(

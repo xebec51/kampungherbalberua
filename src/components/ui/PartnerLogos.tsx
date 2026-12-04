@@ -62,7 +62,7 @@ export function PartnerLogos({
     <div
       className={cn(
         singleRow
-          ? "grid grid-cols-4 gap-1.5 sm:gap-2"
+          ? "grid w-full min-w-0 max-w-md grid-cols-4 gap-1.5 sm:gap-2"
           : "flex flex-wrap items-center gap-3",
         className,
       )}

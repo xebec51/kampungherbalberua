@@ -34,7 +34,7 @@ export function SiteChrome({
     <>
       {skipLink}
       {header}
-      <main className="scroll-mt-24 focus:outline-none" id="konten-utama" tabIndex={-1}>
+      <main className="public-site scroll-mt-24 focus:outline-none" id="konten-utama" tabIndex={-1}>
         {children}
       </main>
       {footer}
