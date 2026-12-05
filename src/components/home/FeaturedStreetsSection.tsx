@@ -9,8 +9,7 @@ import { getPublishedStreets } from "@/lib/data/streets";
 export async function FeaturedStreetsSection() {
   const streets = await getPublishedStreets();
   if (!streets.length) return null;
-  // Digestia introduces the kampung in the hero; the gallery shows other documentation.
-  const featured = streets.filter(street => street.slug !== "digestia").slice(0, 4);
+  const featured = streets.slice(0, 4);
   return <section className="home-section home-streets"><Container>
     <div className="home-heading-row"><SectionHeading eyebrow="Jalan tematik" title="Nama jalan, cerita tanaman" description="Jelajahi papan jalan asli dan tanaman yang tercatat pada zona masing-masing." /><LinkButton href="/jalan" variant="ghost">Lihat semua jalan <ArrowRight aria-hidden="true" className="size-5" /></LinkButton></div>
     <p className="mt-6 text-sm text-herbal-muted md:hidden" id="street-gallery-help">Geser dokumentasi atau gunakan tombol arah saat galeri mendapat fokus.</p>

@@ -44,7 +44,7 @@ Font disajikan lokal melalui next/font/local. Lora variable beserta OFL tersedia
 ## Komposisi dan komponen
 
 - Header hijau solid, logo resmi, lima item utama, dropdown keyboard/Escape dengan pengembalian fokus. Mobile tetap memuat semua tautan publik.
-- Hero memakai dokumentasi Digestia utuh, judul emas pada forest dan dua tindakan. Galeri jalan memakai papan berbeda. Foto tanaman referensi beratribusi berada pada katalog dan tidak dinyatakan sebagai dokumentasi lapangan Berua.
+- Hero mengembalikan gambar latar penuh dari konsep awal pengguna, dengan scrim untuk kontras teks, judul Lora dan dua tindakan. Asal dokumentasi aset lama belum terverifikasi sehingga diberi keterangan “Visual latar ilustratif”. Galeri jalan kembali memuat Digestia. Foto tanaman referensi beratribusi berada pada katalog dan tidak dinyatakan sebagai dokumentasi lapangan Berua. Lihat docs/ui-redesign-hero-background.md.
 - Akses cepat memakai navigasi editorial pada paper dengan divider. HerbaCode memakai angka besar dan divider; jalan memakai galeri asimetris. Zona berupa indeks hangat, katalog tanaman menjadi lembar spesimen dengan skala bervariasi, dan peta tampil sebagai satu lembar besar. Produk memakai framing lengkung dan grid dua kolom pada ponsel. Album dokumentasi jalan tetap mendukung keyboard.
 - Pencarian katalog tampil langsung; dialog menyimpan filter lanjutan. Parameter URL, pagination, serta logika seleksi dipertahankan.
 - Detail tanaman memakai area baca dan foto tanpa panel pembungkus besar. Relasi dan manfaat tetap dipisahkan per zona.

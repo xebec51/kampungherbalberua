@@ -6,7 +6,11 @@ test("homepage mempertahankan identitas lokal dan semua gambar yang tersedia ter
   await page.evaluate(() => document.querySelectorAll("img").forEach(image => image.loading = "eager"));
   await expect.poll(() => page.locator("main img").evaluateAll(images => images.filter(image => !(image as HTMLImageElement).complete || !(image as HTMLImageElement).naturalWidth).length)).toBe(0);
   const streets = await page.locator(".home-street-gallery img").evaluateAll(images => images.map(image => image.getAttribute("src")));
-  expect(streets.every(src => !src?.includes("digestia"))).toBe(true);
+  expect(streets).toHaveLength(4);
+  expect(new Set(streets).size).toBe(4);
+  await expect(page.locator(".home-hero img")).toHaveAttribute("src",/kampung-herbal-hero/);
+  await expect(page.locator(".home-hero img")).toHaveAttribute("alt","");
+  await expect(page.getByText("Visual latar ilustratif",{exact:true})).toBeVisible();
   await expect(page.getByRole("heading",{name:"Pilih arah penjelajahan"})).toBeVisible();
   const partners = page.locator(".home-collaborators img");
   await expect(partners).toHaveCount(4);
@@ -109,4 +113,15 @@ test("tautan kategori dan kolaborator memiliki target sentuh yang layak", async 
       expect(box?.height,path).toBeGreaterThanOrEqual(44);
     }
   }
+});
+
+test("hero tetap terbaca dan navigasinya berfungsi ketika gambar background gagal", async ({page}) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.route("**/*",route=>route.request().url().includes("kampung-herbal-hero")?route.abort():route.continue());
+  await page.goto("/");
+  const hero=page.locator(".home-hero");
+  await expect(hero.getByRole("heading",{level:1})).toBeVisible();
+  await expect(hero.getByRole("link",{name:"Jelajahi Tanaman"})).toBeVisible();
+  await hero.getByRole("link",{name:"Lihat Jalan Tematik"}).click();
+  await expect(page).toHaveURL(/\/jalan$/);
 });

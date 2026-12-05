@@ -103,10 +103,10 @@ test("beranda menampilkan ringkasan HerbaCode tanpa placeholder publik", async (
     }),
   ).toHaveCount(0);
   for (const streetName of [
+    "Jl. Digestia",
     "Jl. Respiria",
     "Jl. Glycemia",
     "Jl. Lipidia",
-    "Jl. Imun",
   ]) {
     await expect(page.getByText(streetName, { exact: true }).first()).toBeVisible();
   }
